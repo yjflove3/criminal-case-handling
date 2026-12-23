@@ -1,0 +1,38 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "deacb02024c98b181d8e7ba905aec7d1caa34e378105ce873b730606b4dd5f82",
+    "references/capabilities/check-expedited-trial-routing.md": "c6c7ab6b04abbd97440fc7cab6a31c0f286c50ede79449d70cf080c1e9e5d682",
+    "references/capability-index.md": "f1015b3a81910f88566203f11df0f0e74af4a094388293d86e844dfdd865851a",
+    "references/cheatsheet.md": "9f62936e2e438f9d37e5b4cd52f5e59ce172dc4db7c9a0226b7f391b995200ed",
+    "references/glossary.md": "bb9a22b777d5a38de8cdaab31505577fce961695c4196219ba5ef6f9cbfd2a01",
+    "references/overview.md": "f2fdf0d703029e2905cffee2b906a8c6d1e24efa19a8776261a32387e1568b5f"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.defense.check-expedited-trial-routing",
+  "bundle_sha256": "21f84d5c192a01f0b2ac4103155a0e3c8a1c5ee068c55acdfc7d2fb616053ad7",
+  "variant": "single",
+  "run_id": "run-20261124-142331-6b0121",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 1,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  },
+  "delivery_review_2131": {
+    "previous_run": "run-20261124-142331-6b0121",
+    "native_or_prior_entry_sha256": "151c2e3f3cc517aef1752690045028ca64833ee8e1053aa6ec823880bb1f6d5d",
+    "delivered_entry_sha256": "deacb02024c98b181d8e7ba905aec7d1caa34e378105ce873b730606b4dd5f82",
+    "scope": "单任务入口、必要分流及资源版本核对",
+    "recompiled": false
+  }
+}

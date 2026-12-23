@@ -1,0 +1,33 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "a64888dd038c7bf12196b56c592a803ffe799b1395b00c35ca700d78126b2f62",
+    "references/capabilities/compensation-file-review.md": "e864eb193b7770578a20c959ce6d097dd6934ca42412ad15995f30819a1cf7b7",
+    "references/capability-index.md": "631ca34f73c7475cdf840b51a2a97f6194054232f77ef9b0ab5fc3ac58fcec26",
+    "references/cheatsheet.md": "b821a55ac5fc6cea29fa189c89ada14fce8337c0032aac8c1f14250cb4d5444a",
+    "references/glossary.md": "48c6ad84eae94247c9baa15f39d35c146a763619a4ec04bd2142614cfef6af34",
+    "references/overview.md": "263af37644dc293e5370a20abe559a606c2004eee29a0c215c56a46419e6e108",
+    "resources/TPL-SRC000534-04.md": "1366cb1d20ca14e3170c24b08014a8d9bdf646b91da92ed95d1889beaf838697",
+    "resources/legal-scope.md": "15b4ce7f4f7236ce69127943f825b79e219742fe04610c9bd8cd8aa4401defaa"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.src000534.compensation-file-review",
+  "bundle_sha256": "746d34ad150b9d65c32fc7a6c751e9dc550a2d9564f54513b77c913b7bb7761f",
+  "variant": "single",
+  "run_id": "run-20261208-123258-0f8d50",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 1,
+    "promoted_count": 0,
+    "capability_count": 1,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

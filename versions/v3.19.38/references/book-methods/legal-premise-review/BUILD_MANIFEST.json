@@ -1,0 +1,39 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "4dcd4ad157531e6067bfdd1577ab9491af13a0bbce45dcdb27c3696b165ef26e",
+    "references/capabilities/premise-review.md": "51e5b921b61f7cf9a7b0dbfccee361ee38e6a301733fe3268fc9e5f2f02de0a6",
+    "references/capability-index.md": "40483a8513d67244fe72684fe12bbbbb6c9b81f6759dcc41d86a682081c2e8fc",
+    "references/cheatsheet.md": "e28ebd325d2dd29745045106accfd1b94f4ae17e05b70a670a2f76bb027a5553",
+    "references/glossary.md": "81cc7e9084d31220a188a8cc1a7dd32cd751f162137cf3dd15e425aa83bebe13",
+    "references/overview.md": "facf4636adbdc25bb93ad5199860f81fcabbd6efb4ba098971e4eb4a9b5248ae",
+    "resources/source-map.md": "d110c154d758664bcd993d21a19c2515c40fa191f4db15059dcbe94d4d9d67e3",
+    "resources/template.md": "94641de7a19e4e34b405f92ac1e4277a5f8ed49a69339f36765926d3857b62a1"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.legal-premise-review",
+  "bundle_sha256": "3e4bed8165ea605ae36827218e9871ced09ad7973ac0eccfd8458e5f78e15639",
+  "variant": "single",
+  "run_id": "run-20261206-122849-d8873b",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 1,
+    "reasons": [
+      "执行者按单能力包选择single；用户确认的是阅读范围，不是编译参数"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": false,
+    "preserve_strategy_on_update": true
+  },
+  "local_adaptation": {
+    "reason": "仅编译已读专题，不代表全书能力；single由执行者在授权范围内选定，非用户逐项确认",
+    "original_entry_sha256": "d2ff7d340047bda72fd641507577f8b8e698e40dc306201970fdd2293bfbbba8",
+    "actual_mode_decider": "assistant",
+    "source_path_reconciliation": "同书既有入口复用；source-map中书籍目录改为SRC-000515-法律方法阶梯，未改执行契约"
+  }
+}

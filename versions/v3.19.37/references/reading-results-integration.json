@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "version": "3.19.36",
+  "reading_skill_version": "2.24.0",
+  "library_root": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片",
+  "canonical_card_source": "00-共享成果索引.json",
+  "knowledge_cards": 2435,
+  "card_systems": {
+    "PRACTICE": 751,
+    "LAW": 1684
+  },
+  "new_card_routes": [
+    "KC-001251",
+    "KC-001252",
+    "KC-001253",
+    "KC-001254",
+    "KC-001255",
+    "KC-001256",
+    "KC-001257",
+    "KC-001258",
+    "KC-001259"
+  ],
+  "method_records": 137,
+  "existing_adopted_capabilities": 112,
+  "new_adoptions_this_update": 0,
+  "method_source": "references/cangjie-adoptions.json",
+  "methods_scope": "逐项核对现有采用与运行文件，保持原准入状态，未变方法不重测或重编译",
+  "article_source_state": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000534-法律技能文章主题整理/state.json",
+  "article_scope": "当前用户授权MD范围完成，非全部载体全文已读",
+  "path_references_rebased": 289,
+  "path_files_changed": 18,
+  "source_snapshot_policy": "原始来源、方法契约与历史采用记录不重写；本轮仅更新活跃调用和路径"
+}

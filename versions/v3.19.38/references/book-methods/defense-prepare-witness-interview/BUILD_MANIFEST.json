@@ -1,0 +1,40 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "66f72892c1e50a681f0af51f9639dd338bdd894f86cc2bc9443d1d0d736b43d6",
+    "references/capabilities/prepare-witness-interview.md": "71c7043c39048d0bd30800d2363e6d36d737560aa894e5d17a6dd9ffadcc15bc",
+    "references/capability-index.md": "22cb74fb6287fa451a7cc2995085a360783258a5ca3ada22081f2bee35291855",
+    "references/cheatsheet.md": "587af006b4a3b2fd1e6979d2067b72683d06c93342081da144023dac5d0a0e95",
+    "references/glossary.md": "3d04a71e2bb0dbee2d4748e19a3b843435a03b7c78117b5ccce2030deadf5b4e",
+    "references/overview.md": "ee6ea5f79ad2d44cf7c3e4a5d1cdca6f42f01732a2c131691819fd86d938987f",
+    "resources/WS-PR04-02.md": "8432440e63daf8baecfd174a3dd98ee6ada1ea6b4f4caab1f8c6e17176484d19",
+    "resources/WS-PR04-03.md": "1b7eadbabfcca1990ff427ee67c203a872e01e5846b49e1558595054648d1b33"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.defense.xingbian-jingxihua.witness",
+  "bundle_sha256": "b050f771fc690ca2e54846d6dc77e5aa333596ccbc4516e18edcb5211663c5c9",
+  "variant": "single",
+  "run_id": "run-20261125-084741-2b506f",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 1,
+    "capability_count": 1,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 1 个晋级 Skill，共 2 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  },
+  "delivery_adaptation": {
+    "reason": "单任务首页按实际能力、来源与包内模板定位；保留仓颉原生编译结果。",
+    "native_skill_sha256": "787782caf7181432740f13530d4d037b59feacda57d7798e55bdad78719e7db7",
+    "delivered_skill_sha256": "66f72892c1e50a681f0af51f9639dd338bdd894f86cc2bc9443d1d0d736b43d6",
+    "capability_revision": 2,
+    "strategy": "沿用现有 single 交付形式"
+  }
+}

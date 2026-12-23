@@ -1,0 +1,34 @@
+{
+  "installed_version": "3.17.0",
+  "adoptions": 96,
+  "new_capabilities": 39,
+  "preserved_reviews": 19,
+  "runtime_check": {
+    "ok": true,
+    "release": "3.17.0",
+    "packages": 12,
+    "capabilities": 39,
+    "files_checked": 388,
+    "errors": [],
+    "scope": "file hashes and adoption routing only; not legal validation"
+  },
+  "actual_library_queries_passed": 39,
+  "shared_library_schema_errors": [],
+  "preexisting_unrelated_hash_warnings": [
+    "COLLECTION:extensions",
+    "COLLECTION:books",
+    "COLLECTION:sources",
+    "COLLECTION:trial",
+    "BOOK:SRC-000503",
+    "BOOK:SRC-000527",
+    "REPORT:SRC-000527"
+  ],
+  "new_hash_warnings": [],
+  "publish": {
+    "release": "3.17.0",
+    "written": 273,
+    "readback_passed": 273,
+    "backup": "/Users/yujianfeng/Documents/Codex/2026-12-04/criminal-law-reading-skill-criminal-law/work/all-book-skill-integration/backup-before-3.17.0",
+    "manifest": "/Users/yujianfeng/Documents/Codex/2026-12-04/criminal-law-reading-skill-criminal-law/work/all-book-skill-integration/backup-before-3.17.0/manifest.json"
+  }
+}

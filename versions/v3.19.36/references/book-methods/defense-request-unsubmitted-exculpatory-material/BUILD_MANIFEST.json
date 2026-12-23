@@ -1,0 +1,39 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "24482810f371cb74870b55c4fc699e4d7fbee4da85391ed4311d3b81ae01b2eb",
+    "references/capabilities/request-unsubmitted-exculpatory-material.md": "9c5fd2ea445c5f2c10720b86e882ec79e11f9ed86ec6f83fafa243fcdb3005f6",
+    "references/capability-index.md": "633a0930f873770c7f4cf108ba1ff17272148122ab57aa4c4c7763c5c42624f1",
+    "references/cheatsheet.md": "207bef79bc20015d5ca6a73013abca34131cb73aa5bbcbea77ac92367b08924c",
+    "references/glossary.md": "bb9a22b777d5a38de8cdaab31505577fce961695c4196219ba5ef6f9cbfd2a01",
+    "references/overview.md": "a60470b247d26535cba9f2f80a5e5a01cdd1832b4e393347b02f41b1cb65d51b",
+    "resources/WS-PR04-01.md": "2d32ef3def4922f2024435bdbc03fea2abfd1b50462a932ae4f1931c31b1d53a"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.defense.request-unsubmitted-exculpatory-material",
+  "bundle_sha256": "1fd519a81cb1d25c943cd38670050b041bdd57df9c941f060f3089475e544a41",
+  "variant": "single",
+  "run_id": "run-20261125-121120-48a0be",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 1,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  },
+  "delivery_review_2131": {
+    "previous_run": "run-20261125-090000-7ea96e",
+    "native_or_prior_entry_sha256": "24119eccb45ce08c07b073ea88a38b56378d31a1ac455f2129cac0d0ee9ae4d3",
+    "delivered_entry_sha256": "24482810f371cb74870b55c4fc699e4d7fbee4da85391ed4311d3b81ae01b2eb",
+    "scope": "单任务入口、必要分流及资源版本核对",
+    "recompiled": true
+  }
+}

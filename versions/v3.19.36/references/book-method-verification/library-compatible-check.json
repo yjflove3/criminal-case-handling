@@ -1,0 +1,14 @@
+{
+  "record_count": 1820,
+  "errors": [],
+  "changed": [
+    "COLLECTION:extensions",
+    "COLLECTION:books",
+    "COLLECTION:sources",
+    "COLLECTION:trial",
+    "BOOK:SRC-000503",
+    "BOOK:SRC-000527",
+    "REPORT:SRC-000527"
+  ],
+  "scope": "文件、唯一编号与登记指纹；不核验法律效力、语义归类或方法质量。"
+}

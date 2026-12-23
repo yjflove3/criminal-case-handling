@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.defense.xingbian-jingxihua.witness",
+  "book": {
+    "title": "刑事辩护的专业化与精细化",
+    "author": "刘绍奎",
+    "source_pack": "原书PDF第128—142页",
+    "baseline_tag": "2018-first-edition-2021-print-2"
+  },
+  "entry": {
+    "name": "prepare-witness-interview",
+    "description": "辩护律师准备自行向具体证人收集材料时使用。核身份、同意及必要许可，生成权限表、调查前告知与调查笔录底稿。",
+    "core_principles": [
+      "先核权限再准备",
+      "按实际过程记录"
+    ],
+    "out_of_scope": [
+      "他类调取、在押当事人会见、仅申请人员出庭等相邻任务",
+      "代写证言、作出案件结论和对外联系提交"
+    ],
+    "stop_conditions": [
+      "对象分类、本人同意或必要许可缺失或待核时，给补核项和可考虑的法定路径，暂缓直接调查。",
+      "仅既往作证状态待核时，可做注明须核清的内部底稿，暂缓实际接触。",
+      "已知曾向侦查机关或检察机关作证时，先核申请法院通知出庭；确有不能出庭情形，再依具体条件评估直接调查。"
+    ]
+  },
+  "router_entry": {
+    "name": "xingbian-jingxihua-router",
+    "description": "《刑事辩护的专业化与精细化》的实操方法入口。"
+  },
+  "promotion_budget": 8,
+  "capabilities": [
+    {
+      "capability_id": "cap.defense.prepare-witness-interview",
+      "revision": 2,
+      "status": "active",
+      "slug": "prepare-witness-interview",
+      "title": "辩护律师证人调查底稿",
+      "importance": "high",
+      "importance_rationale": "提供可复核的接触权限与调查记录底稿，覆盖可观察的许可、同意和未实施状态。",
+      "one_liner": "辩护律师准备自行向具体证人收集材料时使用。核身份、同意及必要许可，生成权限表、调查前告知与调查笔录底稿。",
+      "intents": [
+        "准备自行调查证人的权限判断、告知及笔录"
+      ],
+      "keywords": [
+        "证人调查",
+        "权利义务告知",
+        "调查笔录",
+        "许可和同意"
+      ],
+      "card": "cards/prepare-witness-interview.md",
+      "also_read": [],
+      "frontmatter": {
+        "description": "辩护律师准备自行向具体证人收集材料时使用。核身份、同意及必要许可，生成权限表、调查前告知与调查笔录底稿。"
+      },
+      "source_evidence": [
+        {
+          "source_id": "src-xingbian-jingxihua",
+          "location": "第三章第二节，PDF第128—142页",
+          "version_id": "sha256-5500a6b1ae5de320"
+        }
+      ],
+      "promotion": {
+        "destination": "promoted",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "准备证人权限和笔录具有独立意图、可填写产物、无书本依赖、重复使用和可执行评测。"
+      },
+      "resources": [
+        "resources/WS-PR04-02.md",
+        "resources/WS-PR04-03.md"
+      ]
+    }
+  ]
+}

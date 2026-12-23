@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.liyong-evidence-map",
+  "book": {
+    "title": "刑事证据审查三步法则",
+    "author": "李勇",
+    "source_pack": "SRC-000521",
+    "baseline_tag": "2017-ed1-20261206"
+  },
+  "entry": {
+    "name": "liyong-evidence-map",
+    "description": "用已有刑事证据及控辩争点制作控方—辩方—中立评估底稿、双向补查清单与有限论证段；不替代单项排非审查、证据目录编制或真实案件裁判。",
+    "core_principles": [
+      "本入口仅编译第九章三维评估方法，标题中的编译器通用标签不代表覆盖全书所有方法",
+      "资格先行，未知不冒充事实",
+      "控辩双向、逐命题说明推理",
+      "按角色保留权限和结论限度"
+    ],
+    "out_of_scope": [
+      "自动定罪",
+      "纯证据目录",
+      "单项非法证据排除"
+    ],
+    "stop_conditions": [
+      "无材料不作事实判断",
+      "关键资格未核保留条件性分析"
+    ]
+  },
+  "promotion_budget": 8,
+  "capabilities": [
+    {
+      "capability_id": "cap.liyong-evidence-map.issue-map",
+      "revision": 1,
+      "status": "active",
+      "slug": "issue-map",
+      "title": "控辩三维证据综合评估",
+      "importance": "high",
+      "importance_rationale": "第九章完整图示方法，填补控辩双方与综合评估统一交付任务",
+      "one_liner": "逐争点把双方证据、推理缺口与双向补查放进同一底稿",
+      "intents": [
+        "制作控辩三维证据表",
+        "按争点综合评估现有证据",
+        "形成双向补查清单"
+      ],
+      "keywords": [
+        "控辩",
+        "三维图示",
+        "中立评估",
+        "综合分析"
+      ],
+      "card": "cards/issue-map.md",
+      "resources": [
+        "resources/template.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000521",
+          "version_id": "2017-ed1",
+          "location": "第九章印371—381，PDF388—398"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "单入口单能力，测试通过才发布；只本地共享参考"
+      },
+      "also_read": []
+    }
+  ]
+}

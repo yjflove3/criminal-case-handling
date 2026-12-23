@@ -1,0 +1,42 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "9946556ca9c8efece514550f1b21aa1809ae7f3fb732007f23e567da7af9f58f",
+    "references/capabilities/asset-trace.md": "885ded0faafc49f9e85faaf8324e6de841b8b0825ca4760fc715820cd1ef20f6",
+    "references/capabilities/minor-court-check.md": "fc638f870d02f19e787007324a11b28c8daf641431d87c2ce2c38efe49380ad4",
+    "references/capability-index.md": "80ea136e6d5066b124eba1782a61d68fdfe07c8da356894d0688e48ac827dcb9",
+    "references/cheatsheet.md": "5892a0bbfaf3a71acbff3354f8c7bf787f4554e0e09e211a84ddc81871a493e8",
+    "references/glossary.md": "66c9418e99773909c8cb899c1e68ee15279c8ecc0bc611c4a15594c150358afc",
+    "references/overview.md": "7c0a8001c8236ed54745c4565cfd0ead207acd7a656e88689d7aee4501ec3081",
+    "resources/asset-template.md": "b259651eb21e396e7a05d72a0a8ff142646fdea9d9ac9e2a9407e458315e055c",
+    "resources/legal-check.md": "11435275df783d6b0d0c7ddf88ada3ba7e2dc2b5f7f54da9da31002a106fc0ce",
+    "resources/minor-template.md": "394edc99397ff93359d90e51f0540d43563aa1c8468bd897d6ec8521a8eee1b1"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.national-prosecutor-2023",
+  "bundle_sha256": "fb38da478fd49085e520ac89a18ed02ff3a6092d149b8425fc91cec648f14e71",
+  "variant": "single",
+  "run_id": "run-20261206-104627-ed02c2",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 2,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  },
+  "delivery_adaptation": {
+    "reason": "criminal-law-reading methods.md要求标题和首页忠实限定两项任务，不称全书能力",
+    "file": "SKILL.md",
+    "compiler_sha256": "b22af0ab2b7e83a2a5028bc1329e593ab054ab35c82b7c8dc76702b96fc0c3f6",
+    "scope": "标题与首页范围收窄，能力契约不删除",
+    "selection_authority": "主办按已授权本地引用及single-first选择single；生成器user_confirmed不是新增用户逐阶段确认"
+  }
+}

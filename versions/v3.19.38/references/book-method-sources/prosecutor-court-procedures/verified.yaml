@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.prosecutor-court-2015",
+  "book": {
+    "title": "公诉人出庭的方法与技巧",
+    "author": "王勇主编、李勇副主编",
+    "source_pack": "SRC-000512",
+    "baseline_tag": "2015-ed1"
+  },
+  "entry": {
+    "name": "prosecutor-court-procedures",
+    "description": "检察官进行简易程序出庭争议分流、二审上诉及支持抗诉审查和意见制作时使用。内部底稿，不代法院决定；不用于速裁准入、再审或一审通用答辩。",
+    "core_principles": [
+      "全面审查",
+      "争点有材料",
+      "程序决定与建议分开",
+      "保障辩护与审级利益"
+    ],
+    "out_of_scope": [
+      "真实裁判与自动提交",
+      "速裁、再审、一审通用答辩"
+    ],
+    "stop_conditions": [
+      "核心材料缺失仅给条件底稿"
+    ]
+  },
+  "promotion_budget": 8,
+  "capabilities": [
+    {
+      "capability_id": "cap.prosecutor-court-2015.simple-route",
+      "revision": 1,
+      "status": "active",
+      "slug": "simple-route",
+      "title": "简易程序出庭争议分流",
+      "importance": "high",
+      "importance_rationale": "原书独立程序任务；既有通用出庭流程未覆盖完整分支",
+      "one_liner": "简易程序出庭争议分流的内部表、条件意见和待核清单",
+      "intents": [
+        "简易程序出庭争议分流",
+        "simple-route"
+      ],
+      "keywords": [
+        "简易程序出庭争议分流",
+        "simple-route"
+      ],
+      "card": "cards/simple-route.md",
+      "resources": [
+        "resources/legal-check.md",
+        "resources/simple-template.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000512",
+          "version_id": "2015-ed1",
+          "location": "PDF182—196，印174—188"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "单一来源入口，契约各自独立；按本地引用范围交付"
+      }
+    },
+    {
+      "capability_id": "cap.prosecutor-court-2015.appeal-review",
+      "revision": 1,
+      "status": "active",
+      "slug": "appeal-review",
+      "title": "二审检察出庭审查与意见制作",
+      "importance": "high",
+      "importance_rationale": "原书独立程序任务；既有通用出庭流程未覆盖完整分支",
+      "one_liner": "二审检察出庭审查与意见制作的内部表、条件意见和待核清单",
+      "intents": [
+        "二审检察出庭审查与意见制作",
+        "appeal-review"
+      ],
+      "keywords": [
+        "二审检察出庭审查与意见制作",
+        "appeal-review"
+      ],
+      "card": "cards/appeal-review.md",
+      "resources": [
+        "resources/legal-check.md",
+        "resources/appeal-template.md",
+        "resources/protest-template.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000512",
+          "version_id": "2015-ed1",
+          "location": "PDF197—226，印189—218"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "单一来源入口，契约各自独立；按本地引用范围交付"
+      }
+    }
+  ]
+}

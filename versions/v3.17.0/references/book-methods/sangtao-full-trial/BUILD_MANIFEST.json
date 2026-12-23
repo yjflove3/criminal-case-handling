@@ -1,0 +1,48 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "a9ccae8c8ca78310cd5cb70f12fb5f22e6f1472a1c604f8a661bbf53244b083f",
+    "references/capabilities/challenge-evidence.md": "d63e1daa49f2e1db17a3dcf78a243c6a24cbde8118620a46a5414cd674320df1",
+    "references/capabilities/cross-examine.md": "0ef927bc1a183baee5cfc4bb312ccdc44645d2a914d943cdd1b87eff2a6567ca",
+    "references/capabilities/defense-speech.md": "c45389d4d4dbcb79b67cc013496765b4c78830b4d679f810375ed18edf90b204",
+    "references/capabilities/exhibit-evidence.md": "b6cc09516e5ed46825f46a3ae1d645c95f9ff1b79f04f8f3c7c8f1d43795d7ce",
+    "references/capabilities/information-check.md": "5f0d01c5059f860829ae4697a20ef9c15b26a4e5da1843dcbe3f79f8a63dc9cf",
+    "references/capabilities/lawful-coordination.md": "f8b16a89ee4a74f410b21309bbb2fdddc4176d18902b25d9d0d1a71ac3241ca6",
+    "references/capabilities/meeting-communication.md": "e27a43bc3c808eb76d0572494fb2502cf5bb57703a3829632e112f64799c8edf",
+    "references/capabilities/prepare-trial.md": "d2f35d977a41ce11a0771e180ed9178bc7062a4cb38307533a700bc54c9cf13f",
+    "references/capabilities/procedure-issues.md": "bb1b51a3c7b2ad22a3ddcb66be488e6f2669c33467624b45b4b2476a93bd7257",
+    "references/capabilities/prosecutor-opinion.md": "9e9ab762eb7984b3e0e7a7f2edc1e3c364935f69db8cb33f4a59579b96de2498",
+    "references/capabilities/public-response.md": "dd3500dc6a6da893a4a9137de675a484382283b9320e8dac3819176f1a728b19",
+    "references/capabilities/question-plan.md": "7e73a28b159bb693ab7075e2e594cf8a8ff2c7243664bb49484803d5f454ce67",
+    "references/capabilities/reply-issues.md": "9199564b823abed8dea7bd2bffc4a903780e6ecba64bbae1bee0175c78ef0e41",
+    "references/capabilities/review-practice.md": "208ffd44fd13f51716d1f835515799f35bfea5c523a2ee72f1956828c2d71ca1",
+    "references/capability-index.md": "bd8788f76260568a2ec97050b0ad920e0287b8ef77a4091fc48a9a77e1b8d436",
+    "references/cheatsheet.md": "88efb898c6a282f511732cdc325d79efddd4ec3b8a188184c41e0366f032d34b",
+    "references/glossary.md": "da2e0077e7678199f426e2921b926e050e39daac8b6e97bf9cb4ade6a4c79da8",
+    "references/overview.md": "d7b0e686e7d7c438d0660d2809311624575a061cdcf052305593c0b4bce8ed60",
+    "resources/defense-speech.md": "3e832227d51db5f9126c7d901e85c0008987ecd71b351a524399ad43809a8680",
+    "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+    "resources/prosecutor-opinion.md": "ce235d11a02a3e11615748903691687ecc3f466c85c26ffc70fe0997aea8d4c9",
+    "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.sangtao-full",
+  "bundle_sha256": "e376282b16d0317fcf42f0c0561a244711e83fb43f683c97c0d9227f72b29c29",
+  "variant": "single",
+  "run_id": "run-20261205-090502-4cca83",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 14,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

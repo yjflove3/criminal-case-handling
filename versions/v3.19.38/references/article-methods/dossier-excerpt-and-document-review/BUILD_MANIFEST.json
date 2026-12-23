@@ -1,0 +1,42 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "b5af8336407425aaf8a6f12391e46148ee4db2bc520303faf348196e5d04e24c",
+    "references/capabilities/document-diff.md": "348feed729f2b172f9284d19af08ec2f0846d6f998d494061416f285fdd38bc1",
+    "references/capabilities/excerpt-review.md": "1d6b0696322baece0b4e4cecce8976a5c1bbb3ca0f01b21659f77ae3a3f3653d",
+    "references/capability-index.md": "ae0e6458a763b3722fbb2c09edabcdfca3b2e719dc563c25e40afcda201875ba",
+    "references/cheatsheet.md": "5719989bdedec104144702e16d1d850d14ad83a83fd96b16125e430d8dddda85",
+    "references/glossary.md": "e4c468298d472ae74e63c47ec0153d166613482df968021ceccf9a36f44677f9",
+    "references/overview.md": "596800b95c08b2d8c967b98a565857b8d471f17a3b5dd04abbf71551fef8165a",
+    "resources/TPL-SRC000533-03.md": "6c4c449f1ea040d7a8530ccc9f0539fe016c99121c9d7f1779289a766d7c9251",
+    "resources/TPL-SRC000533-04.md": "712d0f7aada68b9c8af1de5b92808a4f58a76b5cf2ef986c3a8e35a04a902f39"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.src000533",
+  "bundle_sha256": "256d64184e0856374ff60afe426eb671ada8d8a615c3ebe3f517732f96421881",
+  "variant": "single",
+  "run_id": "run-20261208-002116-1cdebb",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 2,
+    "promoted_count": 0,
+    "capability_count": 2,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  },
+  "delivery_adaptation": {
+    "date": "2026-12-08",
+    "reason": "编译通用模板误称全书；按本批文章与角色缩窄首页，能力与资源契约未改",
+    "file": "SKILL.md",
+    "before_sha256": "cf99b79dcbfe859764469c8faa2b4a1fe4774fc12d679cc59962bc8e4ff40eb7",
+    "after_sha256": "b5af8336407425aaf8a6f12391e46148ee4db2bc520303faf348196e5d04e24c",
+    "mode_choice": "编排者依用户直接接入刑事办案的授权选择内部single模块；非用户逐项选型"
+  }
+}

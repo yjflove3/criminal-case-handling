@@ -1,0 +1,37 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "2e85ebfbe463af04e841ed37dd9fa6f3c8b35e9318ed610847453ab806006500",
+    "references/capabilities/confession-corroboration-check.md": "a09644801699a3144dd5036d70b51502b2971a9463b15aab8cbebb2130590300",
+    "references/capability-index.md": "f8629b988be4df017a0b2f937fcf3565c4786b776033bc75b9d30fcbda138525",
+    "references/cheatsheet.md": "16be10fedbce8a3fbb2646110892634e68e77bbf06753baef8926192539be5e9",
+    "references/glossary.md": "22527f257bd6aaf321806a46fbdc4de304a8676273ed8439d5ba721830bb1ea6",
+    "references/overview.md": "28cc49cd89d5afd214065589a2a8adefce5265c5f5ce0343a39f849b47d3071f",
+    "resources/confession-review-template.md": "95a75a4b9e4b5b781164d9aceadae053edb3c4f264229e342de5496b269e1421",
+    "resources/legal-check.md": "e867ae7ecb71fe27a88c032fa1333207640a82e60c1c0b8cba67befce6a17266"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.src000501",
+  "bundle_sha256": "74568e8c73213c8c4fabef4a7a75d154c4b2d75d6c9274e8ffb5e345fe1fbb2e",
+  "variant": "single",
+  "run_id": "run-20261204-195913-4bfaaa",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 2,
+    "promoted_count": 0,
+    "capability_count": 1,
+    "reasons": [
+      "专业阅读交接在本地交付范围内选择single"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": false,
+    "preserve_strategy_on_update": true
+  },
+  "delivery_adaptation": {
+    "reason": "编译器固定标题适配为单项方法；专业阅读交接选single，无额外用户模式确认",
+    "original_skill_sha256": "eb74907ebe12c73c5213e1d68ff4aaad2a4c0f78d415fa91c888a3f6979806ee"
+  }
+}

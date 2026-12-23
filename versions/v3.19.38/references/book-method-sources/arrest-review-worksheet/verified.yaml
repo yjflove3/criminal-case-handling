@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.arrest-review-worksheet",
+  "book": {
+    "title": "刑事案件审查逮捕指引·通用方法",
+    "author": "最高人民检察院侦查监督厅",
+    "source_pack": "SRC-000522",
+    "baseline_tag": "2015-ed1-20261206"
+  },
+  "entry": {
+    "name": "arrest-review-worksheet",
+    "description": "在公安提请批准逮捕阶段，区分一般、法定应捕与严重违令路径，整理证据和社会危险性核查底稿、补证清单及律师不捕意见；不用于逮捕后的羁押必要性审查或具体罪名量刑计算。",
+    "core_principles": [
+      "按逮捕路径分别审查",
+      "危险事实须有证据并比较取保控制",
+      "按制作主体输出有限意见"
+    ],
+    "out_of_scope": [
+      "逮捕后羁押必要性",
+      "具体罪名标准",
+      "监察移送决定逮捕"
+    ],
+    "stop_conditions": [
+      "阶段未知先补项",
+      "核心材料缺失不下确定结论"
+    ]
+  },
+  "promotion_budget": 8,
+  "capabilities": [
+    {
+      "capability_id": "cap.arrest-review-worksheet.review",
+      "revision": 2,
+      "status": "active",
+      "slug": "review",
+      "title": "审查逮捕分支与社会危险性底稿",
+      "importance": "high",
+      "importance_rationale": "通用方法完整连续来源，可防止统一三要件误用",
+      "one_liner": "将逮捕分支、证据、风险及替代控制写成可复核的底稿",
+      "intents": [
+        "审查公安提捕材料",
+        "制作社会危险性核查表",
+        "写不捕法律意见工作稿"
+      ],
+      "keywords": [
+        "审查逮捕",
+        "社会危险性",
+        "不批准逮捕",
+        "提捕"
+      ],
+      "card": "cards/review.md",
+      "resources": [
+        "resources/legal.md",
+        "resources/worksheet.md",
+        "resources/defense-opinion.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000522",
+          "version_id": "2015-ed1",
+          "location": "通用方法PDF12—39，重点14、17—38"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "单入口单能力，按局部适配测试并本地共享参考"
+      },
+      "also_read": []
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+schema_version: 1
+bundle_id: bundle.src000501
+book:
+  title: 供述可信度与补强核查（刑事审讯与供述第5版来源方法）
+  author: Fred E. Inbau 等；刘涛等译
+  source_pack: SRC-000501
+  baseline_tag: 2026-12-04-r2
+entry:
+  name: src000501-confession-review
+  description: 当需要根据《刑事审讯与供述》第5版核对供述细节、信息污染及形成过程并填写内部审查表时使用；公安、检察官、法官、律师分支分别处理，不用于讯问技巧脚本、定罪或自动排除。
+  core_principles:
+  - 内容可靠性、取得过程、外部支持分列。
+  - 未公开不等于只有实施者知悉，核对四时点与传播渠道。
+  - 原书外国法与中国规范分别标记；禁止将欺骗取供用作操作建议。
+  - 输出内部底稿；四角色下一动作依职权区分。
+  out_of_scope:
+  - 本书九步法及米兰达历史仅走概览，不执行本方法。
+  - 全案定罪、自动排除、正式诉讼文书及欺骗取供脚本。
+  stop_conditions:
+  - 无任何可定位材料时仅列缺件；部分材料可完成部分表格。
+  - 存在违法取证线索时转合法性审查，仍可完成无关事实核对。
+router_entry:
+  name: src000501-source-router
+  description: 当需要根据《刑事审讯与供述》第5版核对供述细节、信息污染及形成过程并填写内部审查表时使用；公安、检察官、法官、律师分支分别处理，不用于讯问技巧脚本、定罪或自动排除。
+promotion_budget: 2
+capabilities:
+- capability_id: cap.src000501.confession-corroboration-check
+  revision: 2
+  status: active
+  slug: confession-corroboration-check
+  title: 供述可信度与补强核查
+  importance: critical
+  importance_rationale: 全书第四部分核心任务；口供缺外部印证时直接影响审查与补查方向，遗漏后果高。
+  one_liner: 分开核对供述内容、形成过程和外部支持，填写带来源时序与角色动作的内部底稿。
+  intents:
+  - 判断口供是否可信
+  - 核查补强是否充分
+  - 列出补查方向与可信度缺口
+  keywords:
+  - 供述可信度
+  - 虚假供述
+  - 补强
+  - 附属补强
+  - 细节来源
+  - confession corroboration
+  - false confession
+  also_read: []
+  card: cards/confession-corroboration-check.md
+  frontmatter:
+    description: 当卷内主要是口供、需分辨内容真实与取得自愿并核查补强时使用；不用于讯问技巧设计或中国法排除结论。触发词：只有口供能不能定、补强够不够、他怎么会知道这个细节。
+    tags:
+    - evidence-review
+    - confession
+    - internal-worksheet
+  source_evidence:
+  - source_id: SRC-000501
+    location: ch15 印刷322—358 / PDF345—381；ch13 印刷171—312；ch16 印刷359—375
+  resources:
+  - resources/legal-check.md
+  - resources/confession-review-template.md
+  promotion:
+    destination: router
+    gate:
+      independent_intent: true
+      independent_contract: true
+      independent_run: true
+      independent_reuse: false
+      independent_eval: true
+    notes: 五项中前3及独立评测通过；因既有两个邻近能力，保持一个来源入口，不新增全局晋级入口；仅本地交付。

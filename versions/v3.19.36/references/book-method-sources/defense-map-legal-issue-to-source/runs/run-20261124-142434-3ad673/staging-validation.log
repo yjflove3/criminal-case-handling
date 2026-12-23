@@ -1,0 +1,6 @@
+  skill: .staging-run-20261124-142434-3ad673-map-legal-issue-to-source   46 行    1661 字节
+
+共扫描 6 个 .md，其中 1 个 SKILL.md
+WARN  [name-dir] outputs/method-skills/.staging-run-20261124-142434-3ad673-map-legal-issue-to-source/SKILL.md: name `map-legal-issue-to-source` 与目录名 `.staging-run-20261124-142434-3ad673-map-legal-issue-to-source` 不一致
+
+结果: 0 errors, 1 warnings

@@ -1,0 +1,36 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "1850cf6ba1fb4477a40518ff661968ddc965d71b47a4981121358e6e091820b5",
+    "references/capabilities/appeal-review.md": "a9fc9dc9907bf36bd2708e3bd947c72ba8cce48997e3fe195e6d3cc1028d9f7d",
+    "references/capabilities/simple-route.md": "e6b83da72e9ffdb2c9520380d806757bfe255fd789a810ba09bc05b61d2639a9",
+    "references/capability-index.md": "23354ed5b1db2a79c8f1742bfd6cf2b451f513c60f6b50f3a9e8fa1838e86140",
+    "references/cheatsheet.md": "284f4aed053065b743270910605fd010a28eedc63b6cc22dc7c96f048392495b",
+    "references/glossary.md": "8f7ae5fd894c86b60a4bfc3a0b46ac8e255f6fd53f9c6717d71d8fa59e7f239c",
+    "references/overview.md": "5ebae9a951dc55c139274242ee18ebf2989a0743ccb729de23227bf6d27dfde7",
+    "resources/appeal-template.md": "552b4d490869a2a366c9a695754b4d7b945887f21aa73765cf319cfc5879d66a",
+    "resources/legal-check.md": "432bd6d7ba37e119efea10e81a56369833340b222216e2621ae0558cc7f82f53",
+    "resources/protest-template.md": "d9747038b402684c5cd9ac2ce5d2e508d5fca274ae140962173e313798d9dfce",
+    "resources/simple-template.md": "76f393fb9cbc51d9f71a8d3d5a628bd2a9605c6aa0de0d2d613a01c13e11392b"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.prosecutor-court-2015",
+  "bundle_sha256": "f9f4e2913bf24e986c96e0d0c75b854360599cbb51c9ad905c4795779c3a3fe2",
+  "variant": "single",
+  "run_id": "run-20261205-160018-413b57",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 2,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

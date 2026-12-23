@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.weston-argument-audit",
+  "book": {
+    "title": "论证是一门学问（实际正文：论证规则，第2版）",
+    "author": "Anthony Weston",
+    "source_pack": "SRC-000514",
+    "baseline_tag": "2026-12-06-full-body"
+  },
+  "entry": {
+    "name": "weston-argument-audit",
+    "description": "审查一段文字的前提、推理与结论限度；按举例、类比、权威、因果、演绎及定义分支输出内部复核意见与克制改写。",
+    "core_principles": [
+      "前提真实性与形式有效性分开",
+      "保留反方、反例、竞争解释和缺材料",
+      "仅作一般论证内部复核"
+    ],
+    "out_of_scope": [
+      "直接决定罪名、责任、证据可采性或证明标准",
+      "代作完整正式法律文书"
+    ],
+    "stop_conditions": [
+      "缺原句和理由时只索取最小材料",
+      "待核前提不得改成事实"
+    ]
+  },
+  "promotion_budget": 8,
+  "capabilities": [
+    {
+      "capability_id": "cap.weston-argument-audit.argument-audit",
+      "revision": 1,
+      "status": "active",
+      "slug": "argument-audit",
+      "title": "论证前提、推理与结论限度审查",
+      "importance": "high",
+      "importance_rationale": "形成跨文稿可重复执行的审查记录，原有法律写作与归责任务不承担此通用逐步审查契约",
+      "one_liner": "拆前提、选分支、检验反例、限制结论并改写",
+      "intents": [
+        "这段话能推出结论吗",
+        "因果解释还缺什么",
+        "检查类比和专家引用",
+        "检查定义边界"
+      ],
+      "keywords": [
+        "前提",
+        "论证",
+        "因果",
+        "类比",
+        "演绎",
+        "定义"
+      ],
+      "card": "cards/argument-audit.md",
+      "resources": [
+        "resources/template01.md",
+        "resources/template02.md",
+        "resources/template03.md",
+        "resources/source-map.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000514",
+          "version_id": "body-1992-ed2",
+          "location": "chapter2—12，段落见source-map.md"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "single-first；本地主动检索参考，不写正式adoptions；须实际输出测试完成后才发布"
+      },
+      "also_read": []
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+  skill: .staging-run-20261125-084741-2b506f-native   49 行    2187 字节
+
+共扫描 8 个 .md，其中 1 个 SKILL.md
+WARN  [name-dir] work/review-2.12/prepare-witness-interview/.staging-run-20261125-084741-2b506f-native/SKILL.md: name `prepare-witness-interview` 与目录名 `.staging-run-20261125-084741-2b506f-native` 不一致
+
+结果: 0 errors, 1 warnings

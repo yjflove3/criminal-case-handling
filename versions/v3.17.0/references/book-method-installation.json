@@ -1,0 +1,2954 @@
+{
+  "schema_version": 1,
+  "release": "3.17.0",
+  "installed_on": "2026-12-06",
+  "packages": [
+    {
+      "bundle_id": "bundle.src000501",
+      "source_id": "SRC-000501",
+      "name": "src000501-confession-review",
+      "canonical_root": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/供述审查/SRC-000501/src000501-confession-review",
+      "runtime_root": "references/book-methods/src000501-confession-review",
+      "source_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000501-刑事审讯与供述第5版/cangjie-work/.cangjie/capabilities/verified.yaml",
+      "source_snapshot": "references/book-method-sources/src000501-confession-review",
+      "files": {
+        ".DS_Store": "4bc5bea83610f1c5d3bb972d6cd2b262bdeb1a93c60a1c55030f357478a8abe3",
+        "BUILD_MANIFEST.json": "8e3412249dfcb1e0626d0e2af64f9bea7098cdf22a3e6febee9eed5daf815cda",
+        "SKILL.md": "2e85ebfbe463af04e841ed37dd9fa6f3c8b35e9318ed610847453ab806006500",
+        "references/capability-index.md": "f8629b988be4df017a0b2f937fcf3565c4786b776033bc75b9d30fcbda138525",
+        "references/overview.md": "28cc49cd89d5afd214065589a2a8adefce5265c5f5ce0343a39f849b47d3071f",
+        "references/.DS_Store": "a245b3519547f496c9ee82a8b52c0c5ffbb9f2e895e958f50e4b3c415fe2cd18",
+        "references/glossary.md": "22527f257bd6aaf321806a46fbdc4de304a8676273ed8439d5ba721830bb1ea6",
+        "references/cheatsheet.md": "16be10fedbce8a3fbb2646110892634e68e77bbf06753baef8926192539be5e9",
+        "resources/legal-check.md": "e867ae7ecb71fe27a88c032fa1333207640a82e60c1c0b8cba67befce6a17266",
+        "resources/confession-review-template.md": "95a75a4b9e4b5b781164d9aceadae053edb3c4f264229e342de5496b269e1421",
+        "references/capabilities/confession-corroboration-check.md": "a09644801699a3144dd5036d70b51502b2971a9463b15aab8cbebb2130590300"
+      },
+      "source_files": {
+        "verified.yaml": "74568e8c73213c8c4fabef4a7a75d154c4b2d75d6c9274e8ffb5e345fe1fbb2e",
+        "cards/confession-corroboration-check.md": "0c6a4dd5529f1ec9f0ea8e2082c48cf6ceb087ec0ca46a32bc8e42a2d0bd24db",
+        "resources/legal-check.md": "e867ae7ecb71fe27a88c032fa1333207640a82e60c1c0b8cba67befce6a17266",
+        "resources/confession-review-template.md": "95a75a4b9e4b5b781164d9aceadae053edb3c4f264229e342de5496b269e1421"
+      },
+      "evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000501-刑事审讯与供述第5版/验收记录.md",
+      "evaluation_sha256": "ae4779e690772f09144278e66dc47856a3b3d268e2c3c0b9cc65b8041fd36c10",
+      "canonical_files": {
+        ".DS_Store": "4bc5bea83610f1c5d3bb972d6cd2b262bdeb1a93c60a1c55030f357478a8abe3",
+        "BUILD_MANIFEST.json": "8e3412249dfcb1e0626d0e2af64f9bea7098cdf22a3e6febee9eed5daf815cda",
+        "SKILL.md": "2e85ebfbe463af04e841ed37dd9fa6f3c8b35e9318ed610847453ab806006500",
+        "references/capability-index.md": "f8629b988be4df017a0b2f937fcf3565c4786b776033bc75b9d30fcbda138525",
+        "references/overview.md": "28cc49cd89d5afd214065589a2a8adefce5265c5f5ce0343a39f849b47d3071f",
+        "references/.DS_Store": "a245b3519547f496c9ee82a8b52c0c5ffbb9f2e895e958f50e4b3c415fe2cd18",
+        "references/glossary.md": "22527f257bd6aaf321806a46fbdc4de304a8676273ed8439d5ba721830bb1ea6",
+        "references/cheatsheet.md": "16be10fedbce8a3fbb2646110892634e68e77bbf06753baef8926192539be5e9",
+        "resources/legal-check.md": "e867ae7ecb71fe27a88c032fa1333207640a82e60c1c0b8cba67befce6a17266",
+        "resources/confession-review-template.md": "95a75a4b9e4b5b781164d9aceadae053edb3c4f264229e342de5496b269e1421",
+        "references/capabilities/confession-corroboration-check.md": "a09644801699a3144dd5036d70b51502b2971a9463b15aab8cbebb2130590300"
+      }
+    },
+    {
+      "bundle_id": "bundle.src000502",
+      "source_id": "SRC-000502",
+      "name": "src000502-referral-preparation",
+      "canonical_root": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/供述审查/SRC-000502/src000502-referral-preparation",
+      "runtime_root": "references/book-methods/src000502-referral-preparation",
+      "source_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000502-审讯和供述心理学手册/cangjie-work/.cangjie/capabilities/verified.yaml",
+      "source_snapshot": "references/book-method-sources/src000502-referral-preparation",
+      "files": {
+        "BUILD_MANIFEST.json": "08e706dd0f0a1a5a659e75052ae16f7d7cde725198b907c9d90a758feb62e0b1",
+        "SKILL.md": "37c25841cddd904322f09c50c020d9e977556d5cc3540ccf8a8e83046cc75a73",
+        "references/capability-index.md": "0d7ac59c0c44a7ff7c0472024277141c6736b95bbc61e31ab5473ff722a9662d",
+        "references/overview.md": "3110bae46c68bd66131bc4554d2f66c2cc7d60a7c2cd05b4ebcb5674d8701435",
+        "references/glossary.md": "8b84ef165bdda2ce9be50d7a26e6b8c2749d34afb94208df1f14582ea51f6f30",
+        "references/cheatsheet.md": "f678758e18e76f7f33fe7d0f3716ffdb9656ab8400b40789a6fe422ab9cb9689",
+        "resources/referral-template.md": "831a2133547fdafb0864d36cacb22669e5d585194b208982ac70c19cfc10f1ff",
+        "resources/legal-check.md": "f5cb9427ef4fb06956dd6a105310d8e566afd128589ee8ec151710a36482647c",
+        "references/capabilities/referral-preparation.md": "9a4e520104cd39b0da2c6e3de9ba6064a98d7d3eb8ab576846bbcdd1081fb8c4"
+      },
+      "source_files": {
+        "verified.yaml": "508367cc8cc4ce31d474cfc46363f82b86d07e9b150ff91f452d9bfc0f519e24",
+        "cards/referral-preparation.md": "785c4cbe6d4998c1d7da74c5e98ad014077a61cd25f63ca22e5b578334ba41db",
+        "resources/referral-template.md": "831a2133547fdafb0864d36cacb22669e5d585194b208982ac70c19cfc10f1ff",
+        "resources/legal-check.md": "f5cb9427ef4fb06956dd6a105310d8e566afd128589ee8ec151710a36482647c"
+      },
+      "evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000502-审讯和供述心理学手册/验收记录.md",
+      "evaluation_sha256": "5c924d00b37877f449e0940b1ef5a3e99a23ffefe184440105f1bebb69c444d2",
+      "canonical_files": {
+        "BUILD_MANIFEST.json": "08e706dd0f0a1a5a659e75052ae16f7d7cde725198b907c9d90a758feb62e0b1",
+        "SKILL.md": "37c25841cddd904322f09c50c020d9e977556d5cc3540ccf8a8e83046cc75a73",
+        "references/capability-index.md": "0d7ac59c0c44a7ff7c0472024277141c6736b95bbc61e31ab5473ff722a9662d",
+        "references/overview.md": "3110bae46c68bd66131bc4554d2f66c2cc7d60a7c2cd05b4ebcb5674d8701435",
+        "references/glossary.md": "8b84ef165bdda2ce9be50d7a26e6b8c2749d34afb94208df1f14582ea51f6f30",
+        "references/cheatsheet.md": "f678758e18e76f7f33fe7d0f3716ffdb9656ab8400b40789a6fe422ab9cb9689",
+        "resources/referral-template.md": "831a2133547fdafb0864d36cacb22669e5d585194b208982ac70c19cfc10f1ff",
+        "resources/legal-check.md": "f5cb9427ef4fb06956dd6a105310d8e566afd128589ee8ec151710a36482647c",
+        "references/capabilities/referral-preparation.md": "9a4e520104cd39b0da2c6e3de9ba6064a98d7d3eb8ab576846bbcdd1081fb8c4"
+      }
+    },
+    {
+      "bundle_id": "bundle.src000503",
+      "source_id": "SRC-000503",
+      "name": "src000503-question-record-audit",
+      "canonical_root": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/供述审查/SRC-000503/src000503-question-record-audit",
+      "runtime_root": "references/book-methods/src000503-question-record-audit",
+      "source_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000503-心理突破/cangjie-work/.cangjie/capabilities/verified.yaml",
+      "source_snapshot": "references/book-method-sources/src000503-question-record-audit",
+      "files": {
+        "BUILD_MANIFEST.json": "501d1d7a41b20ec9c61bf9a01e290e1453dddbdd8c5529d4a413542ad81551b0",
+        "SKILL.md": "c30909c378c2818a7987513967acbff69dfdc65fe1116146212bc5786b9a9fb4",
+        "references/capability-index.md": "54c214fe2abf65ef537df52ea7ab1ea73b335bdaa748a0a32d85150816435d8a",
+        "references/overview.md": "931b3234a809680ff7a2c735e6c0e40c340ec283fb967fa68d56b52c7d1d6095",
+        "references/glossary.md": "f7c0d93fbf5f2da41cf64dc2ebb3cef9ca4c965817ae14f9bc51e4fd40d190b4",
+        "references/cheatsheet.md": "b74e42aa4d6196d02c5024883d0337f3a9c5bb22fb17a90c10842e09918af093",
+        "resources/legal-check.md": "76bada3becd0f4a71a39dd77356eaf5e5ea7f4f81a389f817dec3c2eea74f25e",
+        "resources/audit-template.md": "7baa06ae991e3ffac42e9dc0f7491b4bbf7c3721f19d114c4f749e598f864da9",
+        "references/capabilities/question-record-audit.md": "8a8b96a3478805f33716eb7fb992af15480c89b06101a2058d9f5ce35e673d88"
+      },
+      "source_files": {
+        "verified.yaml": "bd6c01a138fa7e6148c1685eb44361f4e4386d612a40c4bcf261bec82fa28c68",
+        "cards/question-record-audit.md": "ee79570e177543b9b3d7e5c883970c75b41d9ab54ee1a2d6f303d334f3d0077f",
+        "resources/legal-check.md": "76bada3becd0f4a71a39dd77356eaf5e5ea7f4f81a389f817dec3c2eea74f25e",
+        "resources/audit-template.md": "7baa06ae991e3ffac42e9dc0f7491b4bbf7c3721f19d114c4f749e598f864da9"
+      },
+      "evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000503-心理突破/验收记录.md",
+      "evaluation_sha256": "30e59e0f3791263ab4e2ba3f48662c3dad64654fd00c7f2c286bab76b6e533ae",
+      "canonical_files": {
+        "BUILD_MANIFEST.json": "501d1d7a41b20ec9c61bf9a01e290e1453dddbdd8c5529d4a413542ad81551b0",
+        "SKILL.md": "c30909c378c2818a7987513967acbff69dfdc65fe1116146212bc5786b9a9fb4",
+        "references/capability-index.md": "54c214fe2abf65ef537df52ea7ab1ea73b335bdaa748a0a32d85150816435d8a",
+        "references/overview.md": "931b3234a809680ff7a2c735e6c0e40c340ec283fb967fa68d56b52c7d1d6095",
+        "references/glossary.md": "f7c0d93fbf5f2da41cf64dc2ebb3cef9ca4c965817ae14f9bc51e4fd40d190b4",
+        "references/cheatsheet.md": "b74e42aa4d6196d02c5024883d0337f3a9c5bb22fb17a90c10842e09918af093",
+        "resources/legal-check.md": "76bada3becd0f4a71a39dd77356eaf5e5ea7f4f81a389f817dec3c2eea74f25e",
+        "resources/audit-template.md": "7baa06ae991e3ffac42e9dc0f7491b4bbf7c3721f19d114c4f749e598f864da9",
+        "references/capabilities/question-record-audit.md": "8a8b96a3478805f33716eb7fb992af15480c89b06101a2058d9f5ce35e673d88"
+      }
+    },
+    {
+      "bundle_id": "bundle.interrogation-psychology",
+      "source_id": "SRC-000504",
+      "name": "interrogation-psychology-review",
+      "canonical_root": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/供述审查/SRC-000504/interrogation-psychology-review",
+      "runtime_root": "references/book-methods/interrogation-psychology-review",
+      "source_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/cangjie-work/.cangjie/capabilities/verified.yaml",
+      "source_snapshot": "references/book-method-sources/interrogation-psychology-review",
+      "files": {
+        "BUILD_MANIFEST.json": "f19b76588cfdedd5257eadf2839e8eefd707265ed9cd6dac5b5b12f4fafac751",
+        "SKILL.md": "76dcc00cdffa4acbc48208ec09e62e7d006aebb432e3e3efc48c6169a079746b",
+        "references/capability-index.md": "2469b38de56d9e34fdf2af4fc0e7d41cd2a41e87a86eb46ec043cb06c03306fd",
+        "references/overview.md": "afd73c261e2aced39e6683aae6bc5064b8f56d1c4cc784070723403a24dae2cd",
+        "references/glossary.md": "a390df4c145ae5c6728a3f4474ce7a47571a82f3979c26b9b69c529cf6c5d9b0",
+        "references/cheatsheet.md": "93f711e0fb50b64d31c6020ac5e3e8b7448207c9af56e296c187c04761e3a4e9",
+        "resources/record-timeline-template.md": "00e987104ce832b2f514ec7164bbf145c9a3c454e9f13c8b3557fc35da0ef945",
+        "resources/role-use.md": "48fcf423bdcab1964b5a9860dbabc387625e67d3f607ed9ebec0bed302b35fb2",
+        "references/capabilities/victim-statement.md": "80273365624f98aba2e66e41794d98cfbc34563a61c8b7a1c66dec727b98fb31",
+        "references/capabilities/question-provenance.md": "d355e09f6d6758efa14bf13f90807e5a398ba7dad3cf3d3d0b9e5ee964001b7a",
+        "references/capabilities/silence-review.md": "66c8f01ada5d0f5187834e72e842ad97992dd6c2a944b0e8153fef529672f395",
+        "references/capabilities/interview-voluntariness.md": "a6a88e13af4ff7b5c7080f737fb78b611f331b0939ad2257f32df95bfd1d9954",
+        "references/capabilities/statement-versions.md": "0ab3f27ad993db39330f34c528bf75ef6a768f6247f9687e0ba40d2ae3314819",
+        "references/capabilities/interview-record.md": "7b9193f22a2abca8e0d9b1a4ebf753bcf32561cad2f065b029ae74116fdc0ea4",
+        "references/capabilities/detail-origin.md": "30178ab716ee5e4aaa42e43891c9356851e6bb05c541932b0ce1cabb95612476",
+        "references/capabilities/witness-statement.md": "040ef7724edcd0c0a6cf86caec79326c9de50c7163b0cc3cbe37f83b8f554d27",
+        "references/capabilities/materials-review.md": "6f68cf6ac51556abb6abbdeb49c2ad56d45cabc82cb3c81b68cb34fe8504ed5a"
+      },
+      "source_files": {
+        "verified.yaml": "e1f054542a2f0d03b82fa2a8c9a2f9d7b136323c8fe24f7a6667d354b2ff64cf",
+        "cards/victim-statement.md": "80273365624f98aba2e66e41794d98cfbc34563a61c8b7a1c66dec727b98fb31",
+        "cards/question-provenance.md": "d355e09f6d6758efa14bf13f90807e5a398ba7dad3cf3d3d0b9e5ee964001b7a",
+        "cards/silence-review.md": "66c8f01ada5d0f5187834e72e842ad97992dd6c2a944b0e8153fef529672f395",
+        "cards/interview-voluntariness.md": "a6a88e13af4ff7b5c7080f737fb78b611f331b0939ad2257f32df95bfd1d9954",
+        "cards/statement-versions.md": "0ab3f27ad993db39330f34c528bf75ef6a768f6247f9687e0ba40d2ae3314819",
+        "cards/interview-record.md": "bb2d528e3071a52b29aad4860588ef18459bfc8afeaa171586a781c4b209bfb3",
+        "cards/detail-origin.md": "30178ab716ee5e4aaa42e43891c9356851e6bb05c541932b0ce1cabb95612476",
+        "cards/witness-statement.md": "040ef7724edcd0c0a6cf86caec79326c9de50c7163b0cc3cbe37f83b8f554d27",
+        "cards/materials-review.md": "6f68cf6ac51556abb6abbdeb49c2ad56d45cabc82cb3c81b68cb34fe8504ed5a",
+        "resources/record-timeline-template.md": "00e987104ce832b2f514ec7164bbf145c9a3c454e9f13c8b3557fc35da0ef945",
+        "resources/role-use.md": "48fcf423bdcab1964b5a9860dbabc387625e67d3f607ed9ebec0bed302b35fb2"
+      },
+      "evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+      "evaluation_sha256": "c8180302098bc37f91a7eea992e71217663db2bc705324bc63ac5b4739dc59a8",
+      "canonical_files": {
+        "BUILD_MANIFEST.json": "f19b76588cfdedd5257eadf2839e8eefd707265ed9cd6dac5b5b12f4fafac751",
+        "SKILL.md": "76dcc00cdffa4acbc48208ec09e62e7d006aebb432e3e3efc48c6169a079746b",
+        "references/capability-index.md": "2469b38de56d9e34fdf2af4fc0e7d41cd2a41e87a86eb46ec043cb06c03306fd",
+        "references/overview.md": "afd73c261e2aced39e6683aae6bc5064b8f56d1c4cc784070723403a24dae2cd",
+        "references/glossary.md": "a390df4c145ae5c6728a3f4474ce7a47571a82f3979c26b9b69c529cf6c5d9b0",
+        "references/cheatsheet.md": "93f711e0fb50b64d31c6020ac5e3e8b7448207c9af56e296c187c04761e3a4e9",
+        "resources/record-timeline-template.md": "00e987104ce832b2f514ec7164bbf145c9a3c454e9f13c8b3557fc35da0ef945",
+        "resources/role-use.md": "48fcf423bdcab1964b5a9860dbabc387625e67d3f607ed9ebec0bed302b35fb2",
+        "references/capabilities/victim-statement.md": "80273365624f98aba2e66e41794d98cfbc34563a61c8b7a1c66dec727b98fb31",
+        "references/capabilities/question-provenance.md": "d355e09f6d6758efa14bf13f90807e5a398ba7dad3cf3d3d0b9e5ee964001b7a",
+        "references/capabilities/silence-review.md": "66c8f01ada5d0f5187834e72e842ad97992dd6c2a944b0e8153fef529672f395",
+        "references/capabilities/interview-voluntariness.md": "a6a88e13af4ff7b5c7080f737fb78b611f331b0939ad2257f32df95bfd1d9954",
+        "references/capabilities/statement-versions.md": "0ab3f27ad993db39330f34c528bf75ef6a768f6247f9687e0ba40d2ae3314819",
+        "references/capabilities/interview-record.md": "7b9193f22a2abca8e0d9b1a4ebf753bcf32561cad2f065b029ae74116fdc0ea4",
+        "references/capabilities/detail-origin.md": "30178ab716ee5e4aaa42e43891c9356851e6bb05c541932b0ce1cabb95612476",
+        "references/capabilities/witness-statement.md": "040ef7724edcd0c0a6cf86caec79326c9de50c7163b0cc3cbe37f83b8f554d27",
+        "references/capabilities/materials-review.md": "6f68cf6ac51556abb6abbdeb49c2ad56d45cabc82cb3c81b68cb34fe8504ed5a"
+      }
+    },
+    {
+      "bundle_id": "bundle.arrest-review-worksheet",
+      "source_id": "SRC-000522",
+      "name": "arrest-review-worksheet",
+      "canonical_root": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/审查逮捕/SRC-000522/arrest-review-worksheet",
+      "runtime_root": "references/book-methods/arrest-review-worksheet",
+      "source_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/审查逮捕/SRC-000522/仓颉源包/verified.yaml",
+      "source_snapshot": "references/book-method-sources/arrest-review-worksheet",
+      "files": {
+        "BUILD_MANIFEST.json": "6e2f200ef5313cce31e6cb10359a5062da5258c81976adc8c2b8b3fb51ec8793",
+        "SKILL.md": "f2dd05ad1d66776bf2723993abde42fdd835c980c75b2a6143cb67fb29e73ae0",
+        "references/capability-index.md": "5a3b2b25d7b0804434931d7c2566324e5a33e423a3d6b61cf3d1b518843d9bcc",
+        "references/overview.md": "b5bfdd5a225cb420c90edb04437194c8884a3e551fbfa0f1e423c993a7ada230",
+        "references/glossary.md": "f4aaf659a65e0bfa156fa8c7db42de4cbfff3e2bfc42d77a1978c6418dca1980",
+        "references/cheatsheet.md": "04f23761f0e759d7171c8ff1abe4eae1fe84750ebf1c8ce1261ad07b14f561f6",
+        "resources/worksheet.md": "1e92a2ec844544e97e5b4d42f07a96610bb1e17bf6f27780e183aefac5117b19",
+        "resources/defense-opinion.md": "756d6a358529512a5f4b49783f3fae992ebe2b2459886f8f1f612030378ac387",
+        "resources/legal.md": "d58f79714d7727f05d7e564d552c4e04733fd41ebef77148265e8b07ad763283",
+        "references/capabilities/review.md": "abfa372b408ac9bd3e87a909e4e3288f9befcdec9869798149dbe4c622ff3f91"
+      },
+      "source_files": {
+        "verified.yaml": "defec27c0c966908258051e9d16e537e2d48a938cec5e549f06186700858d7a4",
+        "cards/review.md": "d89018239f52bbbe2a335c9f722faafa1cbf7e3baf9c4dd647a6978521e227f5",
+        "resources/worksheet.md": "1e92a2ec844544e97e5b4d42f07a96610bb1e17bf6f27780e183aefac5117b19",
+        "resources/defense-opinion.md": "756d6a358529512a5f4b49783f3fae992ebe2b2459886f8f1f612030378ac387",
+        "resources/legal.md": "d58f79714d7727f05d7e564d552c4e04733fd41ebef77148265e8b07ad763283"
+      },
+      "evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/SRC-000522-刑事案件审查逮捕指引/独立测试记录.md",
+      "evaluation_sha256": "fb483c10558a161fca16b106a32ec13bef93c6ba8da19fb92e21113eb06ea1cb",
+      "canonical_files": {
+        "BUILD_MANIFEST.json": "6e2f200ef5313cce31e6cb10359a5062da5258c81976adc8c2b8b3fb51ec8793",
+        "SKILL.md": "f2dd05ad1d66776bf2723993abde42fdd835c980c75b2a6143cb67fb29e73ae0",
+        "references/capability-index.md": "5a3b2b25d7b0804434931d7c2566324e5a33e423a3d6b61cf3d1b518843d9bcc",
+        "references/overview.md": "b5bfdd5a225cb420c90edb04437194c8884a3e551fbfa0f1e423c993a7ada230",
+        "references/glossary.md": "f4aaf659a65e0bfa156fa8c7db42de4cbfff3e2bfc42d77a1978c6418dca1980",
+        "references/cheatsheet.md": "04f23761f0e759d7171c8ff1abe4eae1fe84750ebf1c8ce1261ad07b14f561f6",
+        "resources/worksheet.md": "1e92a2ec844544e97e5b4d42f07a96610bb1e17bf6f27780e183aefac5117b19",
+        "resources/defense-opinion.md": "756d6a358529512a5f4b49783f3fae992ebe2b2459886f8f1f612030378ac387",
+        "resources/legal.md": "d58f79714d7727f05d7e564d552c4e04733fd41ebef77148265e8b07ad763283",
+        "references/capabilities/review.md": "abfa372b408ac9bd3e87a909e4e3288f9befcdec9869798149dbe4c622ff3f91"
+      }
+    },
+    {
+      "bundle_id": "bundle.sangtao-full",
+      "source_id": "SRC-000505",
+      "name": "sangtao-full-trial",
+      "canonical_root": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/庭审全流程/SRC-000505/sangtao-full-trial",
+      "runtime_root": "references/book-methods/sangtao-full-trial",
+      "source_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/庭审全流程/SRC-000505/仓颉源包/verified.yaml",
+      "source_snapshot": "references/book-method-sources/sangtao-full-trial",
+      "files": {
+        "BUILD_MANIFEST.json": "78383f3eab5f1fc691e84ec2f4294c7f2d64260dd92f2702abe4f8f9629191c5",
+        "SKILL.md": "a9ccae8c8ca78310cd5cb70f12fb5f22e6f1472a1c604f8a661bbf53244b083f",
+        "references/capability-index.md": "bd8788f76260568a2ec97050b0ad920e0287b8ef77a4091fc48a9a77e1b8d436",
+        "references/overview.md": "d7b0e686e7d7c438d0660d2809311624575a061cdcf052305593c0b4bce8ed60",
+        "references/glossary.md": "da2e0077e7678199f426e2921b926e050e39daac8b6e97bf9cb4ade6a4c79da8",
+        "references/cheatsheet.md": "88efb898c6a282f511732cdc325d79efddd4ec3b8a188184c41e0366f032d34b",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8",
+        "resources/prosecutor-opinion.md": "ce235d11a02a3e11615748903691687ecc3f466c85c26ffc70fe0997aea8d4c9",
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/defense-speech.md": "3e832227d51db5f9126c7d901e85c0008987ecd71b351a524399ad43809a8680",
+        "references/capabilities/question-plan.md": "7e73a28b159bb693ab7075e2e594cf8a8ff2c7243664bb49484803d5f454ce67",
+        "references/capabilities/challenge-evidence.md": "d63e1daa49f2e1db17a3dcf78a243c6a24cbde8118620a46a5414cd674320df1",
+        "references/capabilities/public-response.md": "dd3500dc6a6da893a4a9137de675a484382283b9320e8dac3819176f1a728b19",
+        "references/capabilities/lawful-coordination.md": "f8b16a89ee4a74f410b21309bbb2fdddc4176d18902b25d9d0d1a71ac3241ca6",
+        "references/capabilities/prepare-trial.md": "d2f35d977a41ce11a0771e180ed9178bc7062a4cb38307533a700bc54c9cf13f",
+        "references/capabilities/meeting-communication.md": "e27a43bc3c808eb76d0572494fb2502cf5bb57703a3829632e112f64799c8edf",
+        "references/capabilities/exhibit-evidence.md": "b6cc09516e5ed46825f46a3ae1d645c95f9ff1b79f04f8f3c7c8f1d43795d7ce",
+        "references/capabilities/prosecutor-opinion.md": "9e9ab762eb7984b3e0e7a7f2edc1e3c364935f69db8cb33f4a59579b96de2498",
+        "references/capabilities/defense-speech.md": "c45389d4d4dbcb79b67cc013496765b4c78830b4d679f810375ed18edf90b204",
+        "references/capabilities/information-check.md": "5f0d01c5059f860829ae4697a20ef9c15b26a4e5da1843dcbe3f79f8a63dc9cf",
+        "references/capabilities/review-practice.md": "208ffd44fd13f51716d1f835515799f35bfea5c523a2ee72f1956828c2d71ca1",
+        "references/capabilities/reply-issues.md": "9199564b823abed8dea7bd2bffc4a903780e6ecba64bbae1bee0175c78ef0e41",
+        "references/capabilities/cross-examine.md": "0ef927bc1a183baee5cfc4bb312ccdc44645d2a914d943cdd1b87eff2a6567ca",
+        "references/capabilities/procedure-issues.md": "bb1b51a3c7b2ad22a3ddcb66be488e6f2669c33467624b45b4b2476a93bd7257"
+      },
+      "source_files": {
+        "verified.yaml": "e376282b16d0317fcf42f0c0561a244711e83fb43f683c97c0d9227f72b29c29",
+        "cards/question-plan.md": "694f71eb36076aea868a27bd22f7b1b13caedf0f4d2549a09e7df59b703dc5f9",
+        "cards/challenge-evidence.md": "ccf9511fa39665fb00b729bd98bae1cf58de6b23ef05b3304b1098c5e51c6125",
+        "cards/public-response.md": "232947990a2909c1d63f60e0022cf4d295dc9e5f640ac23aa99d58e90fa18a1e",
+        "cards/lawful-coordination.md": "959116d02b84eac428e4e63365cd45dcf34fe9f0483f0f84b6c902795e986d76",
+        "cards/prepare-trial.md": "d142ee7b873f30b23b776a059378f6e5e83234ecd3020d6245758e890ffff991",
+        "cards/meeting-communication.md": "5d841afc76ee9f2ce21b7d85a94ab29bdc1df5447ac70f37444037d9f9a8fa69",
+        "cards/exhibit-evidence.md": "2b52c213e02996401a5af1a78b9eda8c2206082512e0032c7d7680ee766939d9",
+        "cards/prosecutor-opinion.md": "e932f2b4f3c30c2cc0c14fd3efbd2266ca3e43570a34f6f30838a0ef06c21cd0",
+        "cards/defense-speech.md": "3c588e6724564cd4e9e3a1c78c9bef858ef4c87515e4e22d737e29bcc647856a",
+        "cards/information-check.md": "d669ec933e4e6020de8bb4f9de27a9e5a82ef42fd1ce50feea7b38c0291216c8",
+        "cards/review-practice.md": "7063d7d43a2908f6a929a4ea6e1b554e6054c16b3232b9ed43cc24430ba3d353",
+        "cards/reply-issues.md": "63889c5a9de1383351b315ceb140169dd8c3ef0fa0fcd0ea8a798963f5eb2265",
+        "cards/cross-examine.md": "363fcf86e8096462c4c1e33e9140a4a4fc13a9cf714b23801a0214266165378d",
+        "cards/procedure-issues.md": "9b4996cf8435440d0fda120cdbebfde41ffcc1400b4f132e6aaf94f9df2000ec",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8",
+        "resources/prosecutor-opinion.md": "ce235d11a02a3e11615748903691687ecc3f466c85c26ffc70fe0997aea8d4c9",
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/defense-speech.md": "3e832227d51db5f9126c7d901e85c0008987ecd71b351a524399ad43809a8680"
+      },
+      "evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+      "evaluation_sha256": "51c5d3fd5d9a396f8d6002d3ff8aaab5c29a7c1ef167f5121ec4fa0a2b194456",
+      "canonical_files": {
+        "BUILD_MANIFEST.json": "78383f3eab5f1fc691e84ec2f4294c7f2d64260dd92f2702abe4f8f9629191c5",
+        "SKILL.md": "a9ccae8c8ca78310cd5cb70f12fb5f22e6f1472a1c604f8a661bbf53244b083f",
+        "references/capability-index.md": "bd8788f76260568a2ec97050b0ad920e0287b8ef77a4091fc48a9a77e1b8d436",
+        "references/overview.md": "d7b0e686e7d7c438d0660d2809311624575a061cdcf052305593c0b4bce8ed60",
+        "references/glossary.md": "da2e0077e7678199f426e2921b926e050e39daac8b6e97bf9cb4ade6a4c79da8",
+        "references/cheatsheet.md": "88efb898c6a282f511732cdc325d79efddd4ec3b8a188184c41e0366f032d34b",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8",
+        "resources/prosecutor-opinion.md": "ce235d11a02a3e11615748903691687ecc3f466c85c26ffc70fe0997aea8d4c9",
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/defense-speech.md": "3e832227d51db5f9126c7d901e85c0008987ecd71b351a524399ad43809a8680",
+        "references/capabilities/question-plan.md": "7e73a28b159bb693ab7075e2e594cf8a8ff2c7243664bb49484803d5f454ce67",
+        "references/capabilities/challenge-evidence.md": "d63e1daa49f2e1db17a3dcf78a243c6a24cbde8118620a46a5414cd674320df1",
+        "references/capabilities/public-response.md": "dd3500dc6a6da893a4a9137de675a484382283b9320e8dac3819176f1a728b19",
+        "references/capabilities/lawful-coordination.md": "f8b16a89ee4a74f410b21309bbb2fdddc4176d18902b25d9d0d1a71ac3241ca6",
+        "references/capabilities/prepare-trial.md": "d2f35d977a41ce11a0771e180ed9178bc7062a4cb38307533a700bc54c9cf13f",
+        "references/capabilities/meeting-communication.md": "e27a43bc3c808eb76d0572494fb2502cf5bb57703a3829632e112f64799c8edf",
+        "references/capabilities/exhibit-evidence.md": "b6cc09516e5ed46825f46a3ae1d645c95f9ff1b79f04f8f3c7c8f1d43795d7ce",
+        "references/capabilities/prosecutor-opinion.md": "9e9ab762eb7984b3e0e7a7f2edc1e3c364935f69db8cb33f4a59579b96de2498",
+        "references/capabilities/defense-speech.md": "c45389d4d4dbcb79b67cc013496765b4c78830b4d679f810375ed18edf90b204",
+        "references/capabilities/information-check.md": "5f0d01c5059f860829ae4697a20ef9c15b26a4e5da1843dcbe3f79f8a63dc9cf",
+        "references/capabilities/review-practice.md": "208ffd44fd13f51716d1f835515799f35bfea5c523a2ee72f1956828c2d71ca1",
+        "references/capabilities/reply-issues.md": "9199564b823abed8dea7bd2bffc4a903780e6ecba64bbae1bee0175c78ef0e41",
+        "references/capabilities/cross-examine.md": "0ef927bc1a183baee5cfc4bb312ccdc44645d2a914d943cdd1b87eff2a6567ca",
+        "references/capabilities/procedure-issues.md": "bb1b51a3c7b2ad22a3ddcb66be488e6f2669c33467624b45b4b2476a93bd7257"
+      }
+    },
+    {
+      "bundle_id": "bundle.legal-premise-review",
+      "source_id": "SRC-000515",
+      "name": "legal-premise-review",
+      "canonical_root": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/法律论证/SRC-000515/legal-premise-review",
+      "runtime_root": "references/book-methods/legal-premise-review",
+      "source_bundle": "/Users/yujianfeng/Documents/Codex/2026-12-04/criminal-law-reading-skill-criminal-law/work/legal-method-ladder/cangjie-work/bundle/verified.yaml",
+      "source_snapshot": "references/book-method-sources/legal-premise-review",
+      "files": {
+        "BUILD_MANIFEST.json": "6254f84a5335b6c18505d19ec3b40c4a2bf7ad9714159fe4e624a67117422d5e",
+        "SKILL.md": "4dcd4ad157531e6067bfdd1577ab9491af13a0bbce45dcdb27c3696b165ef26e",
+        "references/capability-index.md": "40483a8513d67244fe72684fe12bbbbb6c9b81f6759dcc41d86a682081c2e8fc",
+        "references/overview.md": "facf4636adbdc25bb93ad5199860f81fcabbd6efb4ba098971e4eb4a9b5248ae",
+        "references/glossary.md": "81cc7e9084d31220a188a8cc1a7dd32cd751f162137cf3dd15e425aa83bebe13",
+        "references/cheatsheet.md": "e28ebd325d2dd29745045106accfd1b94f4ae17e05b70a670a2f76bb027a5553",
+        "resources/template.md": "94641de7a19e4e34b405f92ac1e4277a5f8ed49a69339f36765926d3857b62a1",
+        "resources/source-map.md": "d110c154d758664bcd993d21a19c2515c40fa191f4db15059dcbe94d4d9d67e3",
+        "references/capabilities/premise-review.md": "51e5b921b61f7cf9a7b0dbfccee361ee38e6a301733fe3268fc9e5f2f02de0a6"
+      },
+      "source_files": {
+        "verified.yaml": "3e4bed8165ea605ae36827218e9871ced09ad7973ac0eccfd8458e5f78e15639",
+        "cards/premise-review.md": "03f16ba7b483e6a3c5abd6a779077c0bc2fc3252e4320b7ed1d592595ea231ce",
+        "resources/template.md": "94641de7a19e4e34b405f92ac1e4277a5f8ed49a69339f36765926d3857b62a1",
+        "resources/source-map.md": "847a5eac2136f78cafe5624ab3b68c87fa5b5843c5680b8d424e66746b30af2e"
+      },
+      "evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-06-SRC-000515/方法实际输出测试.md",
+      "evaluation_sha256": "4912468b5890acf70c19f2968b0774fad71401b50deea0d7ffa408003b13663b",
+      "canonical_files": {
+        "BUILD_MANIFEST.json": "6254f84a5335b6c18505d19ec3b40c4a2bf7ad9714159fe4e624a67117422d5e",
+        "SKILL.md": "4dcd4ad157531e6067bfdd1577ab9491af13a0bbce45dcdb27c3696b165ef26e",
+        "references/capability-index.md": "40483a8513d67244fe72684fe12bbbbb6c9b81f6759dcc41d86a682081c2e8fc",
+        "references/overview.md": "facf4636adbdc25bb93ad5199860f81fcabbd6efb4ba098971e4eb4a9b5248ae",
+        "references/glossary.md": "81cc7e9084d31220a188a8cc1a7dd32cd751f162137cf3dd15e425aa83bebe13",
+        "references/cheatsheet.md": "e28ebd325d2dd29745045106accfd1b94f4ae17e05b70a670a2f76bb027a5553",
+        "resources/template.md": "94641de7a19e4e34b405f92ac1e4277a5f8ed49a69339f36765926d3857b62a1",
+        "resources/source-map.md": "d110c154d758664bcd993d21a19c2515c40fa191f4db15059dcbe94d4d9d67e3",
+        "references/capabilities/premise-review.md": "51e5b921b61f7cf9a7b0dbfccee361ee38e6a301733fe3268fc9e5f2f02de0a6"
+      }
+    },
+    {
+      "bundle_id": "bundle.weston-argument-audit",
+      "source_id": "SRC-000514",
+      "name": "weston-argument-audit",
+      "canonical_root": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/论证审查/SRC-000514/weston-argument-audit",
+      "runtime_root": "references/book-methods/weston-argument-audit",
+      "source_bundle": "/Users/yujianfeng/Documents/Codex/2026-12-04/criminal-law-reading-skill-criminal-law/work/argument-weston/cangjie-work/bundle/verified.yaml",
+      "source_snapshot": "references/book-method-sources/weston-argument-audit",
+      "files": {
+        "BUILD_MANIFEST.json": "01a4a55bb41dcc875b4c50ce889f2bbcc5285f5c2fa06082eddc1c3334e56d89",
+        "SKILL.md": "6d44da20aa0f757756b1fba7ba27c1e0d7193dc5e0a4ee4c7ebb4b2b2b2b4215",
+        "references/capability-index.md": "312432db9a3d8def83c12451b894909049386364addb80f85f4f7ffb802691ea",
+        "references/overview.md": "35a2c22c3e88dcd2b63105e7cdda3febaeaa529e1d2480892d69b4591d253d0b",
+        "references/glossary.md": "14f14a275e789660737b0d307ea20780041248ee436cbad90abd3db1edd1d85a",
+        "references/cheatsheet.md": "3594d55c78111fa5246c7e82f3c4cab797c7ff43297f36aff5d485eb158da6fb",
+        "resources/source-map.md": "d36be01eaa5da5abf36e8cd59bd00fe588e954615d888a8b52eaeefc37be3743",
+        "resources/template01.md": "e0e49da1bce27c68c00657f5db1b429995e70751132aa0c95046f27df2ed47ed",
+        "resources/template02.md": "dbeca5c8c1aa45e6ddae0338fca5cb76f76568453c330b67d24c86e8280ae0e7",
+        "resources/template03.md": "e3ae29ebeda35d559a4dca47ba82f354b81e8e789f992127cac2b9a4a31a6f9e",
+        "references/capabilities/argument-audit.md": "014d34ded510a1dba547b8e3343b6892fa9eedafb8cc67a3dcb0e2f3a8ccb1d3"
+      },
+      "source_files": {
+        "verified.yaml": "c8111fa229c2a872c52c68334e32d24a3384d4c4f24f748c77ebca3bbacd21ce",
+        "cards/argument-audit.md": "6866f49eab2dbfb4a976612de5307b0119d885caa202a23776042cfdf57b9ad9",
+        "resources/source-map.md": "63c410046edcd98a2015d09bba68e737b2428f6872ced8a9745fd95b0dcde833",
+        "resources/template01.md": "e0e49da1bce27c68c00657f5db1b429995e70751132aa0c95046f27df2ed47ed",
+        "resources/template02.md": "dbeca5c8c1aa45e6ddae0338fca5cb76f76568453c330b67d24c86e8280ae0e7",
+        "resources/template03.md": "e3ae29ebeda35d559a4dca47ba82f354b81e8e789f992127cac2b9a4a31a6f9e"
+      },
+      "evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-06-SRC-000514-论证是一门学问/方法实际输出测试.md",
+      "evaluation_sha256": "02f4c788694c68490bd12e7f42abadbb1e0fd1c04497f2f1eb011c04bccbfbd5",
+      "canonical_files": {
+        "BUILD_MANIFEST.json": "47426df2f065851781a474a8f1d1f1608976e416f715c72875a95248504f3e8f",
+        "SKILL.md": "6d44da20aa0f757756b1fba7ba27c1e0d7193dc5e0a4ee4c7ebb4b2b2b2b4215",
+        "references/capability-index.md": "312432db9a3d8def83c12451b894909049386364addb80f85f4f7ffb802691ea",
+        "references/overview.md": "35a2c22c3e88dcd2b63105e7cdda3febaeaa529e1d2480892d69b4591d253d0b",
+        "references/glossary.md": "14f14a275e789660737b0d307ea20780041248ee436cbad90abd3db1edd1d85a",
+        "references/cheatsheet.md": "3594d55c78111fa5246c7e82f3c4cab797c7ff43297f36aff5d485eb158da6fb",
+        "resources/source-map.md": "63c410046edcd98a2015d09bba68e737b2428f6872ced8a9745fd95b0dcde833",
+        "resources/template01.md": "e0e49da1bce27c68c00657f5db1b429995e70751132aa0c95046f27df2ed47ed",
+        "resources/template02.md": "dbeca5c8c1aa45e6ddae0338fca5cb76f76568453c330b67d24c86e8280ae0e7",
+        "resources/template03.md": "e3ae29ebeda35d559a4dca47ba82f354b81e8e789f992127cac2b9a4a31a6f9e",
+        "references/capabilities/argument-audit.md": "014d34ded510a1dba547b8e3343b6892fa9eedafb8cc67a3dcb0e2f3a8ccb1d3"
+      },
+      "installation_adaptation": "来源链接绝对化；原卡片、步骤和其他资源不变"
+    },
+    {
+      "bundle_id": "bundle.kennedy-witness-2002",
+      "source_id": "SRC-000510",
+      "name": "kennedy-witness-practice",
+      "canonical_root": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/证人询问/SRC-000510/kennedy-witness-practice",
+      "runtime_root": "references/book-methods/kennedy-witness-practice",
+      "source_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/证人询问/SRC-000510/仓颉源包/verified.yaml",
+      "source_snapshot": "references/book-method-sources/kennedy-witness-practice",
+      "files": {
+        "BUILD_MANIFEST.json": "da3f99deee6a09b8c7d613c0555c1decbc5bb395906077db41b78eee347173d9",
+        "SKILL.md": "3e39cc46e6462049f041855a3a2e612434e3d50127e58077148db9bbed05454c",
+        "references/capability-index.md": "aa4ced58066fc1f773aa4706279ac047be0ae16481d513a3c144cf5a69dccda5",
+        "references/overview.md": "dec37a88083a0317a4bb22f5dae5cb85a8b47df97d98079bbff76291df650da9",
+        "references/glossary.md": "9cd3699e05c2eb83edbf5ab4fe4c43f0cd88db26587884775424495e7de1e0dd",
+        "references/cheatsheet.md": "4ec7e5674bba2f8e5664ee2142e578d1a8a1d43312e798dd88839986d341e5df",
+        "resources/reuse-map.md": "fb4d0da87f1f56cddb6afe90bd2965d89b028a6636714f7bfdd5548b1f467870",
+        "resources/witness-preparation-worksheet.md": "df127388fb09f0433b7cc9a3330c84b597f20c605f54b5d23b8c520496726325",
+        "resources/direct-plan-worksheet.md": "3f6e1e32d6eea9bb0fdb75691f1714c760eba56e26ebf26fecf8bdaa86955242",
+        "resources/cross-decision-worksheet.md": "41cbc2039a7f35c07afef9ec1371b94b76988b6b9822c0109e3df8c8a48cc583",
+        "resources/source-map.md": "341dd15b1f895b3e0ada7e39022d53d50e0d447ed913d80365ecdb44a725023b",
+        "resources/exhibit-foundation-worksheet.md": "ec6405c8c67f3001221a389f8b36d30d676d8394278e16f471553bbc0006cbf1",
+        "resources/legal-check.md": "5a89ea530265fa1429bbb55daccd6b8ad77fe76973eeceb1eaf145f217831bea",
+        "resources/objection-record-worksheet.md": "a040c80676ed025b72e84b7d0db4dedc5256ed55710e3da72f5e78fba469e82c",
+        "references/capabilities/witness-preparation.md": "12a12b2ac1e5dc02a77052fc91a90ec60cf45afc1f7dcdda56bb9931f688450a",
+        "references/capabilities/cross-decision.md": "5525e87577694c348ce4ffc6355a4d261aefc9f14fb6777b8852659c0e541bba",
+        "references/capabilities/direct-plan.md": "6235ba5afac6f9711ada5752fa13925f4ea774540778a6af586bd5d24d99dea9",
+        "references/capabilities/objection-record.md": "8efba8c46d6326ae97668a779d7be16a3989c0774959507b42cb67cd355cf784",
+        "references/capabilities/exhibit-foundation.md": "78ee66ea3e07fda1c789def8e11d1040e7c30cb61fab4ec1204478342a1cb35b"
+      },
+      "source_files": {
+        "verified.yaml": "80908f683d60146426df4397f0cd00998c9de6ccd7d1c15dcd830052217b427d",
+        "cards/witness-preparation.md": "0e04192c0b47c70adb639a7ce4047b4530944958eff6e43a7f2d569a71177387",
+        "cards/cross-decision.md": "3f4f5180c6fe87653d3ebf46e2f120624d1fb024b8c8392eaff5ab66ce4fe447",
+        "cards/direct-plan.md": "89f46a13ebb59957fae7077b41e58f1459b9409d57935db3ab1b43903908c8ed",
+        "cards/objection-record.md": "aa86d2cfd6baee34f5eb4299842f0d00db07adf43abf47b0322c502ee798613a",
+        "cards/exhibit-foundation.md": "e4d883ea9b8c7ec3d8fe2ad206dfe2358d613a1d859ab31a03132d939032f485",
+        "resources/reuse-map.md": "fb4d0da87f1f56cddb6afe90bd2965d89b028a6636714f7bfdd5548b1f467870",
+        "resources/witness-preparation-worksheet.md": "df127388fb09f0433b7cc9a3330c84b597f20c605f54b5d23b8c520496726325",
+        "resources/direct-plan-worksheet.md": "3f6e1e32d6eea9bb0fdb75691f1714c760eba56e26ebf26fecf8bdaa86955242",
+        "resources/cross-decision-worksheet.md": "41cbc2039a7f35c07afef9ec1371b94b76988b6b9822c0109e3df8c8a48cc583",
+        "resources/source-map.md": "341dd15b1f895b3e0ada7e39022d53d50e0d447ed913d80365ecdb44a725023b",
+        "resources/exhibit-foundation-worksheet.md": "ec6405c8c67f3001221a389f8b36d30d676d8394278e16f471553bbc0006cbf1",
+        "resources/legal-check.md": "5a89ea530265fa1429bbb55daccd6b8ad77fe76973eeceb1eaf145f217831bea",
+        "resources/objection-record-worksheet.md": "a040c80676ed025b72e84b7d0db4dedc5256ed55710e3da72f5e78fba469e82c"
+      },
+      "evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000510-证人询问/验收报告.md",
+      "evaluation_sha256": "91fe0a13c7697f93f7648bfea5e309201b273976373e5ef4eba7231bf3e764ea",
+      "canonical_files": {
+        "BUILD_MANIFEST.json": "da3f99deee6a09b8c7d613c0555c1decbc5bb395906077db41b78eee347173d9",
+        "SKILL.md": "3e39cc46e6462049f041855a3a2e612434e3d50127e58077148db9bbed05454c",
+        "references/capability-index.md": "aa4ced58066fc1f773aa4706279ac047be0ae16481d513a3c144cf5a69dccda5",
+        "references/overview.md": "dec37a88083a0317a4bb22f5dae5cb85a8b47df97d98079bbff76291df650da9",
+        "references/glossary.md": "9cd3699e05c2eb83edbf5ab4fe4c43f0cd88db26587884775424495e7de1e0dd",
+        "references/cheatsheet.md": "4ec7e5674bba2f8e5664ee2142e578d1a8a1d43312e798dd88839986d341e5df",
+        "resources/reuse-map.md": "fb4d0da87f1f56cddb6afe90bd2965d89b028a6636714f7bfdd5548b1f467870",
+        "resources/witness-preparation-worksheet.md": "df127388fb09f0433b7cc9a3330c84b597f20c605f54b5d23b8c520496726325",
+        "resources/direct-plan-worksheet.md": "3f6e1e32d6eea9bb0fdb75691f1714c760eba56e26ebf26fecf8bdaa86955242",
+        "resources/cross-decision-worksheet.md": "41cbc2039a7f35c07afef9ec1371b94b76988b6b9822c0109e3df8c8a48cc583",
+        "resources/source-map.md": "341dd15b1f895b3e0ada7e39022d53d50e0d447ed913d80365ecdb44a725023b",
+        "resources/exhibit-foundation-worksheet.md": "ec6405c8c67f3001221a389f8b36d30d676d8394278e16f471553bbc0006cbf1",
+        "resources/legal-check.md": "5a89ea530265fa1429bbb55daccd6b8ad77fe76973eeceb1eaf145f217831bea",
+        "resources/objection-record-worksheet.md": "a040c80676ed025b72e84b7d0db4dedc5256ed55710e3da72f5e78fba469e82c",
+        "references/capabilities/witness-preparation.md": "12a12b2ac1e5dc02a77052fc91a90ec60cf45afc1f7dcdda56bb9931f688450a",
+        "references/capabilities/cross-decision.md": "5525e87577694c348ce4ffc6355a4d261aefc9f14fb6777b8852659c0e541bba",
+        "references/capabilities/direct-plan.md": "6235ba5afac6f9711ada5752fa13925f4ea774540778a6af586bd5d24d99dea9",
+        "references/capabilities/objection-record.md": "8efba8c46d6326ae97668a779d7be16a3989c0774959507b42cb67cd355cf784",
+        "references/capabilities/exhibit-foundation.md": "78ee66ea3e07fda1c789def8e11d1040e7c30cb61fab4ec1204478342a1cb35b"
+      }
+    },
+    {
+      "bundle_id": "bundle.liyong-evidence-map",
+      "source_id": "SRC-000521",
+      "name": "liyong-evidence-map",
+      "canonical_root": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/证据综合审查/SRC-000521/liyong-evidence-map",
+      "runtime_root": "references/book-methods/liyong-evidence-map",
+      "source_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/证据综合审查/SRC-000521/仓颉源包/verified.yaml",
+      "source_snapshot": "references/book-method-sources/liyong-evidence-map",
+      "files": {
+        "BUILD_MANIFEST.json": "e11c102a8c3542bc304d96ecfe5ba3fb9cc914c2639f2dabfc433dd96f2c52d9",
+        "SKILL.md": "55d1fe070315cc189fe16ec4ba6ee0bb6b074dcdd94f625565dbfa6b7cd8e22f",
+        "references/capability-index.md": "56c95d4aac4f47348ecfcbb61ac8037c51b4c2b9251ace3b51cf302a2d7fe2f9",
+        "references/overview.md": "6c065ae4bef34714fc95e2229a7d3360058a3ba29117bbeeca3e9bf5ae6b7078",
+        "references/glossary.md": "e8d990bcd81efcefbc2476b48df323cf47eb61be14db8be575608ed089b983d4",
+        "references/cheatsheet.md": "17201fcbafaf24d6c25b67c82bd262f5453a3713bd5c1447903b05b11a6fd5b8",
+        "resources/template.md": "2ee03e9de87bc8427ddffacacf1cf06035d148a4a569603750e18bf1cf90a7b9",
+        "references/capabilities/issue-map.md": "86c722677f691891ccd61c2f2423d38872e3e29c0fc1d67a54261614606dc7c7"
+      },
+      "source_files": {
+        "verified.yaml": "07b8569c2a5da8b240b1c8975a602ed78248fbd8a969f9bc31f43ef35d8db5fc",
+        "cards/issue-map.md": "49d3d79abed1f6d5aa75a3e82f5d4e675c06be4679c5bc6be49a52ee53c4f047",
+        "resources/template.md": "2ee03e9de87bc8427ddffacacf1cf06035d148a4a569603750e18bf1cf90a7b9"
+      },
+      "evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/SRC-000521-刑事证据审查三步法则/方法与模板实际试填.md",
+      "evaluation_sha256": "bb017cb9ce981242bb376c35a418b763da69069932ed279aeb7b31d15261e3fd",
+      "canonical_files": {
+        "BUILD_MANIFEST.json": "e11c102a8c3542bc304d96ecfe5ba3fb9cc914c2639f2dabfc433dd96f2c52d9",
+        "SKILL.md": "55d1fe070315cc189fe16ec4ba6ee0bb6b074dcdd94f625565dbfa6b7cd8e22f",
+        "references/capability-index.md": "56c95d4aac4f47348ecfcbb61ac8037c51b4c2b9251ace3b51cf302a2d7fe2f9",
+        "references/overview.md": "6c065ae4bef34714fc95e2229a7d3360058a3ba29117bbeeca3e9bf5ae6b7078",
+        "references/glossary.md": "e8d990bcd81efcefbc2476b48df323cf47eb61be14db8be575608ed089b983d4",
+        "references/cheatsheet.md": "17201fcbafaf24d6c25b67c82bd262f5453a3713bd5c1447903b05b11a6fd5b8",
+        "resources/template.md": "2ee03e9de87bc8427ddffacacf1cf06035d148a4a569603750e18bf1cf90a7b9",
+        "references/capabilities/issue-map.md": "86c722677f691891ccd61c2f2423d38872e3e29c0fc1d67a54261614606dc7c7"
+      }
+    },
+    {
+      "bundle_id": "bundle.prosecutor-court-2015",
+      "source_id": "SRC-000512",
+      "name": "prosecutor-court-procedures",
+      "canonical_root": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/02-检察官/出庭程序/SRC-000512/prosecutor-court-procedures",
+      "runtime_root": "references/book-methods/prosecutor-court-procedures",
+      "source_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/02-检察官/出庭程序/SRC-000512/仓颉源包/verified.yaml",
+      "source_snapshot": "references/book-method-sources/prosecutor-court-procedures",
+      "files": {
+        "BUILD_MANIFEST.json": "b623b148316eb9c2dd54b066853a06646cdb695cd49fe88ec52b0a0a332bd553",
+        "SKILL.md": "1850cf6ba1fb4477a40518ff661968ddc965d71b47a4981121358e6e091820b5",
+        "references/capability-index.md": "23354ed5b1db2a79c8f1742bfd6cf2b451f513c60f6b50f3a9e8fa1838e86140",
+        "references/overview.md": "5ebae9a951dc55c139274242ee18ebf2989a0743ccb729de23227bf6d27dfde7",
+        "references/glossary.md": "8f7ae5fd894c86b60a4bfc3a0b46ac8e255f6fd53f9c6717d71d8fa59e7f239c",
+        "references/cheatsheet.md": "284f4aed053065b743270910605fd010a28eedc63b6cc22dc7c96f048392495b",
+        "resources/appeal-template.md": "552b4d490869a2a366c9a695754b4d7b945887f21aa73765cf319cfc5879d66a",
+        "resources/legal-check.md": "432bd6d7ba37e119efea10e81a56369833340b222216e2621ae0558cc7f82f53",
+        "resources/simple-template.md": "76f393fb9cbc51d9f71a8d3d5a628bd2a9605c6aa0de0d2d613a01c13e11392b",
+        "resources/protest-template.md": "d9747038b402684c5cd9ac2ce5d2e508d5fca274ae140962173e313798d9dfce",
+        "references/capabilities/appeal-review.md": "a9fc9dc9907bf36bd2708e3bd947c72ba8cce48997e3fe195e6d3cc1028d9f7d",
+        "references/capabilities/simple-route.md": "e6b83da72e9ffdb2c9520380d806757bfe255fd789a810ba09bc05b61d2639a9"
+      },
+      "source_files": {
+        "verified.yaml": "f9f4e2913bf24e986c96e0d0c75b854360599cbb51c9ad905c4795779c3a3fe2",
+        "cards/appeal-review.md": "4b6be9b2fe0a964e1cb4b214af4c598113a3ef2edfcdb61dccb21d5c893f607a",
+        "cards/simple-route.md": "d05e9c6db34830942ba9b83f5e3ddc2f175c3c022d55ed282dcdbdc09d7d5c1d",
+        "resources/appeal-template.md": "552b4d490869a2a366c9a695754b4d7b945887f21aa73765cf319cfc5879d66a",
+        "resources/legal-check.md": "432bd6d7ba37e119efea10e81a56369833340b222216e2621ae0558cc7f82f53",
+        "resources/simple-template.md": "76f393fb9cbc51d9f71a8d3d5a628bd2a9605c6aa0de0d2d613a01c13e11392b",
+        "resources/protest-template.md": "d9747038b402684c5cd9ac2ce5d2e508d5fca274ae140962173e313798d9dfce"
+      },
+      "evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000512-公诉出庭/验收报告.md",
+      "evaluation_sha256": "c401cc806a434acfdb68dc5709fceb5c452fa8a3ad35874895661fdc019e153a",
+      "canonical_files": {
+        "BUILD_MANIFEST.json": "b623b148316eb9c2dd54b066853a06646cdb695cd49fe88ec52b0a0a332bd553",
+        "SKILL.md": "1850cf6ba1fb4477a40518ff661968ddc965d71b47a4981121358e6e091820b5",
+        "references/capability-index.md": "23354ed5b1db2a79c8f1742bfd6cf2b451f513c60f6b50f3a9e8fa1838e86140",
+        "references/overview.md": "5ebae9a951dc55c139274242ee18ebf2989a0743ccb729de23227bf6d27dfde7",
+        "references/glossary.md": "8f7ae5fd894c86b60a4bfc3a0b46ac8e255f6fd53f9c6717d71d8fa59e7f239c",
+        "references/cheatsheet.md": "284f4aed053065b743270910605fd010a28eedc63b6cc22dc7c96f048392495b",
+        "resources/appeal-template.md": "552b4d490869a2a366c9a695754b4d7b945887f21aa73765cf319cfc5879d66a",
+        "resources/legal-check.md": "432bd6d7ba37e119efea10e81a56369833340b222216e2621ae0558cc7f82f53",
+        "resources/simple-template.md": "76f393fb9cbc51d9f71a8d3d5a628bd2a9605c6aa0de0d2d613a01c13e11392b",
+        "resources/protest-template.md": "d9747038b402684c5cd9ac2ce5d2e508d5fca274ae140962173e313798d9dfce",
+        "references/capabilities/appeal-review.md": "a9fc9dc9907bf36bd2708e3bd947c72ba8cce48997e3fe195e6d3cc1028d9f7d",
+        "references/capabilities/simple-route.md": "e6b83da72e9ffdb2c9520380d806757bfe255fd789a810ba09bc05b61d2639a9"
+      }
+    },
+    {
+      "bundle_id": "bundle.national-prosecutor-2023",
+      "source_id": "SRC-000513",
+      "name": "prosecutor-assets-minor-safeguards",
+      "canonical_root": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/02-检察官/财物举证与未成年人保障/SRC-000513/prosecutor-assets-minor-safeguards",
+      "runtime_root": "references/book-methods/prosecutor-assets-minor-safeguards",
+      "source_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/02-检察官/财物举证与未成年人保障/SRC-000513/仓颉源包/verified.yaml",
+      "source_snapshot": "references/book-method-sources/prosecutor-assets-minor-safeguards",
+      "files": {
+        "BUILD_MANIFEST.json": "acca799b85cbed83dd660043f7a62dbe24f4087de140bb9beee44bb554612dd2",
+        "SKILL.md": "9946556ca9c8efece514550f1b21aa1809ae7f3fb732007f23e567da7af9f58f",
+        "references/capability-index.md": "80ea136e6d5066b124eba1782a61d68fdfe07c8da356894d0688e48ac827dcb9",
+        "references/overview.md": "7c0a8001c8236ed54745c4565cfd0ead207acd7a656e88689d7aee4501ec3081",
+        "references/glossary.md": "66c9418e99773909c8cb899c1e68ee15279c8ecc0bc611c4a15594c150358afc",
+        "references/cheatsheet.md": "5892a0bbfaf3a71acbff3354f8c7bf787f4554e0e09e211a84ddc81871a493e8",
+        "resources/asset-template.md": "b259651eb21e396e7a05d72a0a8ff142646fdea9d9ac9e2a9407e458315e055c",
+        "resources/legal-check.md": "11435275df783d6b0d0c7ddf88ada3ba7e2dc2b5f7f54da9da31002a106fc0ce",
+        "resources/minor-template.md": "394edc99397ff93359d90e51f0540d43563aa1c8468bd897d6ec8521a8eee1b1",
+        "references/capabilities/asset-trace.md": "885ded0faafc49f9e85faaf8324e6de841b8b0825ca4760fc715820cd1ef20f6",
+        "references/capabilities/minor-court-check.md": "fc638f870d02f19e787007324a11b28c8daf641431d87c2ce2c38efe49380ad4"
+      },
+      "source_files": {
+        "verified.yaml": "fb38da478fd49085e520ac89a18ed02ff3a6092d149b8425fc91cec648f14e71",
+        "cards/asset-trace.md": "24491e5593e567fd9d4da0a7c4d87e846e161033b6cb15aec954ded773b66cc3",
+        "cards/minor-court-check.md": "a43e9cca12631809eb6bd146c10006bcabf00d856dd49cb00c86d7f231aacd11",
+        "resources/asset-template.md": "b259651eb21e396e7a05d72a0a8ff142646fdea9d9ac9e2a9407e458315e055c",
+        "resources/legal-check.md": "11435275df783d6b0d0c7ddf88ada3ba7e2dc2b5f7f54da9da31002a106fc0ce",
+        "resources/minor-template.md": "394edc99397ff93359d90e51f0540d43563aa1c8468bd897d6ec8521a8eee1b1"
+      },
+      "evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-06-SRC-000513-国家公诉指南/后两编方法与模板验收.md",
+      "evaluation_sha256": "21c3427249d205cdfb89f00f0a95cc8108a5fca695988f6631f5b6f107f23b13",
+      "canonical_files": {
+        "BUILD_MANIFEST.json": "acca799b85cbed83dd660043f7a62dbe24f4087de140bb9beee44bb554612dd2",
+        "SKILL.md": "9946556ca9c8efece514550f1b21aa1809ae7f3fb732007f23e567da7af9f58f",
+        "references/capability-index.md": "80ea136e6d5066b124eba1782a61d68fdfe07c8da356894d0688e48ac827dcb9",
+        "references/overview.md": "7c0a8001c8236ed54745c4565cfd0ead207acd7a656e88689d7aee4501ec3081",
+        "references/glossary.md": "66c9418e99773909c8cb899c1e68ee15279c8ecc0bc611c4a15594c150358afc",
+        "references/cheatsheet.md": "5892a0bbfaf3a71acbff3354f8c7bf787f4554e0e09e211a84ddc81871a493e8",
+        "resources/asset-template.md": "b259651eb21e396e7a05d72a0a8ff142646fdea9d9ac9e2a9407e458315e055c",
+        "resources/legal-check.md": "11435275df783d6b0d0c7ddf88ada3ba7e2dc2b5f7f54da9da31002a106fc0ce",
+        "resources/minor-template.md": "394edc99397ff93359d90e51f0540d43563aa1c8468bd897d6ec8521a8eee1b1",
+        "references/capabilities/asset-trace.md": "885ded0faafc49f9e85faaf8324e6de841b8b0825ca4760fc715820cd1ef20f6",
+        "references/capabilities/minor-court-check.md": "fc638f870d02f19e787007324a11b28c8daf641431d87c2ce2c38efe49380ad4"
+      }
+    }
+  ],
+  "capabilities": [
+    {
+      "bundle_id": "bundle.src000501",
+      "capability_id": "cap.src000501.confession-corroboration-check",
+      "revision": 2,
+      "card_sha256": "0c6a4dd5529f1ec9f0ea8e2082c48cf6ceb087ec0ca46a32bc8e42a2d0bd24db",
+      "resources_sha256": {
+        "resources/confession-review-template.md": "95a75a4b9e4b5b781164d9aceadae053edb3c4f264229e342de5496b269e1421",
+        "resources/legal-check.md": "e867ae7ecb71fe27a88c032fa1333207640a82e60c1c0b8cba67befce6a17266"
+      },
+      "title": "供述可信度与补强核查",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "供述可信度与补强核查（刑事审讯与供述第5版来源方法）",
+        "author": "Fred E. Inbau 等；刘涛等译",
+        "locations": [
+          {
+            "source_id": "SRC-000501",
+            "location": "ch15 印刷322—358 / PDF345—381；ch13 印刷171—312；ch16 印刷359—375"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/src000501-confession-review/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000501-刑事审讯与供述第5版/cangjie-work/.cangjie/capabilities/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000501-刑事审讯与供述第5版/验收记录.md",
+        "compile_run": "run-20261204-195913-4bfaaa"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "公安",
+          "检察官",
+          "法官",
+          "律师"
+        ],
+        "intents": [
+          "判断口供是否可信",
+          "核查补强是否充分",
+          "列出补查方向与可信度缺口"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/src000501-confession-review/references/capabilities/confession-corroboration-check.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000501-刑事审讯与供述第5版/验收记录.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "METHOD:src000501:cap.src000501.confession-corroboration-check",
+      "source_id": "SRC-000501",
+      "runtime_sha256": "a09644801699a3144dd5036d70b51502b2971a9463b15aab8cbebb2130590300"
+    },
+    {
+      "bundle_id": "bundle.src000502",
+      "capability_id": "cap.src000502.referral-preparation",
+      "revision": 1,
+      "card_sha256": "785c4cbe6d4998c1d7da74c5e98ad014077a61cd25f63ca22e5b578334ba41db",
+      "resources_sha256": {
+        "resources/legal-check.md": "f5cb9427ef4fb06956dd6a105310d8e566afd128589ee8ec151710a36482647c",
+        "resources/referral-template.md": "831a2133547fdafb0864d36cacb22669e5d585194b208982ac70c19cfc10f1ff"
+      },
+      "title": "供述形成过程与心理脆弱性转介准备",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "供述形成过程与心理脆弱性转介准备（审讯和供述心理学手册来源方法）",
+        "author": "Gisli H. Gudjonsson；乐国安、李安等译",
+        "locations": [
+          {
+            "source_id": "SRC-000502",
+            "location": "ch4书70—106；ch12书263—284；ch14—15书309—380；ch18书408—469"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/src000502-referral-preparation/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000502-审讯和供述心理学手册/cangjie-work/.cangjie/capabilities/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000502-审讯和供述心理学手册/验收记录.md",
+        "compile_run": "run-20261204-211448-3bfe3f"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "公安",
+          "检察官",
+          "法官",
+          "律师"
+        ],
+        "intents": [
+          "整理供述形成过程与心理脆弱性材料",
+          "准备专业转介问题",
+          "核对事后评估与当时状态的材料联系"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/src000502-referral-preparation/references/capabilities/referral-preparation.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000502-审讯和供述心理学手册/验收记录.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "METHOD:src000502:cap.src000502.referral-preparation",
+      "source_id": "SRC-000502",
+      "runtime_sha256": "9a4e520104cd39b0da2c6e3de9ba6064a98d7d3eb8ab576846bbcdd1081fb8c4"
+    },
+    {
+      "bundle_id": "bundle.src000503",
+      "capability_id": "cap.src000503.question-record-audit",
+      "revision": 1,
+      "card_sha256": "ee79570e177543b9b3d7e5c883970c75b41d9ab54ee1a2d6f303d334f3d0077f",
+      "resources_sha256": {
+        "resources/audit-template.md": "7baa06ae991e3ffac42e9dc0f7491b4bbf7c3721f19d114c4f749e598f864da9",
+        "resources/legal-check.md": "76bada3becd0f4a71a39dd77356eaf5e5ea7f4f81a389f817dec3c2eea74f25e"
+      },
+      "title": "问话预设—回答边界—笔录增量审查",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "问话预设—回答边界—笔录增量审查（心理突破来源方法）",
+        "author": "毕惜茜；编辑者有限转换",
+        "locations": [
+          {
+            "source_id": "SRC-000503",
+            "location": "text00000 P0475—0509；text00004 P0416—0615、P0645—0681；text00005两轮邓宁问答及分析"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/src000503-question-record-audit/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000503-心理突破/cangjie-work/.cangjie/capabilities/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000503-心理突破/验收记录.md",
+        "compile_run": "run-20261204-220154-7a5be8"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "公安",
+          "检察官",
+          "法官",
+          "律师"
+        ],
+        "intents": [
+          "核对问答与笔录语义差异",
+          "审查问题预设与回答边界",
+          "预检拟问与拟记文本"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/src000503-question-record-audit/references/capabilities/question-record-audit.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000503-心理突破/验收记录.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "METHOD:src000503:cap.src000503.question-record-audit",
+      "source_id": "SRC-000503",
+      "runtime_sha256": "8a8b96a3478805f33716eb7fb992af15480c89b06101a2058d9f5ce35e673d88"
+    },
+    {
+      "bundle_id": "bundle.interrogation-psychology",
+      "capability_id": "cap.interrogation-psychology.materials-review",
+      "revision": 1,
+      "card_sha256": "6f68cf6ac51556abb6abbdeb49c2ad56d45cabc82cb3c81b68cb34fe8504ed5a",
+      "resources_sha256": {},
+      "title": "讯问前材料与待核事项审查",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "审讯心理学（第三版）材料审查九项能力",
+        "author": "吴克利",
+        "locations": [
+          {
+            "source_id": "interrogation-psychology-ed3",
+            "version_id": "sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e",
+            "location": "第2章 PDF 19、48–50，第5章 PDF 140–147",
+            "chunk_ids": [
+              "ck-03334fe83270",
+              "ck-302de3aeefca",
+              "ck-285233fbb8e1",
+              "ck-833bdbafdc3a",
+              "ck-9826bf5a41d2",
+              "ck-e72c0e4c81f3"
+            ]
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/interrogation-psychology-review/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/cangjie-work/.cangjie/capabilities/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "compile_run": "run-20261204-235125-ebedb6"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "公安",
+          "检察官",
+          "法官",
+          "律师"
+        ],
+        "intents": [
+          "按争点整理讯问前材料",
+          "从现有案卷列出可复核的待核事项",
+          "查准备材料有何遗漏"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/interrogation-psychology-review/references/capabilities/materials-review.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "METHOD:src000504:cap.interrogation-psychology.materials-review",
+      "source_id": "SRC-000504",
+      "runtime_sha256": "6f68cf6ac51556abb6abbdeb49c2ad56d45cabc82cb3c81b68cb34fe8504ed5a"
+    },
+    {
+      "bundle_id": "bundle.interrogation-psychology",
+      "capability_id": "cap.interrogation-psychology.detail-origin",
+      "revision": 1,
+      "card_sha256": "30178ab716ee5e4aaa42e43891c9356851e6bb05c541932b0ce1cabb95612476",
+      "resources_sha256": {},
+      "title": "陈述细节的见闻、推断和转述归源",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "审讯心理学（第三版）材料审查九项能力",
+        "author": "吴克利",
+        "locations": [
+          {
+            "source_id": "interrogation-psychology-ed3",
+            "version_id": "sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e",
+            "location": "第3章 PDF 119–121，第16章 PDF 374–376",
+            "chunk_ids": [
+              "ck-f23997fc0645",
+              "ck-06b19739ca84",
+              "ck-8f33106a8644",
+              "ck-f5d59e561076"
+            ]
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/interrogation-psychology-review/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/cangjie-work/.cangjie/capabilities/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "compile_run": "run-20261204-235125-ebedb6"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "公安",
+          "检察官",
+          "法官",
+          "律师"
+        ],
+        "intents": [
+          "辨认陈述细节来自哪里",
+          "区分亲历和听说",
+          "审查记忆里是否混入后获信息"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/interrogation-psychology-review/references/capabilities/detail-origin.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "METHOD:src000504:cap.interrogation-psychology.detail-origin",
+      "source_id": "SRC-000504",
+      "runtime_sha256": "30178ab716ee5e4aaa42e43891c9356851e6bb05c541932b0ce1cabb95612476"
+    },
+    {
+      "bundle_id": "bundle.interrogation-psychology",
+      "capability_id": "cap.interrogation-psychology.statement-versions",
+      "revision": 1,
+      "card_sha256": "0ab3f27ad993db39330f34c528bf75ef6a768f6247f9687e0ba40d2ae3314819",
+      "resources_sha256": {},
+      "title": "供述版本差异与独立印证",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "审讯心理学（第三版）材料审查九项能力",
+        "author": "吴克利",
+        "locations": [
+          {
+            "source_id": "interrogation-psychology-ed3",
+            "version_id": "sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e",
+            "location": "第2章 PDF 48–52，第5章 PDF 198–200",
+            "chunk_ids": [
+              "ck-302de3aeefca",
+              "ck-5dc3ec8ac0a4",
+              "ck-7ce39ec4e20c",
+              "ck-5468a18b61b4"
+            ]
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/interrogation-psychology-review/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/cangjie-work/.cangjie/capabilities/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "compile_run": "run-20261204-235125-ebedb6"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "公安",
+          "检察官",
+          "法官",
+          "律师"
+        ],
+        "intents": [
+          "比较两次供述改了什么",
+          "核查翻供的独立外证",
+          "做供述差异和印证矩阵"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/interrogation-psychology-review/references/capabilities/statement-versions.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "METHOD:src000504:cap.interrogation-psychology.statement-versions",
+      "source_id": "SRC-000504",
+      "runtime_sha256": "0ab3f27ad993db39330f34c528bf75ef6a768f6247f9687e0ba40d2ae3314819"
+    },
+    {
+      "bundle_id": "bundle.interrogation-psychology",
+      "capability_id": "cap.interrogation-psychology.interview-voluntariness",
+      "revision": 1,
+      "card_sha256": "a6a88e13af4ff7b5c7080f737fb78b611f331b0939ad2257f32df95bfd1d9954",
+      "resources_sha256": {},
+      "title": "供述自愿性与虚假供述风险审查",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "审讯心理学（第三版）材料审查九项能力",
+        "author": "吴克利",
+        "locations": [
+          {
+            "source_id": "interrogation-psychology-ed3",
+            "version_id": "sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e",
+            "location": "第2章 PDF 93–97，第6章 PDF 217–225、230，第18章 PDF 403–405、496",
+            "chunk_ids": [
+              "ck-903c2ef63bf8",
+              "ck-a87afa095993",
+              "ck-e69c92cb7a52",
+              "ck-d190d8f1e2ca",
+              "ck-de603756453d",
+              "ck-0d7ca3a8ce39",
+              "ck-2e2e9433ac50"
+            ]
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/interrogation-psychology-review/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/cangjie-work/.cangjie/capabilities/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "compile_run": "run-20261204-235125-ebedb6"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "公安",
+          "检察官",
+          "法官",
+          "律师"
+        ],
+        "intents": [
+          "审查供述是否存在非自愿或虚供风险",
+          "把改口前后过程列成表",
+          "定位事发时的压力迹象与材料缺段"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/interrogation-psychology-review/references/capabilities/interview-voluntariness.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "METHOD:src000504:cap.interrogation-psychology.interview-voluntariness",
+      "source_id": "SRC-000504",
+      "runtime_sha256": "a6a88e13af4ff7b5c7080f737fb78b611f331b0939ad2257f32df95bfd1d9954"
+    },
+    {
+      "bundle_id": "bundle.interrogation-psychology",
+      "capability_id": "cap.interrogation-psychology.silence-review",
+      "revision": 1,
+      "card_sha256": "66c8f01ada5d0f5187834e72e842ad97992dd6c2a944b0e8153fef529672f395",
+      "resources_sha256": {},
+      "title": "沉默、迟疑及问答语境的竞争解释",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "审讯心理学（第三版）材料审查九项能力",
+        "author": "吴克利",
+        "locations": [
+          {
+            "source_id": "interrogation-psychology-ed3",
+            "version_id": "sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e",
+            "location": "第8章 PDF 242–243，第9章 PDF 264–266",
+            "chunk_ids": [
+              "ck-0ae33d639438",
+              "ck-e78b33d1f980",
+              "ck-b53f6b4994c1",
+              "ck-4e29baf860b8",
+              "ck-83a9d5e632f0"
+            ]
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/interrogation-psychology-review/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/cangjie-work/.cangjie/capabilities/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "compile_run": "run-20261204-235125-ebedb6"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "公安",
+          "检察官",
+          "法官",
+          "律师"
+        ],
+        "intents": [
+          "审查笔录里的拒答或沉默",
+          "判断停顿迟疑有哪些可能解释",
+          "核对笔录是否误读了实际问答"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/interrogation-psychology-review/references/capabilities/silence-review.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "METHOD:src000504:cap.interrogation-psychology.silence-review",
+      "source_id": "SRC-000504",
+      "runtime_sha256": "66c8f01ada5d0f5187834e72e842ad97992dd6c2a944b0e8153fef529672f395"
+    },
+    {
+      "bundle_id": "bundle.interrogation-psychology",
+      "capability_id": "cap.interrogation-psychology.witness-statement",
+      "revision": 1,
+      "card_sha256": "040ef7724edcd0c0a6cf86caec79326c9de50c7163b0cc3cbe37f83b8f554d27",
+      "resources_sha256": {},
+      "title": "证言形成四环审查",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "审讯心理学（第三版）材料审查九项能力",
+        "author": "吴克利",
+        "locations": [
+          {
+            "source_id": "interrogation-psychology-ed3",
+            "version_id": "sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e",
+            "location": "第16章 PDF 374–386",
+            "chunk_ids": [
+              "ck-189a848c0bf0",
+              "ck-f5d59e561076",
+              "ck-69868608cc79",
+              "ck-73ddf5343b2d",
+              "ck-187a4ae0a4a5",
+              "ck-3eff655de2e2"
+            ]
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/interrogation-psychology-review/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/cangjie-work/.cangjie/capabilities/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "compile_run": "run-20261204-235125-ebedb6"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "公安",
+          "检察官",
+          "法官",
+          "律师"
+        ],
+        "intents": [
+          "审证人能不能看见或听见某细节",
+          "审查证言是否混入外来信息",
+          "做证言四环核查表"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/interrogation-psychology-review/references/capabilities/witness-statement.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "METHOD:src000504:cap.interrogation-psychology.witness-statement",
+      "source_id": "SRC-000504",
+      "runtime_sha256": "040ef7724edcd0c0a6cf86caec79326c9de50c7163b0cc3cbe37f83b8f554d27"
+    },
+    {
+      "bundle_id": "bundle.interrogation-psychology",
+      "capability_id": "cap.interrogation-psychology.victim-statement",
+      "revision": 1,
+      "card_sha256": "80273365624f98aba2e66e41794d98cfbc34563a61c8b7a1c66dec727b98fb31",
+      "resources_sha256": {},
+      "title": "被害人陈述的感知、时空与报告条件审查",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "审讯心理学（第三版）材料审查九项能力",
+        "author": "吴克利",
+        "locations": [
+          {
+            "source_id": "interrogation-psychology-ed3",
+            "version_id": "sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e",
+            "location": "第17章 PDF 387–399",
+            "chunk_ids": [
+              "ck-1b2bf7773275",
+              "ck-7418562daa44",
+              "ck-ab2f345c169f",
+              "ck-c6227d501412",
+              "ck-8f27bacf0eae",
+              "ck-eeca7fa1a4e5"
+            ]
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/interrogation-psychology-review/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/cangjie-work/.cangjie/capabilities/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "compile_run": "run-20261204-235125-ebedb6"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "公安",
+          "检察官",
+          "法官",
+          "律师"
+        ],
+        "intents": [
+          "核查被害人何时看到、何时报告",
+          "审查目击辨认的光线距离和时间条件",
+          "把近似估计与客观记录对照"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/interrogation-psychology-review/references/capabilities/victim-statement.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "METHOD:src000504:cap.interrogation-psychology.victim-statement",
+      "source_id": "SRC-000504",
+      "runtime_sha256": "80273365624f98aba2e66e41794d98cfbc34563a61c8b7a1c66dec727b98fb31"
+    },
+    {
+      "bundle_id": "bundle.interrogation-psychology",
+      "capability_id": "cap.interrogation-psychology.question-provenance",
+      "revision": 1,
+      "card_sha256": "d355e09f6d6758efa14bf13f90807e5a398ba7dad3cf3d3d0b9e5ee964001b7a",
+      "resources_sha256": {},
+      "title": "逐问逐答的细节首现与提问预设审查",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "审讯心理学（第三版）材料审查九项能力",
+        "author": "吴克利",
+        "locations": [
+          {
+            "source_id": "interrogation-psychology-ed3",
+            "version_id": "sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e",
+            "location": "第6章 PDF 230–232，第18章 PDF 400–407、412",
+            "chunk_ids": [
+              "ck-de603756453d",
+              "ck-24f57e6b44b4",
+              "ck-0d68551740b5",
+              "ck-36a14b7a5e87",
+              "ck-4e8853734354",
+              "ck-681832e4260f",
+              "ck-0d7ca3a8ce39",
+              "ck-cb4de944d9a5"
+            ]
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/interrogation-psychology-review/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/cangjie-work/.cangjie/capabilities/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "compile_run": "run-20261204-235125-ebedb6"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "公安",
+          "检察官",
+          "法官",
+          "律师"
+        ],
+        "intents": [
+          "逐问逐答标注提问预设",
+          "核对口供细节是问者先给还是主动提出",
+          "标出录音和笔录的细节首现"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/interrogation-psychology-review/references/capabilities/question-provenance.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "METHOD:src000504:cap.interrogation-psychology.question-provenance",
+      "source_id": "SRC-000504",
+      "runtime_sha256": "d355e09f6d6758efa14bf13f90807e5a398ba7dad3cf3d3d0b9e5ee964001b7a"
+    },
+    {
+      "bundle_id": "bundle.interrogation-psychology",
+      "capability_id": "cap.interrogation-psychology.interview-record",
+      "revision": 1,
+      "card_sha256": "bb2d528e3071a52b29aad4860588ef18459bfc8afeaa171586a781c4b209bfb3",
+      "resources_sha256": {
+        "resources/record-timeline-template.md": "00e987104ce832b2f514ec7164bbf145c9a3c454e9f13c8b3557fc35da0ef945",
+        "resources/role-use.md": "48fcf423bdcab1964b5a9860dbabc387625e67d3f607ed9ebec0bed302b35fb2"
+      },
+      "title": "笔录形成、事后补记及音视频时间线复盘",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "审讯心理学（第三版）材料审查九项能力",
+        "author": "吴克利",
+        "locations": [
+          {
+            "source_id": "interrogation-psychology-ed3",
+            "version_id": "sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e",
+            "location": "第1章 PDF 15–17、附录 PDF 498–499、504、509–510、518",
+            "chunk_ids": [
+              "ck-083f18faffe4",
+              "ck-cf30dfdfb073",
+              "ck-cadfd0f3eff1",
+              "ck-a9cd5d61a87e",
+              "ck-507e18a069df",
+              "ck-8bcf3684fbc3",
+              "ck-90a807615d80"
+            ]
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/interrogation-psychology-review/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/cangjie-work/.cangjie/capabilities/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "compile_run": "run-20261204-235125-ebedb6"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "公安",
+          "检察官",
+          "法官",
+          "律师"
+        ],
+        "intents": [
+          "核对笔录与原录音发生及形成时间",
+          "查事后补记和遗漏",
+          "复盘不同场次的记录与鉴定范围"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/interrogation-psychology-review/references/capabilities/interview-record.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/06-书籍阅读/SRC-000504-审讯心理学第三版/验收记录.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "METHOD:src000504:cap.interrogation-psychology.interview-record",
+      "source_id": "SRC-000504",
+      "runtime_sha256": "7b9193f22a2abca8e0d9b1a4ebf753bcf32561cad2f065b029ae74116fdc0ea4"
+    },
+    {
+      "bundle_id": "bundle.arrest-review-worksheet",
+      "capability_id": "cap.arrest-review-worksheet.review",
+      "revision": 2,
+      "card_sha256": "d89018239f52bbbe2a335c9f722faafa1cbf7e3baf9c4dd647a6978521e227f5",
+      "resources_sha256": {
+        "resources/defense-opinion.md": "756d6a358529512a5f4b49783f3fae992ebe2b2459886f8f1f612030378ac387",
+        "resources/legal.md": "d58f79714d7727f05d7e564d552c4e04733fd41ebef77148265e8b07ad763283",
+        "resources/worksheet.md": "1e92a2ec844544e97e5b4d42f07a96610bb1e17bf6f27780e183aefac5117b19"
+      },
+      "title": "审查逮捕分支与社会危险性底稿",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "刑事案件审查逮捕指引·通用方法",
+        "author": "最高人民检察院侦查监督厅",
+        "locations": [
+          {
+            "source_id": "SRC-000522",
+            "version_id": "2015-ed1",
+            "location": "通用方法PDF12—39，重点14、17—38"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/arrest-review-worksheet/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/审查逮捕/SRC-000522/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/SRC-000522-刑事案件审查逮捕指引/独立测试记录.md",
+        "compile_run": "run-20261206-160035-92474f"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "公安",
+          "检察官",
+          "律师"
+        ],
+        "intents": [
+          "审查公安提捕材料",
+          "制作社会危险性核查表",
+          "写不捕法律意见工作稿"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/arrest-review-worksheet/references/capabilities/review.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/SRC-000522-刑事案件审查逮捕指引/独立测试记录.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "METHOD:src000522:cap.arrest-review-worksheet.review",
+      "source_id": "SRC-000522",
+      "runtime_sha256": "abfa372b408ac9bd3e87a909e4e3288f9befcdec9869798149dbe4c622ff3f91"
+    },
+    {
+      "bundle_id": "bundle.sangtao-full",
+      "capability_id": "cap.sangtao-full.prepare-trial",
+      "revision": 1,
+      "card_sha256": "d142ee7b873f30b23b776a059378f6e5e83234ecd3020d6245758e890ffff991",
+      "resources_sha256": {
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8"
+      },
+      "title": "庭前预测与五稿联动",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "决战法庭：检察官、律师庭审制胜36计",
+        "author": "桑涛",
+        "locations": [
+          {
+            "source_id": "SRC-000505",
+            "version_id": "2017-11-ed1",
+            "location": "计号[2, 3, 4, 5, 12]"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/sangtao-full-trial/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/庭审全流程/SRC-000505/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "compile_run": "run-20261205-090502-4cca83"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师"
+        ],
+        "intents": [
+          "庭前预测与五稿联动",
+          "庭前筹划",
+          "庭前策略",
+          "庭前预测"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/sangtao-full-trial/references/capabilities/prepare-trial.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M505-01",
+      "source_id": "SRC-000505",
+      "runtime_sha256": "d2f35d977a41ce11a0771e180ed9178bc7062a4cb38307533a700bc54c9cf13f"
+    },
+    {
+      "bundle_id": "bundle.sangtao-full",
+      "capability_id": "cap.sangtao-full.procedure-issues",
+      "revision": 1,
+      "card_sha256": "9b4996cf8435440d0fda120cdbebfde41ffcc1400b4f132e6aaf94f9df2000ec",
+      "resources_sha256": {
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8"
+      },
+      "title": "程序争议与排非线索整理",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "决战法庭：检察官、律师庭审制胜36计",
+        "author": "桑涛",
+        "locations": [
+          {
+            "source_id": "SRC-000505",
+            "version_id": "2017-11-ed1",
+            "location": "计号[6, 7]"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/sangtao-full-trial/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/庭审全流程/SRC-000505/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "compile_run": "run-20261205-090502-4cca83"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师"
+        ],
+        "intents": [
+          "程序争议与排非线索整理",
+          "程序性辩护",
+          "非法证据排除线索"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/sangtao-full-trial/references/capabilities/procedure-issues.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M505-02",
+      "source_id": "SRC-000505",
+      "runtime_sha256": "bb1b51a3c7b2ad22a3ddcb66be488e6f2669c33467624b45b4b2476a93bd7257"
+    },
+    {
+      "bundle_id": "bundle.sangtao-full",
+      "capability_id": "cap.sangtao-full.meeting-communication",
+      "revision": 1,
+      "card_sha256": "5d841afc76ee9f2ce21b7d85a94ab29bdc1df5447ac70f37444037d9f9a8fa69",
+      "resources_sha256": {
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8"
+      },
+      "title": "庭前会议与分对象沟通",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "决战法庭：检察官、律师庭审制胜36计",
+        "author": "桑涛",
+        "locations": [
+          {
+            "source_id": "SRC-000505",
+            "version_id": "2017-11-ed1",
+            "location": "计号[8, 9, 10, 11]"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/sangtao-full-trial/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/庭审全流程/SRC-000505/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "compile_run": "run-20261205-090502-4cca83"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师"
+        ],
+        "intents": [
+          "庭前会议与分对象沟通",
+          "庭前会议",
+          "庭前沟通"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/sangtao-full-trial/references/capabilities/meeting-communication.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M505-03",
+      "source_id": "SRC-000505",
+      "runtime_sha256": "e27a43bc3c808eb76d0572494fb2502cf5bb57703a3829632e112f64799c8edf"
+    },
+    {
+      "bundle_id": "bundle.sangtao-full",
+      "capability_id": "cap.sangtao-full.question-plan",
+      "revision": 1,
+      "card_sha256": "694f71eb36076aea868a27bd22f7b1b13caedf0f4d2549a09e7df59b703dc5f9",
+      "resources_sha256": {
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8"
+      },
+      "title": "按人员要件争点制作发问提纲",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "决战法庭：检察官、律师庭审制胜36计",
+        "author": "桑涛",
+        "locations": [
+          {
+            "source_id": "SRC-000505",
+            "version_id": "2017-11-ed1",
+            "location": "计号[13, 14, 15, 16]"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/sangtao-full-trial/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/庭审全流程/SRC-000505/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "compile_run": "run-20261205-090502-4cca83"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师"
+        ],
+        "intents": [
+          "按人员要件争点制作发问提纲",
+          "庭审发问",
+          "讯问提纲"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/sangtao-full-trial/references/capabilities/question-plan.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M505-04",
+      "source_id": "SRC-000505",
+      "runtime_sha256": "7e73a28b159bb693ab7075e2e594cf8a8ff2c7243664bb49484803d5f454ce67"
+    },
+    {
+      "bundle_id": "bundle.sangtao-full",
+      "capability_id": "cap.sangtao-full.exhibit-evidence",
+      "revision": 1,
+      "card_sha256": "2b52c213e02996401a5af1a78b9eda8c2206082512e0032c7d7680ee766939d9",
+      "resources_sha256": {
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8"
+      },
+      "title": "证据分组展示与进度管理",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "决战法庭：检察官、律师庭审制胜36计",
+        "author": "桑涛",
+        "locations": [
+          {
+            "source_id": "SRC-000505",
+            "version_id": "2017-11-ed1",
+            "location": "计号[17, 18, 19, 20]"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/sangtao-full-trial/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/庭审全流程/SRC-000505/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "compile_run": "run-20261205-090502-4cca83"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师"
+        ],
+        "intents": [
+          "证据分组展示与进度管理",
+          "庭审举证",
+          "证据分组"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/sangtao-full-trial/references/capabilities/exhibit-evidence.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M505-05",
+      "source_id": "SRC-000505",
+      "runtime_sha256": "b6cc09516e5ed46825f46a3ae1d645c95f9ff1b79f04f8f3c7c8f1d43795d7ce"
+    },
+    {
+      "bundle_id": "bundle.sangtao-full",
+      "capability_id": "cap.sangtao-full.challenge-evidence",
+      "revision": 1,
+      "card_sha256": "ccf9511fa39665fb00b729bd98bae1cf58de6b23ef05b3304b1098c5e51c6125",
+      "resources_sha256": {
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8"
+      },
+      "title": "分型质证与新证更新",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "决战法庭：检察官、律师庭审制胜36计",
+        "author": "桑涛",
+        "locations": [
+          {
+            "source_id": "SRC-000505",
+            "version_id": "2017-11-ed1",
+            "location": "计号[21, 22, 23, 24]"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/sangtao-full-trial/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/庭审全流程/SRC-000505/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "compile_run": "run-20261205-090502-4cca83"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师"
+        ],
+        "intents": [
+          "分型质证与新证更新",
+          "庭审质证",
+          "新证审查"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/sangtao-full-trial/references/capabilities/challenge-evidence.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M505-06",
+      "source_id": "SRC-000505",
+      "runtime_sha256": "d63e1daa49f2e1db17a3dcf78a243c6a24cbde8118620a46a5414cd674320df1"
+    },
+    {
+      "bundle_id": "bundle.sangtao-full",
+      "capability_id": "cap.sangtao-full.cross-examine",
+      "revision": 1,
+      "card_sha256": "363fcf86e8096462c4c1e33e9140a4a4fc13a9cf714b23801a0214266165378d",
+      "resources_sha256": {
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8"
+      },
+      "title": "出庭人员分类询问与异议",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "决战法庭：检察官、律师庭审制胜36计",
+        "author": "桑涛",
+        "locations": [
+          {
+            "source_id": "SRC-000505",
+            "version_id": "2017-11-ed1",
+            "location": "计号[25, 26, 27, 28]"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/sangtao-full-trial/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/庭审全流程/SRC-000505/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "compile_run": "run-20261205-090502-4cca83"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师"
+        ],
+        "intents": [
+          "出庭人员分类询问与异议",
+          "交叉询问",
+          "询问侦查人员",
+          "询问鉴定人"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/sangtao-full-trial/references/capabilities/cross-examine.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M505-07",
+      "source_id": "SRC-000505",
+      "runtime_sha256": "0ef927bc1a183baee5cfc4bb312ccdc44645d2a914d943cdd1b87eff2a6567ca"
+    },
+    {
+      "bundle_id": "bundle.sangtao-full",
+      "capability_id": "cap.sangtao-full.prosecutor-opinion",
+      "revision": 1,
+      "card_sha256": "e932f2b4f3c30c2cc0c14fd3efbd2266ca3e43570a34f6f30838a0ef06c21cd0",
+      "resources_sha256": {
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/prosecutor-opinion.md": "ce235d11a02a3e11615748903691687ecc3f466c85c26ffc70fe0997aea8d4c9",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8"
+      },
+      "title": "制作修订并发表公诉意见书",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "决战法庭：检察官、律师庭审制胜36计",
+        "author": "桑涛",
+        "locations": [
+          {
+            "source_id": "SRC-000505",
+            "version_id": "2017-11-ed1",
+            "location": "计号[29, 30, 31]"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/sangtao-full-trial/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/庭审全流程/SRC-000505/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "compile_run": "run-20261205-090502-4cca83"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官"
+        ],
+        "intents": [
+          "制作修订并发表公诉意见书",
+          "公诉意见书"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/sangtao-full-trial/references/capabilities/prosecutor-opinion.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M505-08",
+      "source_id": "SRC-000505",
+      "runtime_sha256": "9e9ab762eb7984b3e0e7a7f2edc1e3c364935f69db8cb33f4a59579b96de2498"
+    },
+    {
+      "bundle_id": "bundle.sangtao-full",
+      "capability_id": "cap.sangtao-full.defense-speech",
+      "revision": 1,
+      "card_sha256": "3c588e6724564cd4e9e3a1c78c9bef858ef4c87515e4e22d737e29bcc647856a",
+      "resources_sha256": {
+        "resources/defense-speech.md": "3e832227d51db5f9126c7d901e85c0008987ecd71b351a524399ad43809a8680",
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8"
+      },
+      "title": "制作修订并发表辩护词",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "决战法庭：检察官、律师庭审制胜36计",
+        "author": "桑涛",
+        "locations": [
+          {
+            "source_id": "SRC-000505",
+            "version_id": "2017-11-ed1",
+            "location": "计号[29, 30, 31]"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/sangtao-full-trial/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/庭审全流程/SRC-000505/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "compile_run": "run-20261205-090502-4cca83"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "律师"
+        ],
+        "intents": [
+          "制作修订并发表辩护词",
+          "辩护词"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/sangtao-full-trial/references/capabilities/defense-speech.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M505-09",
+      "source_id": "SRC-000505",
+      "runtime_sha256": "c45389d4d4dbcb79b67cc013496765b4c78830b4d679f810375ed18edf90b204"
+    },
+    {
+      "bundle_id": "bundle.sangtao-full",
+      "capability_id": "cap.sangtao-full.reply-issues",
+      "revision": 1,
+      "card_sha256": "63889c5a9de1383351b315ceb140169dd8c3ef0fa0fcd0ea8a798963f5eb2265",
+      "resources_sha256": {
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8"
+      },
+      "title": "寻找辩点并回应实际意见",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "决战法庭：检察官、律师庭审制胜36计",
+        "author": "桑涛",
+        "locations": [
+          {
+            "source_id": "SRC-000505",
+            "version_id": "2017-11-ed1",
+            "location": "计号[32, 33, 34, 35]"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/sangtao-full-trial/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/庭审全流程/SRC-000505/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "compile_run": "run-20261205-090502-4cca83"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师"
+        ],
+        "intents": [
+          "寻找辩点并回应实际意见",
+          "法庭答辩",
+          "庭审答辩",
+          "辩点寻找"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/sangtao-full-trial/references/capabilities/reply-issues.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M505-10",
+      "source_id": "SRC-000505",
+      "runtime_sha256": "9199564b823abed8dea7bd2bffc4a903780e6ecba64bbae1bee0175c78ef0e41"
+    },
+    {
+      "bundle_id": "bundle.sangtao-full",
+      "capability_id": "cap.sangtao-full.information-check",
+      "revision": 1,
+      "card_sha256": "d669ec933e4e6020de8bb4f9de27a9e5a82ef42fd1ce50feea7b38c0291216c8",
+      "resources_sha256": {
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8"
+      },
+      "title": "建立庭外信息核验表",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "决战法庭：检察官、律师庭审制胜36计",
+        "author": "桑涛",
+        "locations": [
+          {
+            "source_id": "SRC-000505",
+            "version_id": "2017-11-ed1",
+            "location": "计号[36]"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/sangtao-full-trial/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/庭审全流程/SRC-000505/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "compile_run": "run-20261205-090502-4cca83"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师"
+        ],
+        "intents": [
+          "建立庭外信息核验表",
+          "信息核验",
+          "舆情信息"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/sangtao-full-trial/references/capabilities/information-check.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M505-11",
+      "source_id": "SRC-000505",
+      "runtime_sha256": "5f0d01c5059f860829ae4697a20ef9c15b26a4e5da1843dcbe3f79f8a63dc9cf"
+    },
+    {
+      "bundle_id": "bundle.sangtao-full",
+      "capability_id": "cap.sangtao-full.public-response",
+      "revision": 1,
+      "card_sha256": "232947990a2909c1d63f60e0022cf4d295dc9e5f640ac23aa99d58e90fa18a1e",
+      "resources_sha256": {
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8"
+      },
+      "title": "准备授权范围内的公开回应稿",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "决战法庭：检察官、律师庭审制胜36计",
+        "author": "桑涛",
+        "locations": [
+          {
+            "source_id": "SRC-000505",
+            "version_id": "2017-11-ed1",
+            "location": "计号[36]"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/sangtao-full-trial/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/庭审全流程/SRC-000505/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "compile_run": "run-20261205-090502-4cca83"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师"
+        ],
+        "intents": [
+          "准备授权范围内的公开回应稿",
+          "引导舆论",
+          "公开回应"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/sangtao-full-trial/references/capabilities/public-response.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M505-12",
+      "source_id": "SRC-000505",
+      "runtime_sha256": "dd3500dc6a6da893a4a9137de675a484382283b9320e8dac3819176f1a728b19"
+    },
+    {
+      "bundle_id": "bundle.sangtao-full",
+      "capability_id": "cap.sangtao-full.lawful-coordination",
+      "revision": 1,
+      "card_sha256": "959116d02b84eac428e4e63365cd45dcf34fe9f0483f0f84b6c902795e986d76",
+      "resources_sha256": {
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8"
+      },
+      "title": "组织专业咨询救助与监督协作",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "决战法庭：检察官、律师庭审制胜36计",
+        "author": "桑涛",
+        "locations": [
+          {
+            "source_id": "SRC-000505",
+            "version_id": "2017-11-ed1",
+            "location": "计号[36]"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/sangtao-full-trial/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/庭审全流程/SRC-000505/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "compile_run": "run-20261205-090502-4cca83"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师"
+        ],
+        "intents": [
+          "组织专业咨询救助与监督协作",
+          "借力",
+          "专业协作",
+          "救助"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/sangtao-full-trial/references/capabilities/lawful-coordination.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M505-13",
+      "source_id": "SRC-000505",
+      "runtime_sha256": "f8b16a89ee4a74f410b21309bbb2fdddc4176d18902b25d9d0d1a71ac3241ca6"
+    },
+    {
+      "bundle_id": "bundle.sangtao-full",
+      "capability_id": "cap.sangtao-full.review-practice",
+      "revision": 1,
+      "card_sha256": "7063d7d43a2908f6a929a4ea6e1b554e6054c16b3232b9ed43cc24430ba3d353",
+      "resources_sha256": {
+        "resources/legal-check.md": "d18235868f011ab458d0cde465c77af30cc9ec39f078ab451ad914d492a91bc7",
+        "resources/source-map.md": "a9510832ab5f0260b2d8d92adca12f489a7d15606852ee23d3bbf334376b9dd8"
+      },
+      "title": "用实际庭审记录改进具体技能",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "决战法庭：检察官、律师庭审制胜36计",
+        "author": "桑涛",
+        "locations": [
+          {
+            "source_id": "SRC-000505",
+            "version_id": "2017-11-ed1",
+            "location": "计号[1, 13, 15, 34]"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/sangtao-full-trial/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/庭审全流程/SRC-000505/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "compile_run": "run-20261205-090502-4cca83"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师"
+        ],
+        "intents": [
+          "用实际庭审记录改进具体技能",
+          "庭后复盘",
+          "技能训练"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/sangtao-full-trial/references/capabilities/review-practice.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000505-成果归位/方法执行测试/report.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M505-14",
+      "source_id": "SRC-000505",
+      "runtime_sha256": "208ffd44fd13f51716d1f835515799f35bfea5c523a2ee72f1956828c2d71ca1"
+    },
+    {
+      "bundle_id": "bundle.legal-premise-review",
+      "capability_id": "cap.legal-premise-review.premise-review",
+      "revision": 1,
+      "card_sha256": "03f16ba7b483e6a3c5abd6a779077c0bc2fc3252e4320b7ed1d592595ea231ce",
+      "resources_sha256": {
+        "resources/source-map.md": "847a5eac2136f78cafe5624ab3b68c87fa5b5843c5680b8d424e66746b30af2e",
+        "resources/template.md": "94641de7a19e4e34b405f92ac1e4277a5f8ed49a69339f36765926d3857b62a1"
+      },
+      "title": "法律争点的规范事实涵摄审稿",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "法律方法阶梯（第四版）：法律论证专题",
+        "author": "郑永流",
+        "locations": [
+          {
+            "source_id": "SRC-000515",
+            "version_id": "2020-ed4",
+            "location": "印36—38、46—54、59—72、78—83、130—140、147—156、217—229"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/legal-premise-review/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/Documents/Codex/2026-12-04/criminal-law-reading-skill-criminal-law/work/legal-method-ladder/cangjie-work/bundle/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-06-SRC-000515/方法实际输出测试.md",
+        "compile_run": "run-20261206-122849-d8873b"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "公安",
+          "检察官",
+          "法官",
+          "律师"
+        ],
+        "intents": [
+          "辩护词如何论证一个争点",
+          "检查法律解释与事实是否对应",
+          "填写规范事实涵摄底稿"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/legal-premise-review/references/capabilities/premise-review.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-06-SRC-000515/方法实际输出测试.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M-SRC000515-01",
+      "source_id": "SRC-000515",
+      "runtime_sha256": "51e5b921b61f7cf9a7b0dbfccee361ee38e6a301733fe3268fc9e5f2f02de0a6"
+    },
+    {
+      "bundle_id": "bundle.weston-argument-audit",
+      "capability_id": "cap.weston-argument-audit.argument-audit",
+      "revision": 1,
+      "card_sha256": "6866f49eab2dbfb4a976612de5307b0119d885caa202a23776042cfdf57b9ad9",
+      "resources_sha256": {
+        "resources/source-map.md": "63c410046edcd98a2015d09bba68e737b2428f6872ced8a9745fd95b0dcde833",
+        "resources/template01.md": "e0e49da1bce27c68c00657f5db1b429995e70751132aa0c95046f27df2ed47ed",
+        "resources/template02.md": "dbeca5c8c1aa45e6ddae0338fca5cb76f76568453c330b67d24c86e8280ae0e7",
+        "resources/template03.md": "e3ae29ebeda35d559a4dca47ba82f354b81e8e789f992127cac2b9a4a31a6f9e"
+      },
+      "title": "论证前提、推理与结论限度审查",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "论证是一门学问（实际正文：论证规则，第2版）",
+        "author": "Anthony Weston",
+        "locations": [
+          {
+            "source_id": "SRC-000514",
+            "version_id": "body-1992-ed2",
+            "location": "chapter2—12，段落见source-map.md"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/weston-argument-audit/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/Documents/Codex/2026-12-04/criminal-law-reading-skill-criminal-law/work/argument-weston/cangjie-work/bundle/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-06-SRC-000514-论证是一门学问/方法实际输出测试.md",
+        "compile_run": "run-20261206-113751-1b1cab"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "公安",
+          "检察官",
+          "法官",
+          "律师"
+        ],
+        "intents": [
+          "这段话能推出结论吗",
+          "因果解释还缺什么",
+          "检查类比和专家引用",
+          "检查定义边界"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/weston-argument-audit/references/capabilities/argument-audit.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-06-SRC-000514-论证是一门学问/方法实际输出测试.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M-SRC000514-01",
+      "source_id": "SRC-000514",
+      "runtime_sha256": "014d34ded510a1dba547b8e3343b6892fa9eedafb8cc67a3dcb0e2f3a8ccb1d3"
+    },
+    {
+      "bundle_id": "bundle.kennedy-witness-2002",
+      "capability_id": "cap.kennedy-witness.direct-plan",
+      "revision": 1,
+      "card_sha256": "89f46a13ebb59957fae7077b41e58f1459b9409d57935db3ab1b43903908c8ed",
+      "resources_sha256": {
+        "resources/direct-plan-worksheet.md": "3f6e1e32d6eea9bb0fdb75691f1714c760eba56e26ebf26fecf8bdaa86955242",
+        "resources/legal-check.md": "5a89ea530265fa1429bbb55daccd6b8ad77fe76973eeceb1eaf145f217831bea",
+        "resources/reuse-map.md": "fb4d0da87f1f56cddb6afe90bd2965d89b028a6636714f7bfdd5548b1f467870",
+        "resources/source-map.md": "341dd15b1f895b3e0ada7e39022d53d50e0d447ed913d80365ecdb44a725023b"
+      },
+      "title": "直接询问的证明任务与叙述设计",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "证人询问的技巧",
+        "author": "Brian Kennedy",
+        "locations": [
+          {
+            "source_id": "SRC-000510",
+            "version_id": "2002-ed1",
+            "location": "PDF32—59、344—345"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/kennedy-witness-practice/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/证人询问/SRC-000510/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000510-证人询问/验收报告.md",
+        "compile_run": "run-20261205-114148-aa5463"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师"
+        ],
+        "intents": [
+          "直接询问的证明任务与叙述设计",
+          "直接询问",
+          "证人叙述",
+          "direct examination"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/kennedy-witness-practice/references/capabilities/direct-plan.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000510-证人询问/验收报告.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M510-01",
+      "source_id": "SRC-000510",
+      "runtime_sha256": "6235ba5afac6f9711ada5752fa13925f4ea774540778a6af586bd5d24d99dea9"
+    },
+    {
+      "bundle_id": "bundle.kennedy-witness-2002",
+      "capability_id": "cap.kennedy-witness.cross-decision",
+      "revision": 1,
+      "card_sha256": "3f4f5180c6fe87653d3ebf46e2f120624d1fb024b8c8392eaff5ab66ce4fe447",
+      "resources_sha256": {
+        "resources/cross-decision-worksheet.md": "41cbc2039a7f35c07afef9ec1371b94b76988b6b9822c0109e3df8c8a48cc583",
+        "resources/legal-check.md": "5a89ea530265fa1429bbb55daccd6b8ad77fe76973eeceb1eaf145f217831bea",
+        "resources/reuse-map.md": "fb4d0da87f1f56cddb6afe90bd2965d89b028a6636714f7bfdd5548b1f467870",
+        "resources/source-map.md": "341dd15b1f895b3e0ada7e39022d53d50e0d447ed913d80365ecdb44a725023b"
+      },
+      "title": "反对询问的目标选择与停问决策",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "证人询问的技巧",
+        "author": "Brian Kennedy",
+        "locations": [
+          {
+            "source_id": "SRC-000510",
+            "version_id": "2002-ed1",
+            "location": "PDF60—102、341—346"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/kennedy-witness-practice/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/证人询问/SRC-000510/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000510-证人询问/验收报告.md",
+        "compile_run": "run-20261205-114148-aa5463"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师"
+        ],
+        "intents": [
+          "反对询问的目标选择与停问决策",
+          "要不要反问",
+          "何时停问",
+          "cross examination"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/kennedy-witness-practice/references/capabilities/cross-decision.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000510-证人询问/验收报告.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M510-02",
+      "source_id": "SRC-000510",
+      "runtime_sha256": "5525e87577694c348ce4ffc6355a4d261aefc9f14fb6777b8852659c0e541bba"
+    },
+    {
+      "bundle_id": "bundle.kennedy-witness-2002",
+      "capability_id": "cap.kennedy-witness.objection-record",
+      "revision": 1,
+      "card_sha256": "aa86d2cfd6baee34f5eb4299842f0d00db07adf43abf47b0322c502ee798613a",
+      "resources_sha256": {
+        "resources/legal-check.md": "5a89ea530265fa1429bbb55daccd6b8ad77fe76973eeceb1eaf145f217831bea",
+        "resources/objection-record-worksheet.md": "a040c80676ed025b72e84b7d0db4dedc5256ed55710e3da72f5e78fba469e82c",
+        "resources/reuse-map.md": "fb4d0da87f1f56cddb6afe90bd2965d89b028a6636714f7bfdd5548b1f467870",
+        "resources/source-map.md": "341dd15b1f895b3e0ada7e39022d53d50e0d447ed913d80365ecdb44a725023b"
+      },
+      "title": "发问异议的判断、表达与留痕",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "证人询问的技巧",
+        "author": "Brian Kennedy",
+        "locations": [
+          {
+            "source_id": "SRC-000510",
+            "version_id": "2002-ed1",
+            "location": "PDF164—201、293—313"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/kennedy-witness-practice/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/证人询问/SRC-000510/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000510-证人询问/验收报告.md",
+        "compile_run": "run-20261205-114148-aa5463"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师",
+          "法官"
+        ],
+        "intents": [
+          "发问异议的判断、表达与留痕",
+          "发问异议",
+          "怎么抗议",
+          "objection"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/kennedy-witness-practice/references/capabilities/objection-record.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000510-证人询问/验收报告.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M510-03",
+      "source_id": "SRC-000510",
+      "runtime_sha256": "8efba8c46d6326ae97668a779d7be16a3989c0774959507b42cb67cd355cf784"
+    },
+    {
+      "bundle_id": "bundle.kennedy-witness-2002",
+      "capability_id": "cap.kennedy-witness.witness-preparation",
+      "revision": 1,
+      "card_sha256": "0e04192c0b47c70adb639a7ce4047b4530944958eff6e43a7f2d569a71177387",
+      "resources_sha256": {
+        "resources/legal-check.md": "5a89ea530265fa1429bbb55daccd6b8ad77fe76973eeceb1eaf145f217831bea",
+        "resources/reuse-map.md": "fb4d0da87f1f56cddb6afe90bd2965d89b028a6636714f7bfdd5548b1f467870",
+        "resources/source-map.md": "341dd15b1f895b3e0ada7e39022d53d50e0d447ed913d80365ecdb44a725023b",
+        "resources/witness-preparation-worksheet.md": "df127388fb09f0433b7cc9a3330c84b597f20c605f54b5d23b8c520496726325"
+      },
+      "title": "不改变证词的出庭程序准备",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "证人询问的技巧",
+        "author": "Brian Kennedy",
+        "locations": [
+          {
+            "source_id": "SRC-000510",
+            "version_id": "2002-ed1",
+            "location": "PDF202—241、242—251"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/kennedy-witness-practice/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/证人询问/SRC-000510/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000510-证人询问/验收报告.md",
+        "compile_run": "run-20261205-114148-aa5463"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师",
+          "公安"
+        ],
+        "intents": [
+          "不改变证词的出庭程序准备",
+          "证人出庭准备",
+          "教证边界",
+          "witness preparation"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/kennedy-witness-practice/references/capabilities/witness-preparation.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000510-证人询问/验收报告.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M510-04",
+      "source_id": "SRC-000510",
+      "runtime_sha256": "12a12b2ac1e5dc02a77052fc91a90ec60cf45afc1f7dcdda56bb9931f688450a"
+    },
+    {
+      "bundle_id": "bundle.kennedy-witness-2002",
+      "capability_id": "cap.kennedy-witness.exhibit-foundation",
+      "revision": 1,
+      "card_sha256": "e4d883ea9b8c7ec3d8fe2ad206dfe2358d613a1d859ab31a03132d939032f485",
+      "resources_sha256": {
+        "resources/exhibit-foundation-worksheet.md": "ec6405c8c67f3001221a389f8b36d30d676d8394278e16f471553bbc0006cbf1",
+        "resources/legal-check.md": "5a89ea530265fa1429bbb55daccd6b8ad77fe76973eeceb1eaf145f217831bea",
+        "resources/reuse-map.md": "fb4d0da87f1f56cddb6afe90bd2965d89b028a6636714f7bfdd5548b1f467870",
+        "resources/source-map.md": "341dd15b1f895b3e0ada7e39022d53d50e0d447ed913d80365ecdb44a725023b"
+      },
+      "title": "说明性展示物的来源与条件核验",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "证人询问的技巧",
+        "author": "Brian Kennedy",
+        "locations": [
+          {
+            "source_id": "SRC-000510",
+            "version_id": "2002-ed1",
+            "location": "PDF151—155、269—278"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/kennedy-witness-practice/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/证人询问/SRC-000510/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000510-证人询问/验收报告.md",
+        "compile_run": "run-20261205-114148-aa5463"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官",
+          "律师"
+        ],
+        "intents": [
+          "说明性展示物的来源与条件核验",
+          "图表模型",
+          "展示基础",
+          "demonstrative evidence"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/kennedy-witness-practice/references/capabilities/exhibit-foundation.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000510-证人询问/验收报告.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M510-05",
+      "source_id": "SRC-000510",
+      "runtime_sha256": "78ee66ea3e07fda1c789def8e11d1040e7c30cb61fab4ec1204478342a1cb35b"
+    },
+    {
+      "bundle_id": "bundle.liyong-evidence-map",
+      "capability_id": "cap.liyong-evidence-map.issue-map",
+      "revision": 1,
+      "card_sha256": "49d3d79abed1f6d5aa75a3e82f5d4e675c06be4679c5bc6be49a52ee53c4f047",
+      "resources_sha256": {
+        "resources/template.md": "2ee03e9de87bc8427ddffacacf1cf06035d148a4a569603750e18bf1cf90a7b9"
+      },
+      "title": "控辩三维证据综合评估",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "刑事证据审查三步法则",
+        "author": "李勇",
+        "locations": [
+          {
+            "source_id": "SRC-000521",
+            "version_id": "2017-ed1",
+            "location": "第九章印371—381，PDF388—398"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/liyong-evidence-map/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/00-共用/证据综合审查/SRC-000521/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/SRC-000521-刑事证据审查三步法则/方法与模板实际试填.md",
+        "compile_run": "run-20261206-140620-f6e0ed"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "公安",
+          "检察官",
+          "法官",
+          "律师"
+        ],
+        "intents": [
+          "制作控辩三维证据表",
+          "按争点综合评估现有证据",
+          "形成双向补查清单"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/liyong-evidence-map/references/capabilities/issue-map.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/SRC-000521-刑事证据审查三步法则/方法与模板实际试填.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "METHOD:src000521:cap.liyong-evidence-map.issue-map",
+      "source_id": "SRC-000521",
+      "runtime_sha256": "86c722677f691891ccd61c2f2423d38872e3e29c0fc1d67a54261614606dc7c7"
+    },
+    {
+      "bundle_id": "bundle.prosecutor-court-2015",
+      "capability_id": "cap.prosecutor-court-2015.simple-route",
+      "revision": 1,
+      "card_sha256": "d05e9c6db34830942ba9b83f5e3ddc2f175c3c022d55ed282dcdbdc09d7d5c1d",
+      "resources_sha256": {
+        "resources/legal-check.md": "432bd6d7ba37e119efea10e81a56369833340b222216e2621ae0558cc7f82f53",
+        "resources/simple-template.md": "76f393fb9cbc51d9f71a8d3d5a628bd2a9605c6aa0de0d2d613a01c13e11392b"
+      },
+      "title": "简易程序出庭争议分流",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "公诉人出庭的方法与技巧",
+        "author": "王勇主编、李勇副主编",
+        "locations": [
+          {
+            "source_id": "SRC-000512",
+            "version_id": "2015-ed1",
+            "location": "PDF182—196，印174—188"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/prosecutor-court-procedures/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/02-检察官/出庭程序/SRC-000512/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000512-公诉出庭/验收报告.md",
+        "compile_run": "run-20261205-160018-413b57"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官"
+        ],
+        "intents": [
+          "简易程序出庭争议分流",
+          "simple-route"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/prosecutor-court-procedures/references/capabilities/simple-route.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000512-公诉出庭/验收报告.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M512-01",
+      "source_id": "SRC-000512",
+      "runtime_sha256": "e6b83da72e9ffdb2c9520380d806757bfe255fd789a810ba09bc05b61d2639a9"
+    },
+    {
+      "bundle_id": "bundle.prosecutor-court-2015",
+      "capability_id": "cap.prosecutor-court-2015.appeal-review",
+      "revision": 1,
+      "card_sha256": "4b6be9b2fe0a964e1cb4b214af4c598113a3ef2edfcdb61dccb21d5c893f607a",
+      "resources_sha256": {
+        "resources/appeal-template.md": "552b4d490869a2a366c9a695754b4d7b945887f21aa73765cf319cfc5879d66a",
+        "resources/legal-check.md": "432bd6d7ba37e119efea10e81a56369833340b222216e2621ae0558cc7f82f53",
+        "resources/protest-template.md": "d9747038b402684c5cd9ac2ce5d2e508d5fca274ae140962173e313798d9dfce"
+      },
+      "title": "二审检察出庭审查与意见制作",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "公诉人出庭的方法与技巧",
+        "author": "王勇主编、李勇副主编",
+        "locations": [
+          {
+            "source_id": "SRC-000512",
+            "version_id": "2015-ed1",
+            "location": "PDF197—226，印189—218"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/prosecutor-court-procedures/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/02-检察官/出庭程序/SRC-000512/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000512-公诉出庭/验收报告.md",
+        "compile_run": "run-20261205-160018-413b57"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官"
+        ],
+        "intents": [
+          "二审检察出庭审查与意见制作",
+          "appeal-review"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/prosecutor-court-procedures/references/capabilities/appeal-review.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-05-SRC-000512-公诉出庭/验收报告.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M512-02",
+      "source_id": "SRC-000512",
+      "runtime_sha256": "a9fc9dc9907bf36bd2708e3bd947c72ba8cce48997e3fe195e6d3cc1028d9f7d"
+    },
+    {
+      "bundle_id": "bundle.national-prosecutor-2023",
+      "capability_id": "cap.national-prosecutor-2023.asset-trace",
+      "revision": 1,
+      "card_sha256": "24491e5593e567fd9d4da0a7c4d87e846e161033b6cb15aec954ded773b66cc3",
+      "resources_sha256": {
+        "resources/asset-template.md": "b259651eb21e396e7a05d72a0a8ff142646fdea9d9ac9e2a9407e458315e055c",
+        "resources/legal-check.md": "11435275df783d6b0d0c7ddf88ada3ba7e2dc2b5f7f54da9da31002a106fc0ce"
+      },
+      "title": "受贿案件涉案财物追缴举证",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "国家公诉人出庭指南：财物举证与未成年人保障",
+        "author": "最高人民检察院第三检察厅编",
+        "locations": [
+          {
+            "source_id": "SRC-000513",
+            "version_id": "2023-ed2",
+            "location": "Q388，PDF991—994"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/prosecutor-assets-minor-safeguards/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/02-检察官/财物举证与未成年人保障/SRC-000513/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-06-SRC-000513-国家公诉指南/后两编方法与模板验收.md",
+        "compile_run": "run-20261206-104627-ed02c2"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官"
+        ],
+        "intents": [
+          "受贿案件涉案财物追缴举证",
+          "asset-trace"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/prosecutor-assets-minor-safeguards/references/capabilities/asset-trace.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-06-SRC-000513-国家公诉指南/后两编方法与模板验收.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M513-01",
+      "source_id": "SRC-000513",
+      "runtime_sha256": "885ded0faafc49f9e85faaf8324e6de841b8b0825ca4760fc715820cd1ef20f6"
+    },
+    {
+      "bundle_id": "bundle.national-prosecutor-2023",
+      "capability_id": "cap.national-prosecutor-2023.minor-court-check",
+      "revision": 1,
+      "card_sha256": "a43e9cca12631809eb6bd146c10006bcabf00d856dd49cb00c86d7f231aacd11",
+      "resources_sha256": {
+        "resources/legal-check.md": "11435275df783d6b0d0c7ddf88ada3ba7e2dc2b5f7f54da9da31002a106fc0ce",
+        "resources/minor-template.md": "394edc99397ff93359d90e51f0540d43563aa1c8468bd897d6ec8521a8eee1b1"
+      },
+      "title": "未成年人出庭保障核查",
+      "status": "adopted",
+      "adopted_on": "2026-12-06",
+      "source": {
+        "origin": "本地阅读成果已验证方法，原版本接入",
+        "title": "国家公诉人出庭指南：财物举证与未成年人保障",
+        "author": "最高人民检察院第三检察厅编",
+        "locations": [
+          {
+            "source_id": "SRC-000513",
+            "version_id": "2023-ed2",
+            "location": "Q405—426，第四编"
+          }
+        ],
+        "bundle": "/Users/yujianfeng/.codex/skills/criminal-case-handling/references/book-method-sources/prosecutor-assets-minor-safeguards/verified.yaml",
+        "original_bundle": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/07-办案方法/02-检察官/财物举证与未成年人保障/SRC-000513/仓颉源包/verified.yaml",
+        "upstream_evaluation": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-06-SRC-000513-国家公诉指南/后两编方法与模板验收.md",
+        "compile_run": "run-20261206-104627-ed02c2"
+      },
+      "routing": {
+        "component": "办案方法",
+        "layer": "主技能按需配套方法",
+        "modes": [
+          "C"
+        ],
+        "roles": [
+          "检察官"
+        ],
+        "intents": [
+          "未成年人出庭保障核查",
+          "minor-court-check"
+        ],
+        "entry": "references/book-method-routing.md",
+        "material": "references/book-methods/prosecutor-assets-minor-safeguards/references/capabilities/minor-court-check.md"
+      },
+      "verification": {
+        "source": "原编译包发布指纹、源Bundle及能力资源核对；保留原revision，无重编译。",
+        "law": "依原包限定法律依赖及本次book-method-acceptance.md核查；个案仍核适用时点，未作全库法律更新。",
+        "upstream_test": "/Users/yujianfeng/人生资产/002-创作资产/法律知识卡片/90-更新记录/2026-12-06-SRC-000513-国家公诉指南/后两编方法与模板验收.md",
+        "integration_test": "references/book-method-acceptance.md",
+        "scope": "合成任务执行和主入口路由；不表示真实案件效果验证。"
+      },
+      "previous_release": "3.16.0",
+      "library_id": "M513-02",
+      "source_id": "SRC-000513",
+      "runtime_sha256": "fc638f870d02f19e787007324a11b28c8daf641431d87c2ce2c38efe49380ad4"
+    }
+  ]
+}

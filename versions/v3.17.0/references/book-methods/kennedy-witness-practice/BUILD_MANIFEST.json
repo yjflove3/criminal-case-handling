@@ -1,0 +1,43 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "3e39cc46e6462049f041855a3a2e612434e3d50127e58077148db9bbed05454c",
+    "references/capabilities/cross-decision.md": "5525e87577694c348ce4ffc6355a4d261aefc9f14fb6777b8852659c0e541bba",
+    "references/capabilities/direct-plan.md": "6235ba5afac6f9711ada5752fa13925f4ea774540778a6af586bd5d24d99dea9",
+    "references/capabilities/exhibit-foundation.md": "78ee66ea3e07fda1c789def8e11d1040e7c30cb61fab4ec1204478342a1cb35b",
+    "references/capabilities/objection-record.md": "8efba8c46d6326ae97668a779d7be16a3989c0774959507b42cb67cd355cf784",
+    "references/capabilities/witness-preparation.md": "12a12b2ac1e5dc02a77052fc91a90ec60cf45afc1f7dcdda56bb9931f688450a",
+    "references/capability-index.md": "aa4ced58066fc1f773aa4706279ac047be0ae16481d513a3c144cf5a69dccda5",
+    "references/cheatsheet.md": "4ec7e5674bba2f8e5664ee2142e578d1a8a1d43312e798dd88839986d341e5df",
+    "references/glossary.md": "9cd3699e05c2eb83edbf5ab4fe4c43f0cd88db26587884775424495e7de1e0dd",
+    "references/overview.md": "dec37a88083a0317a4bb22f5dae5cb85a8b47df97d98079bbff76291df650da9",
+    "resources/cross-decision-worksheet.md": "41cbc2039a7f35c07afef9ec1371b94b76988b6b9822c0109e3df8c8a48cc583",
+    "resources/direct-plan-worksheet.md": "3f6e1e32d6eea9bb0fdb75691f1714c760eba56e26ebf26fecf8bdaa86955242",
+    "resources/exhibit-foundation-worksheet.md": "ec6405c8c67f3001221a389f8b36d30d676d8394278e16f471553bbc0006cbf1",
+    "resources/legal-check.md": "5a89ea530265fa1429bbb55daccd6b8ad77fe76973eeceb1eaf145f217831bea",
+    "resources/objection-record-worksheet.md": "a040c80676ed025b72e84b7d0db4dedc5256ed55710e3da72f5e78fba469e82c",
+    "resources/reuse-map.md": "fb4d0da87f1f56cddb6afe90bd2965d89b028a6636714f7bfdd5548b1f467870",
+    "resources/source-map.md": "341dd15b1f895b3e0ada7e39022d53d50e0d447ed913d80365ecdb44a725023b",
+    "resources/witness-preparation-worksheet.md": "df127388fb09f0433b7cc9a3330c84b597f20c605f54b5d23b8c520496726325"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.kennedy-witness-2002",
+  "bundle_sha256": "80908f683d60146426df4397f0cd00998c9de6ccd7d1c15dcd830052217b427d",
+  "variant": "single",
+  "run_id": "run-20261205-114148-aa5463",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 5,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

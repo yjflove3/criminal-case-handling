@@ -1,0 +1,6 @@
+  skill: .staging-run-20261124-134152-e643ef-handover-pending-defense-work   46 行    1655 字节
+
+共扫描 6 个 .md，其中 1 个 SKILL.md
+WARN  [name-dir] outputs/method-skills/.staging-run-20261124-134152-e643ef-handover-pending-defense-work/SKILL.md: name `handover-pending-defense-work` 与目录名 `.staging-run-20261124-134152-e643ef-handover-pending-defense-work` 不一致
+
+结果: 0 errors, 1 warnings

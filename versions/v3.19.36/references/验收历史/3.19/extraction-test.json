@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "test": "实际3页PDF文字层→选取2页→绑定源SHA→导入→查回物理页",
+  "pages_total": 3,
+  "pages_extracted": 2,
+  "reviewed": 0,
+  "OCR_accuracy_tested": false
+}

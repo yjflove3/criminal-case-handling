@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.national-prosecutor-2023",
+  "book": {
+    "title": "国家公诉人出庭指南：财物举证与未成年人保障",
+    "author": "最高人民检察院第三检察厅编",
+    "source_pack": "SRC-000513",
+    "baseline_tag": "2023-ed2"
+  },
+  "entry": {
+    "name": "prosecutor-assets-minor-safeguards",
+    "description": "承办公诉人制作受贿涉案财物追缴举证底稿，或未成年人出庭保障核查及程序意见时使用。只输出内部建议、材料缺口和条件意见；不用于一般定罪量刑、刑责年龄裁断、实际执行财产或自动提交。",
+    "core_principles": [
+      "来源与权属逐项证明",
+      "未成年身份与时点分开",
+      "程序纠正与证据后果分开",
+      "内部建议不代裁判"
+    ],
+    "out_of_scope": [
+      "一般罪名判断",
+      "真实提交与裁判",
+      "自动定刑"
+    ],
+    "stop_conditions": [
+      "关键来源、权属、年龄、实际到场不明时停止确定结论，仍交已知部分和补核清单"
+    ]
+  },
+  "promotion_budget": 8,
+  "capabilities": [
+    {
+      "capability_id": "cap.national-prosecutor-2023.asset-trace",
+      "revision": 1,
+      "status": "active",
+      "slug": "asset-trace",
+      "title": "受贿案件涉案财物追缴举证",
+      "importance": "high",
+      "importance_rationale": "后两编明确的独立办理任务，旧通用示证与出庭流程未覆盖本分支",
+      "one_liner": "制作受贿案件涉案财物追缴举证底表、条件意见及补核清单",
+      "intents": [
+        "受贿案件涉案财物追缴举证",
+        "asset-trace"
+      ],
+      "keywords": [
+        "受贿案件涉案财物追缴举证",
+        "asset-trace"
+      ],
+      "card": "cards/asset-trace.md",
+      "resources": [
+        "resources/legal-check.md",
+        "resources/asset-template.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000513",
+          "version_id": "2023-ed2",
+          "location": "Q388，PDF991—994"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "具备晋级条件但按本地共享参考和single-first集中交付，保留两项独立契约"
+      },
+      "also_read": []
+    },
+    {
+      "capability_id": "cap.national-prosecutor-2023.minor-court-check",
+      "revision": 1,
+      "status": "active",
+      "slug": "minor-court-check",
+      "title": "未成年人出庭保障核查",
+      "importance": "high",
+      "importance_rationale": "后两编明确的独立办理任务，旧通用示证与出庭流程未覆盖本分支",
+      "one_liner": "制作未成年人出庭保障核查底表、条件意见及补核清单",
+      "intents": [
+        "未成年人出庭保障核查",
+        "minor-court-check"
+      ],
+      "keywords": [
+        "未成年人出庭保障核查",
+        "minor-court-check"
+      ],
+      "card": "cards/minor-court-check.md",
+      "resources": [
+        "resources/legal-check.md",
+        "resources/minor-template.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000513",
+          "version_id": "2023-ed2",
+          "location": "Q405—426，第四编"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "具备晋级条件但按本地共享参考和single-first集中交付，保留两项独立契约"
+      },
+      "also_read": []
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.src000502",
+  "book": {
+    "title": "供述形成过程与心理脆弱性转介准备（审讯和供述心理学手册来源方法）",
+    "author": "Gisli H. Gudjonsson；乐国安、李安等译",
+    "source_pack": "SRC-000502",
+    "baseline_tag": "2026-12-04-r1"
+  },
+  "entry": {
+    "name": "src000502-referral-preparation",
+    "description": "当需要依据供述变化、身心状态、用药或记忆线索整理供述形成过程与心理专业转介材料时使用。适用于公安、检察官、法官、律师内部准备；不用于诊断、量表施测、真假评分或自动排除。仅细节来源或补强核查应转既有方法，纯概念查询只查参考。",
+    "core_principles": [
+      "当时的人、情境、互动一起看；保留完整记录。",
+      "同期记录、事后说法、编辑推断分别标注。",
+      "保留不利资料和全部测试版本；正常分不保证真实，异常分不证明虚假。",
+      "只做法律材料准备；临床评估、法定程序与结论另核。"
+    ],
+    "out_of_scope": [
+      "临床诊断、量表施测、恢复记忆、真假打分、定罪与自动排除。",
+      "仅细节来源核查转既有方法；纯概念查询只读概览和术语。"
+    ],
+    "stop_conditions": [
+      "无可定位材料时仅列缺件。",
+      "正在发生健康安全异常时先联系负责人员与专业人员，不继续追问。"
+    ]
+  },
+  "router_entry": {
+    "name": "src000502-source-router",
+    "description": "同源的心理脆弱性转介准备及概念参考入口；实际方法限法律人员内部材料整理。"
+  },
+  "promotion_budget": 2,
+  "capabilities": [
+    {
+      "capability_id": "cap.src000502.referral-preparation",
+      "revision": 1,
+      "status": "active",
+      "slug": "referral-preparation",
+      "title": "供述形成过程与心理脆弱性转介准备",
+      "importance": "critical",
+      "importance_rationale": "第12章评估准备及第18章反例共同支持；可防止缺漏同期资料、滥用心理结果和角色越界。",
+      "one_liner": "按时点与来源整理双向材料，形成内部准备单和中性专业问题。",
+      "intents": [
+        "整理供述形成过程与心理脆弱性材料",
+        "准备专业转介问题",
+        "核对事后评估与当时状态的材料联系"
+      ],
+      "keywords": [
+        "心理脆弱性",
+        "供述变化",
+        "转介准备",
+        "身心状态时间线",
+        "记忆信任",
+        "GSS",
+        "GCS"
+      ],
+      "also_read": [],
+      "card": "cards/referral-preparation.md",
+      "frontmatter": {
+        "description": "当具体供述存在身心状态、理解或记忆线索，需要法律工作者整理专业转介准备单时使用。非诊断、量表施测、自动排除或单纯补强核查。",
+        "tags": [
+          "confession",
+          "referral-preparation",
+          "internal-worksheet"
+        ]
+      },
+      "source_evidence": [
+        {
+          "source_id": "SRC-000502",
+          "location": "ch4书70—106；ch12书263—284；ch14—15书309—380；ch18书408—469"
+        }
+      ],
+      "resources": [
+        "resources/referral-template.md",
+        "resources/legal-check.md"
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "限定任务满足独立契约；本批single-first，只交付一个来源方法入口，不新增全局安装。"
+      }
+    }
+  ]
+}

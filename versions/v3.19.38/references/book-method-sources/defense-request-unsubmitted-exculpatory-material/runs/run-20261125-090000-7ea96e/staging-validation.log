@@ -1,0 +1,6 @@
+  skill: .staging-run-20261125-090000-7ea96e-native   47 行    1939 字节
+
+共扫描 7 个 .md，其中 1 个 SKILL.md
+WARN  [name-dir] work/review-2.12/request-unsubmitted-exculpatory-material/.staging-run-20261125-090000-7ea96e-native/SKILL.md: name `request-unsubmitted-exculpatory-material` 与目录名 `.staging-run-20261125-090000-7ea96e-native` 不一致
+
+结果: 0 errors, 1 warnings

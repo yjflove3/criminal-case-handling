@@ -1,0 +1,51 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "7a3050e4f72653bec49556b21e3836f17865f14af02916769548f6344492290d",
+    "references/capabilities/court-review-map.md": "5167095af147ec786e98c93f871c3f5644f67500c2b23168e25f4e484a977da7",
+    "references/capability-index.md": "8f29c77274fd621ea528deb93fefa87ebc388f513e763100b984fa33e660d47e",
+    "references/cheatsheet.md": "efc3d56172d1752f8150e1e71336f7eed2212b6728ac0ffa182e9fbd7711b042",
+    "references/glossary.md": "0dc449326341ce18c27ec181fdd4d76508a235453625af323fc6786e86b1df4c",
+    "references/overview.md": "03fda4790c077a2b5197beae8ad1eb08dcda1cfd300b748d58014c204952f788",
+    "resources/TPL-SRC000534-03.md": "c65ce8ffb0c811c866f7547398dafb17cdf28816cf916e045dbb49c25e4c0b2c"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.src000534.court-review-map",
+  "bundle_sha256": "b10cfcbd236245fe772461168689481879e1f42accbc4dbabbce70aadd41e1ab",
+  "variant": "single",
+  "run_id": "run-20261208-103908-7df087",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 1,
+    "promoted_count": 0,
+    "capability_count": 1,
+    "reasons": [
+      "执行者依据用户已授权的本地安装范围选择single内部模块，并非用户显式选择编译格式"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": false,
+    "preserve_strategy_on_update": true
+  },
+  "compiler_decision_original": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 1,
+    "promoted_count": 0,
+    "capability_count": 1,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  },
+  "delivery_adaptation": {
+    "scope": "将自动全书措辞收窄为已读文章；未改能力契约",
+    "strategy_selected_by": "agent_under_authorized_scope"
+  }
+}

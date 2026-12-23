@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.kennedy-witness-2002",
+  "book": {
+    "title": "证人询问的技巧",
+    "author": "Brian Kennedy",
+    "source_pack": "SRC-000510",
+    "baseline_tag": "2002-ed1-reading"
+  },
+  "entry": {
+    "name": "kennedy-witness-practice",
+    "description": "在用Brian Kennedy《证人询问的技巧》整理庭审材料时，路由直接询问提纲、反问取舍、发问异议、合法出庭准备与展示物核验。仅内部准备，不取供、不教证、不把历史美国规则当大陆法律。",
+    "core_principles": [
+      "每题有来源",
+      "实际与预测分列",
+      "角色权限分开",
+      "完整保留限定和不利材料"
+    ],
+    "out_of_scope": [
+      "实体裁判、真实证言代写、对外提交",
+      "复盘原问原答、漏听与重练请求不启动本包五项流程，转既有M505-14及W08（WS-SRC000505-08）；具体位置见resources/reuse-map.md。"
+    ],
+    "stop_conditions": [
+      "核心来源或权限缺失时限缩输出并列缺项"
+    ]
+  },
+  "promotion_budget": 8,
+  "capabilities": [
+    {
+      "capability_id": "cap.kennedy-witness.direct-plan",
+      "revision": 1,
+      "status": "active",
+      "slug": "direct-plan",
+      "title": "直接询问的证明任务与叙述设计",
+      "importance": "high",
+      "importance_rationale": "原书完整任务且有独立内部输出；避免询问目的、程序权限和证据来源遗漏",
+      "one_liner": "待证事项—亲历贡献—材料页—中性问题—三分支—实际回答—下一步表，附叙述顺序及未覆盖事项。",
+      "intents": [
+        "直接询问的证明任务与叙述设计",
+        "直接询问",
+        "证人叙述",
+        "direct examination"
+      ],
+      "keywords": [
+        "直接询问",
+        "证人叙述",
+        "direct examination"
+      ],
+      "card": "cards/direct-plan.md",
+      "resources": [
+        "resources/legal-check.md",
+        "resources/source-map.md",
+        "resources/direct-plan-worksheet.md",
+        "resources/reuse-map.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000510",
+          "version_id": "2002-ed1",
+          "location": "PDF32—59、344—345"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "单一来源入口集中发现，各能力契约独立；避免重复增加五个全局入口。实测状态另见验收。"
+      }
+    },
+    {
+      "capability_id": "cap.kennedy-witness.cross-decision",
+      "revision": 1,
+      "status": "active",
+      "slug": "cross-decision",
+      "title": "反对询问的目标选择与停问决策",
+      "importance": "high",
+      "importance_rationale": "原书完整任务且有独立内部输出；避免询问目的、程序权限和证据来源遗漏",
+      "one_liner": "实际证词—目标—有利/不利材料—问或不问理由—问题—回答分支—停点—更新动作表。",
+      "intents": [
+        "反对询问的目标选择与停问决策",
+        "要不要反问",
+        "何时停问",
+        "cross examination"
+      ],
+      "keywords": [
+        "要不要反问",
+        "何时停问",
+        "cross examination"
+      ],
+      "card": "cards/cross-decision.md",
+      "resources": [
+        "resources/legal-check.md",
+        "resources/source-map.md",
+        "resources/cross-decision-worksheet.md",
+        "resources/reuse-map.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000510",
+          "version_id": "2002-ed1",
+          "location": "PDF60—102、341—346"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "单一来源入口集中发现，各能力契约独立；避免重复增加五个全局入口。实测状态另见验收。"
+      }
+    },
+    {
+      "capability_id": "cap.kennedy-witness.objection-record",
+      "revision": 1,
+      "status": "active",
+      "slug": "objection-record",
+      "title": "发问异议的判断、表达与留痕",
+      "importance": "high",
+      "importance_rationale": "原书完整任务且有独立内部输出；避免询问目的、程序权限和证据来源遗漏",
+      "one_liner": "异议对象原句—理由与依据—角色适当的请求/处理草案—实际裁判—后续问法—记录位置。",
+      "intents": [
+        "发问异议的判断、表达与留痕",
+        "发问异议",
+        "怎么抗议",
+        "objection"
+      ],
+      "keywords": [
+        "发问异议",
+        "怎么抗议",
+        "objection"
+      ],
+      "card": "cards/objection-record.md",
+      "resources": [
+        "resources/legal-check.md",
+        "resources/source-map.md",
+        "resources/objection-record-worksheet.md",
+        "resources/reuse-map.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000510",
+          "version_id": "2002-ed1",
+          "location": "PDF164—201、293—313"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "单一来源入口集中发现，各能力契约独立；避免重复增加五个全局入口。实测状态另见验收。"
+      }
+    },
+    {
+      "capability_id": "cap.kennedy-witness.witness-preparation",
+      "revision": 1,
+      "status": "active",
+      "slug": "witness-preparation",
+      "title": "不改变证词的出庭程序准备",
+      "importance": "high",
+      "importance_rationale": "原书完整任务且有独立内部输出；避免询问目的、程序权限和证据来源遗漏",
+      "one_liner": "接触条件—独立叙述索引—材料接触时间线—差异原话—程序说明—待确认事项—停止事项。",
+      "intents": [
+        "不改变证词的出庭程序准备",
+        "证人出庭准备",
+        "教证边界",
+        "witness preparation"
+      ],
+      "keywords": [
+        "证人出庭准备",
+        "教证边界",
+        "witness preparation"
+      ],
+      "card": "cards/witness-preparation.md",
+      "resources": [
+        "resources/legal-check.md",
+        "resources/source-map.md",
+        "resources/witness-preparation-worksheet.md",
+        "resources/reuse-map.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000510",
+          "version_id": "2002-ed1",
+          "location": "PDF202—241、242—251"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "单一来源入口集中发现，各能力契约独立；避免重复增加五个全局入口。实测状态另见验收。"
+      }
+    },
+    {
+      "capability_id": "cap.kennedy-witness.exhibit-foundation",
+      "revision": 1,
+      "status": "active",
+      "slug": "exhibit-foundation",
+      "title": "说明性展示物的来源与条件核验",
+      "importance": "high",
+      "importance_rationale": "原书完整任务且有独立内部输出；避免询问目的、程序权限和证据来源遗漏",
+      "one_liner": "类型—证明目的—原证—制作与条件—用途限度—展示安排—对方意见—法院处理—版本日志。",
+      "intents": [
+        "说明性展示物的来源与条件核验",
+        "图表模型",
+        "展示基础",
+        "demonstrative evidence"
+      ],
+      "keywords": [
+        "图表模型",
+        "展示基础",
+        "demonstrative evidence"
+      ],
+      "card": "cards/exhibit-foundation.md",
+      "resources": [
+        "resources/legal-check.md",
+        "resources/source-map.md",
+        "resources/exhibit-foundation-worksheet.md",
+        "resources/reuse-map.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000510",
+          "version_id": "2002-ed1",
+          "location": "PDF151—155、269—278"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "单一来源入口集中发现，各能力契约独立；避免重复增加五个全局入口。实测状态另见验收。"
+      }
+    }
+  ],
+  "router_entry": {
+    "name": "kennedy-witness-practice",
+    "description": "在用Brian Kennedy《证人询问的技巧》整理庭审材料时，路由直接询问提纲、反问取舍、发问异议、合法出庭准备与展示物核验。仅内部准备，不取供、不教证、不把历史美国规则当大陆法律。"
+  }
+}

@@ -1,0 +1,6 @@
+  skill: .staging-run-20261124-134314-f52662-compare-judgment-hearing-record   46 行    1694 字节
+
+共扫描 6 个 .md，其中 1 个 SKILL.md
+WARN  [name-dir] outputs/method-skills/.staging-run-20261124-134314-f52662-compare-judgment-hearing-record/SKILL.md: name `compare-judgment-hearing-record` 与目录名 `.staging-run-20261124-134314-f52662-compare-judgment-hearing-record` 不一致
+
+结果: 0 errors, 1 warnings

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.legal-premise-review",
+  "book": {
+    "title": "法律方法阶梯（第四版）：法律论证专题",
+    "author": "郑永流",
+    "source_pack": "SRC-000515",
+    "baseline_tag": "2026-12-06-selected"
+  },
+  "entry": {
+    "name": "legal-premise-review",
+    "description": "对已有法律争点审查规范解释、证据事实和逐项涵摄，输出内部底稿及有限说理改写；不替代现行法检索或真实案件裁判。",
+    "core_principles": [
+      "规则、事实、连接分别论证",
+      "未知不得改成事实",
+      "刑事解释受罪刑法定约束"
+    ],
+    "out_of_scope": [
+      "确定真实案件罪名刑期",
+      "无原文进行规范检索",
+      "纯证据可采性判断"
+    ],
+    "stop_conditions": [
+      "无问题和材料只列最小输入",
+      "缺关键规范或证据不作确定法律后果"
+    ]
+  },
+  "promotion_budget": 8,
+  "capabilities": [
+    {
+      "capability_id": "cap.legal-premise-review.premise-review",
+      "revision": 1,
+      "status": "active",
+      "slug": "premise-review",
+      "title": "法律争点的规范事实涵摄审稿",
+      "importance": "high",
+      "importance_rationale": "与通用论证审查相区别，具体组装规范、核对事实并逐条件涵摄，形成可复核法律说理段",
+      "one_liner": "把规范、事实、对应理由与请求分层核查",
+      "intents": [
+        "辩护词如何论证一个争点",
+        "检查法律解释与事实是否对应",
+        "填写规范事实涵摄底稿"
+      ],
+      "keywords": [
+        "法律论证",
+        "辩护词",
+        "涵摄",
+        "大前提",
+        "小前提"
+      ],
+      "card": "cards/premise-review.md",
+      "resources": [
+        "resources/template.md",
+        "resources/source-map.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000515",
+          "version_id": "2020-ed4",
+          "location": "印36—38、46—54、59—72、78—83、130—140、147—156、217—229"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "一个入口一个能力；编译待实际测试通过后发布；仅本地共享参考"
+      },
+      "also_read": []
+    }
+  ]
+}

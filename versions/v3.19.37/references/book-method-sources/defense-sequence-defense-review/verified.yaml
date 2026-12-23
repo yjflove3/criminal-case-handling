@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.defense.youxiao-xingbian-three.sequence-defense-review",
+  "book": {
+    "title": "有效辩护三步法：法官视角的成功辩护之道",
+    "author": "臧德胜",
+    "source_pack": "PDF第65—78、145—146、202—209、364—367、409—419、521—526、529页，指定537页版",
+    "baseline_tag": "sha256-65bbe8fee347e346"
+  },
+  "entry": {
+    "name": "sequence-defense-review",
+    "description": "根据当前指控、核过的材料和本人意见，按事实、定性、量刑为每项指控整理主位、条件性备位和下次复核。",
+    "core_principles": [
+      "按每项指控核事实范围、适用要件和量刑前提",
+      "新事实回到受影响的前提，已核与待核分别记"
+    ],
+    "out_of_scope": [
+      "已有确定的审前请求，只需配依据和卷页，转 M-PR07-01。",
+      "只复算一项既有量刑建议，转 PR09-35、WS-PR09-06。",
+      "只回应庭上第二轮新增主张，转 M-PR09-03。各转接编号从刑事辩护实操卡框架的方法目录查。"
+    ],
+    "stop_conditions": [
+      "只有罪名或笼统案情而无指控命题及材料时，返回最小追问清单。",
+      "缺本人意见时先写内部条件性方案，留需依法核实的表态。"
+    ]
+  },
+  "router_entry": {
+    "name": "youxiao-three-defense-router",
+    "description": "《有效辩护三步法》的分指控比较入口。"
+  },
+  "promotion_budget": 8,
+  "capabilities": [
+    {
+      "capability_id": "cap.defense.sequence-defense-review",
+      "revision": 1,
+      "status": "active",
+      "slug": "sequence-defense-review",
+      "title": "按指控整理三步辩护方案",
+      "importance": "high",
+      "importance_rationale": "把各项指控的事实取舍、定性前提及量刑条件写进同一份可复核底稿。",
+      "one_liner": "根据当前指控、核过的材料和本人意见，按事实、定性、量刑为每项指控整理主位、条件性备位和下次复核。",
+      "intents": [
+        "根据当前指控、核过的材料和本人意见，按事实、定性、量刑为每项指控整理主位、条件性备位和下次复核。"
+      ],
+      "keywords": [
+        "辩护方案",
+        "事实定性量刑",
+        "主位备位",
+        "逐项指控",
+        "条件性意见"
+      ],
+      "card": "cards/sequence-defense-review.md",
+      "also_read": [],
+      "frontmatter": {
+        "description": "根据当前指控、核过的材料和本人意见，按事实、定性、量刑为每项指控整理主位、条件性备位和下次复核。"
+      },
+      "source_evidence": [
+        {
+          "source_id": "src-youxiao-xingbian-three",
+          "location": "PDF第65—78、145—146、202—209、364—367、409—419、521—526、529页，指定537页版",
+          "version_id": "sha256-65bbe8fee347e346"
+        }
+      ],
+      "promotion": {
+        "destination": "promoted",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "独立产物为分项的主备位选择及修订条件。"
+      },
+      "resources": [
+        "resources/defense-review-worksheet.md"
+      ]
+    }
+  ]
+}

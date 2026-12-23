@@ -1,0 +1,39 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "ffeea975d6069eac5943fff7aa7f15695fffa2c252869ae665bca375e4def142",
+    "references/capabilities/sequence-defense-review.md": "6bb67ed1d6ad14875c812a8046f2be66cf8c35a6efe52bfaad3ad8a966c8d2e5",
+    "references/capability-index.md": "eb98f284b1400cd1089445e297a6fe13ed98db95d0cd01123f8a8fd9676dbac0",
+    "references/cheatsheet.md": "3229c32f8f2b05fc84b1b19b5da634eff5233a5824765aaf91e598f068bdccd5",
+    "references/glossary.md": "aaa1dd0748ebc5150d498de88fb78ef468ecd073c03a1c7a052100854d368633",
+    "references/overview.md": "12ce6dc1360b77fe6baa8ccf3419d1784e53a83972aeddb7640a50a2d728053c",
+    "resources/defense-review-worksheet.md": "3db70bacce0d72847113f8be305ab516c2a99ebdb67d34cd7b6f16d48e486d7a"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.defense.youxiao-xingbian-three.sequence-defense-review",
+  "bundle_sha256": "c804cbb7d3665705f2ed819ed1c55329bbc2a411fa33856a24d7283396b212f1",
+  "variant": "single",
+  "run_id": "run-20261125-112649-f32acb",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 1,
+    "capability_count": 1,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 1 个晋级 Skill，共 2 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  },
+  "delivery_review_2131": {
+    "previous_run": "run-20261125-112649-f32acb",
+    "native_or_prior_entry_sha256": "b692325d437d892e21ccfc760bee3540511c3c147cfaca6f6dc6ed07fb62ef2b",
+    "delivered_entry_sha256": "ffeea975d6069eac5943fff7aa7f15695fffa2c252869ae665bca375e4def142",
+    "scope": "单任务入口、必要分流及资源版本核对",
+    "recompiled": false
+  }
+}

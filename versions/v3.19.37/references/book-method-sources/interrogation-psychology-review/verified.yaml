@@ -1,0 +1,444 @@
+schema_version: 1
+bundle_id: bundle.interrogation-psychology
+book:
+  title: 审讯心理学（第三版）材料审查九项能力
+  author: 吴克利
+  source_pack: 中国检察出版社，2017年3月，ISBN 978-7-5102-1859-0
+entry:
+  name: interrogation-psychology-review
+  description: 用于刑事办案中审查讯问材料、供述版本和外部印证、陈述自愿性和虚供风险、讯问话轮预设、笔录与录音录像、证言或被害人陈述。按需提供可定位的证据核查表。适用于实际材料或合成训练。法律适用和证据排除裁断另按个案审查。
+    本地材料审查参考包，非自动法律结论或正式准入。
+  core_principles:
+  - 先写待证的具体事实，再按页、行、时间或附件定位原材料。
+  - 逐项区分可观察事实、陈述人的说法、审查人的推测及待核事项。
+  - 同一句话反复出现时追溯信息来源及接触顺序，分列独立支持与同源重复。
+  - 对取证过程与内容真实性分别核查。按场次复原音视频、笔录和后续补记。
+  - 材料缺失时交付已知事实、缺项和最有针对性的补查。
+  - 四角色仅共用内部核查流程，职权不互换；记录时间核对可用 resources/record-timeline-template.md。
+  out_of_scope:
+  - 一般法律条文解释或法律结论
+  - 用沉默、表情、生理指标断定说谎或有罪
+  - 设计强迫、误导或施压取得陈述的办法
+  stop_conditions:
+  - 缺乏具体案卷材料时可提供空白字段及待调清单。已定位关键材料及争点的缺口后结束，不猜测未提供的情况。
+router_entry:
+  name: interrogation-psychology-source
+  description: 查阅吴克利《审讯心理学（第三版）》的观点和出处，或处理以本书为明确来源的综合任务、细节归源及沉默迟疑审查。明确单项办案任务且可直接由对应专用能力完成时，使用专用入口。
+promotion_budget: 8
+capabilities:
+- capability_id: cap.interrogation-psychology.materials-review
+  revision: 1
+  status: active
+  slug: materials-review
+  title: 讯问前材料与待核事项审查
+  importance: high
+  importance_rationale: 覆盖原书关键任务 T01，把待证事实、已有材料及下一项补查逐行对齐。
+  one_liner: 把待证事实、已有材料及下一项补查逐行对齐。
+  intents:
+  - 按争点整理讯问前材料
+  - 从现有案卷列出可复核的待核事项
+  - 查准备材料有何遗漏
+  keywords:
+  - 讯问前
+  - 证据缺口
+  - 材料来源
+  - interview preparation
+  also_read:
+  - statement-versions
+  card: cards/materials-review.md
+  frontmatter:
+    description: 用于按争点整理讯问前材料、从现有案卷列出可复核的待核事项、查准备材料有何遗漏。把待证事实、已有材料及下一项补查逐行对齐。 邻近任务可按所需交付物识别。需要排列两份以上的供述及外证时，查供述版本差异卡。　明确要求查原书出处或书内综合时，由来源入口处理。
+    tags:
+    - 刑事证据审查
+  source_evidence:
+  - source_id: interrogation-psychology-ed3
+    version_id: sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e
+    location: 第2章 PDF 19、48–50，第5章 PDF 140–147
+    chunk_ids:
+    - ck-03334fe83270
+    - ck-302de3aeefca
+    - ck-285233fbb8e1
+    - ck-833bdbafdc3a
+    - ck-9826bf5a41d2
+    - ck-e72c0e4c81f3
+  promotion:
+    destination: promoted
+    gate:
+      independent_intent: true
+      independent_contract: true
+      independent_run: true
+      independent_reuse: true
+      independent_eval: true
+    notes: 准备材料和待核表具有独立意图及输出，可在不同案卷复用，含单摘要边界可测。
+- capability_id: cap.interrogation-psychology.detail-origin
+  revision: 1
+  status: active
+  slug: detail-origin
+  title: 陈述细节的见闻、推断和转述归源
+  importance: high
+  importance_rationale: 覆盖原书关键任务 T03，逐条区分亲历、推断、后获信息及其外部支持。
+  one_liner: 逐条区分亲历、推断、后获信息及其外部支持。
+  intents:
+  - 辨认陈述细节来自哪里
+  - 区分亲历和听说
+  - 审查记忆里是否混入后获信息
+  keywords:
+  - 陈述归源
+  - 见闻
+  - 推断
+  - 转述
+  - detail origin
+  also_read:
+  - witness-statement
+  - question-provenance
+  card: cards/detail-origin.md
+  frontmatter:
+    description: 用于辨认陈述细节来自哪里、区分亲历和听说、审查记忆里是否混入后获信息。逐条区分亲历、推断、后获信息及其外部支持。 邻近任务可按所需交付物识别。需要逐环查证言的形成条件时，进入证言四环。　明确要求查原书出处或书内综合时，由来源入口处理。
+    tags:
+    - 刑事证据审查
+  source_evidence:
+  - source_id: interrogation-psychology-ed3
+    version_id: sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e
+    location: 第3章 PDF 119–121，第16章 PDF 374–376
+    chunk_ids:
+    - ck-f23997fc0645
+    - ck-06b19739ca84
+    - ck-8f33106a8644
+    - ck-f5d59e561076
+  promotion:
+    destination: router
+    gate:
+      independent_intent: false
+      independent_contract: true
+      independent_run: true
+      independent_reuse: true
+      independent_eval: true
+    notes: 归源有独立契约；在当前用户意图中通常随证言、完整问答或供述审查出现，保留经入口调用。
+- capability_id: cap.interrogation-psychology.statement-versions
+  revision: 1
+  status: active
+  slug: statement-versions
+  title: 供述版本差异与独立印证
+  importance: critical
+  importance_rationale: 覆盖原书关键任务 T04、T06，按同一事实核对各版原话，再查外证支持哪一版的哪一部分。
+  one_liner: 按同一事实核对各版原话，再查外证支持哪一版的哪一部分。
+  intents:
+  - 比较两次供述改了什么
+  - 核查翻供的独立外证
+  - 做供述差异和印证矩阵
+  keywords:
+  - 供述对照
+  - 翻供
+  - 独立印证
+  - corroboration
+  - statement versions
+  also_read:
+  - interview-voluntariness
+  - question-provenance
+  card: cards/statement-versions.md
+  frontmatter:
+    description: 用于比较两次供述改了什么、核查翻供的独立外证、做供述差异和印证矩阵。按同一事实核对各版原话，再查外证支持哪一版的哪一部分。 邻近任务可按所需交付物识别。争议涉及受压或先前过程，另核自愿性与风险。　明确要求查原书出处或书内综合时，由来源入口处理。
+    tags:
+    - 刑事证据审查
+  source_evidence:
+  - source_id: interrogation-psychology-ed3
+    version_id: sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e
+    location: 第2章 PDF 48–52，第5章 PDF 198–200
+    chunk_ids:
+    - ck-302de3aeefca
+    - ck-5dc3ec8ac0a4
+    - ck-7ce39ec4e20c
+    - ck-5468a18b61b4
+  promotion:
+    destination: promoted
+    gate:
+      independent_intent: true
+      independent_contract: true
+      independent_run: true
+      independent_reuse: true
+      independent_eval: true
+    notes: 用户可直接要求翻供比对和外证矩阵。流程独立运行，两个版本和缺版本可以评测。
+- capability_id: cap.interrogation-psychology.interview-voluntariness
+  revision: 1
+  status: active
+  slug: interview-voluntariness
+  title: 供述自愿性与虚假供述风险审查
+  importance: critical
+  importance_rationale: 覆盖原书关键任务 T02、T05，用时间线呈现改口前后的过程、客观缺段和可能风险。
+  one_liner: 用时间线呈现改口前后的过程、客观缺段和可能风险。
+  intents:
+  - 审查供述是否存在非自愿或虚供风险
+  - 把改口前后过程列成表
+  - 定位事发时的压力迹象与材料缺段
+  keywords:
+  - 自愿性
+  - 虚假供述
+  - 讯问过程
+  - voluntariness
+  - false confession
+  also_read:
+  - interview-record
+  - statement-versions
+  card: cards/interview-voluntariness.md
+  frontmatter:
+    description: 用于审查供述是否存在非自愿或虚供风险、把改口前后过程列成表、定位事发时的压力迹象与材料缺段。用时间线呈现改口前后的过程、客观缺段和可能风险。
+      邻近任务可按所需交付物识别。要核笔录何时形成或是否事后补记，调用记录复盘卡。　明确要求查原书出处或书内综合时，由来源入口处理。
+    tags:
+    - 刑事证据审查
+  source_evidence:
+  - source_id: interrogation-psychology-ed3
+    version_id: sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e
+    location: 第2章 PDF 93–97，第6章 PDF 217–225、230，第18章 PDF 403–405、496
+    chunk_ids:
+    - ck-903c2ef63bf8
+    - ck-a87afa095993
+    - ck-e69c92cb7a52
+    - ck-d190d8f1e2ca
+    - ck-de603756453d
+    - ck-0d7ca3a8ce39
+    - ck-2e2e9433ac50
+  promotion:
+    destination: promoted
+    gate:
+      independent_intent: true
+      independent_contract: true
+      independent_run: true
+      independent_reuse: true
+      independent_eval: true
+    notes: 自愿性与虚供风险可独立提出，时间线和材料缺项有独立输出。与非法证据法律判断按交付物区分。
+- capability_id: cap.interrogation-psychology.silence-review
+  revision: 1
+  status: active
+  slug: silence-review
+  title: 沉默、迟疑及问答语境的竞争解释
+  importance: high
+  importance_rationale: 覆盖原书关键任务 T06，记录实际停顿、原话与语境，再列出可核查的多种解释。
+  one_liner: 记录实际停顿、原话与语境，再列出可核查的多种解释。
+  intents:
+  - 审查笔录里的拒答或沉默
+  - 判断停顿迟疑有哪些可能解释
+  - 核对笔录是否误读了实际问答
+  keywords:
+  - 沉默
+  - 迟疑
+  - 拒答
+  - silence
+  - hesitation
+  also_read:
+  - interview-voluntariness
+  card: cards/silence-review.md
+  frontmatter:
+    description: 用于审查笔录里的拒答或沉默、判断停顿迟疑有哪些可能解释、核对笔录是否误读了实际问答。记录实际停顿、原话与语境，再列出可核查的多种解释。
+      邻近任务可按所需交付物识别。过程涉及健康、休息或潜在非自愿因素时查自愿性时间线。　明确要求查原书出处或书内综合时，由来源入口处理。
+    tags:
+    - 刑事证据审查
+  source_evidence:
+  - source_id: interrogation-psychology-ed3
+    version_id: sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e
+    location: 第8章 PDF 242–243，第9章 PDF 264–266
+    chunk_ids:
+    - ck-0ae33d639438
+    - ck-e78b33d1f980
+    - ck-b53f6b4994c1
+    - ck-4e29baf860b8
+    - ck-83a9d5e632f0
+  promotion:
+    destination: router
+    gate:
+      independent_intent: false
+      independent_contract: true
+      independent_run: true
+      independent_reuse: true
+      independent_eval: true
+    notes: 可独立执行，当前主要作为笔录和自愿性审查所遇到的子问题，经入口保留。
+- capability_id: cap.interrogation-psychology.witness-statement
+  revision: 1
+  status: active
+  slug: witness-statement
+  title: 证言形成四环审查
+  importance: critical
+  importance_rationale: 覆盖原书关键任务 T08，沿感觉、知觉、记忆与陈述依次复核每项证言细节。
+  one_liner: 沿感觉、知觉、记忆与陈述依次复核每项证言细节。
+  intents:
+  - 审证人能不能看见或听见某细节
+  - 审查证言是否混入外来信息
+  - 做证言四环核查表
+  keywords:
+  - 证人证言
+  - 感知
+  - 记忆
+  - 信息污染
+  - witness statement
+  also_read:
+  - detail-origin
+  - victim-statement
+  card: cards/witness-statement.md
+  frontmatter:
+    description: 用于审证人能不能看见或听见某细节、审查证言是否混入外来信息、做证言四环核查表。沿感觉、知觉、记忆与陈述依次复核每项证言细节。 邻近任务可按所需交付物识别。只需区分见闻、推断和转述时用细节归源。　明确要求查原书出处或书内综合时，由来源入口处理。
+    tags:
+    - 刑事证据审查
+  source_evidence:
+  - source_id: interrogation-psychology-ed3
+    version_id: sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e
+    location: 第16章 PDF 374–386
+    chunk_ids:
+    - ck-189a848c0bf0
+    - ck-f5d59e561076
+    - ck-69868608cc79
+    - ck-73ddf5343b2d
+    - ck-187a4ae0a4a5
+    - ck-3eff655de2e2
+  promotion:
+    destination: promoted
+    gate:
+      independent_intent: true
+      independent_contract: true
+      independent_run: true
+      independent_reuse: true
+      independent_eval: true
+    notes: 四环有独立输入输出及能够反复核对的判据，含后见信息和缺访问记录两类用例。
+- capability_id: cap.interrogation-psychology.victim-statement
+  revision: 1
+  status: active
+  slug: victim-statement
+  title: 被害人陈述的感知、时空与报告条件审查
+  importance: critical
+  importance_rationale: 覆盖原书关键任务 T09，对照被害人陈述中的估计值、可查时空锚点和首次报告。
+  one_liner: 对照被害人陈述中的估计值、可查时空锚点和首次报告。
+  intents:
+  - 核查被害人何时看到、何时报告
+  - 审查目击辨认的光线距离和时间条件
+  - 把近似估计与客观记录对照
+  keywords:
+  - 被害人陈述
+  - 首报
+  - 迟报
+  - 光线
+  - victim statement
+  also_read:
+  - witness-statement
+  card: cards/victim-statement.md
+  frontmatter:
+    description: 用于核查被害人何时看到、何时报告、审查目击辨认的光线距离和时间条件、把近似估计与客观记录对照。对照被害人陈述中的估计值、可查时空锚点和首次报告。
+      邻近任务可按所需交付物识别。需要通盘考察见闻、认知和后获信息时可用证言四环框架。　明确要求查原书出处或书内综合时，由来源入口处理。
+    tags:
+    - 刑事证据审查
+  source_evidence:
+  - source_id: interrogation-psychology-ed3
+    version_id: sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e
+    location: 第17章 PDF 387–399
+    chunk_ids:
+    - ck-1b2bf7773275
+    - ck-7418562daa44
+    - ck-ab2f345c169f
+    - ck-c6227d501412
+    - ck-8f27bacf0eae
+    - ck-eeca7fa1a4e5
+  promotion:
+    destination: promoted
+    gate:
+      independent_intent: true
+      independent_contract: true
+      independent_run: true
+      independent_reuse: true
+      independent_eval: true
+    notes: 报告时间与感知条件是可单独提出的审查任务，有指定记录源和缺首报边界。
+- capability_id: cap.interrogation-psychology.question-provenance
+  revision: 1
+  status: active
+  slug: question-provenance
+  title: 逐问逐答的细节首现与提问预设审查
+  importance: critical
+  importance_rationale: 覆盖原书关键任务 T03、T10，把待证细节标回最早可见话轮，并核查是否已被问题给出。
+  one_liner: 把待证细节标回最早可见话轮，并核查是否已被问题给出。
+  intents:
+  - 逐问逐答标注提问预设
+  - 核对口供细节是问者先给还是主动提出
+  - 标出录音和笔录的细节首现
+  keywords:
+  - 提问预设
+  - 信息首现
+  - 逐问逐答
+  - source of details
+  - presupposition
+  also_read:
+  - detail-origin
+  - statement-versions
+  card: cards/question-provenance.md
+  frontmatter:
+    description: 用于逐问逐答标注提问预设、核对口供细节是问者先给还是主动提出、标出录音和笔录的细节首现。把待证细节标回最早可见话轮，并核查是否已被问题给出。
+      邻近任务可按所需交付物识别。无完整话轮，重点是某段陈述来自亲见还是他人时，用细节归源。　明确要求查原书出处或书内综合时，由来源入口处理。
+    tags:
+    - 刑事证据审查
+  source_evidence:
+  - source_id: interrogation-psychology-ed3
+    version_id: sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e
+    location: 第6章 PDF 230–232，第18章 PDF 400–407、412
+    chunk_ids:
+    - ck-de603756453d
+    - ck-24f57e6b44b4
+    - ck-0d68551740b5
+    - ck-36a14b7a5e87
+    - ck-4e8853734354
+    - ck-681832e4260f
+    - ck-0d7ca3a8ce39
+    - ck-cb4de944d9a5
+  promotion:
+    destination: promoted
+    gate:
+      independent_intent: true
+      independent_contract: true
+      independent_run: true
+      independent_reuse: true
+      independent_eval: true
+    notes: 逐话轮预设有可独立请求的目标及可复核标注。用完整话轮与仅答语两类场景评测。
+- capability_id: cap.interrogation-psychology.interview-record
+  revision: 1
+  status: active
+  slug: interview-record
+  title: 笔录形成、事后补记及音视频时间线复盘
+  importance: critical
+  importance_rationale: 覆盖原书关键任务 T05、T11，按场次核对实际问话、记录生成、补记与音视频覆盖。
+  one_liner: 按场次核对实际问话、记录生成、补记与音视频覆盖。
+  intents:
+  - 核对笔录与原录音发生及形成时间
+  - 查事后补记和遗漏
+  - 复盘不同场次的记录与鉴定范围
+  keywords:
+  - 笔录补记
+  - 录音录像
+  - 时间线
+  - session record
+  - transcript timing
+  also_read:
+  - interview-voluntariness
+  card: cards/interview-record.md
+  frontmatter:
+    description: 用于核对笔录与原录音发生及形成时间、查事后补记和遗漏、复盘不同场次的记录与鉴定范围。按场次核对实际问话、记录生成、补记与音视频覆盖。
+      邻近任务可按所需交付物识别。需要评价缺段与受压、虚供风险的关系时，另做自愿性风险时间线。　明确要求查原书出处或书内综合时，由来源入口处理。
+    tags:
+    - 刑事证据审查
+  source_evidence:
+  - source_id: interrogation-psychology-ed3
+    version_id: sha256:c5f27b2be26fe0760737ed06ea4ff8c9fc36fced52375b90ee81a35efd1c381e
+    location: 第1章 PDF 15–17、附录 PDF 498–499、504、509–510、518
+    chunk_ids:
+    - ck-083f18faffe4
+    - ck-cf30dfdfb073
+    - ck-cadfd0f3eff1
+    - ck-a9cd5d61a87e
+    - ck-507e18a069df
+    - ck-8bcf3684fbc3
+    - ck-90a807615d80
+  promotion:
+    destination: promoted
+    gate:
+      independent_intent: true
+      independent_contract: true
+      independent_run: true
+      independent_reuse: true
+      independent_eval: true
+    notes: 记录形成及对照有可复用的独立时间线。测试涵盖两场混淆以及缺元数据的复制件。
+  resources:
+  - resources/record-timeline-template.md
+  - resources/role-use.md

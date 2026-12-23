@@ -1,0 +1,34 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "c30909c378c2818a7987513967acbff69dfdc65fe1116146212bc5786b9a9fb4",
+    "references/capabilities/question-record-audit.md": "8a8b96a3478805f33716eb7fb992af15480c89b06101a2058d9f5ce35e673d88",
+    "references/capability-index.md": "54c214fe2abf65ef537df52ea7ab1ea73b335bdaa748a0a32d85150816435d8a",
+    "references/cheatsheet.md": "b74e42aa4d6196d02c5024883d0337f3a9c5bb22fb17a90c10842e09918af093",
+    "references/glossary.md": "f7c0d93fbf5f2da41cf64dc2ebb3cef9ca4c965817ae14f9bc51e4fd40d190b4",
+    "references/overview.md": "931b3234a809680ff7a2c735e6c0e40c340ec283fb967fa68d56b52c7d1d6095",
+    "resources/audit-template.md": "7baa06ae991e3ffac42e9dc0f7491b4bbf7c3721f19d114c4f749e598f864da9",
+    "resources/legal-check.md": "76bada3becd0f4a71a39dd77356eaf5e5ea7f4f81a389f817dec3c2eea74f25e"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.src000503",
+  "bundle_sha256": "bd6c01a138fa7e6148c1685eb44361f4e4386d612a40c4bcf261bec82fa28c68",
+  "variant": "single",
+  "run_id": "run-20261204-220154-7a5be8",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 2,
+    "promoted_count": 0,
+    "capability_count": 1,
+    "reasons": [
+      "主办按单项来源方法、本地交付和single-first选择single；非用户另行指定模式。"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": false,
+    "preserve_strategy_on_update": true
+  },
+  "editorial_adjustment": "仅入口标题全书→单项及模式决定归属校正；原始编译manifest保留在来源审计。执行能力、资源未修改。"
+}

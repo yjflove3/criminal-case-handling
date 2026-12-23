@@ -1,0 +1,32 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "55d1fe070315cc189fe16ec4ba6ee0bb6b074dcdd94f625565dbfa6b7cd8e22f",
+    "references/capabilities/issue-map.md": "86c722677f691891ccd61c2f2423d38872e3e29c0fc1d67a54261614606dc7c7",
+    "references/capability-index.md": "56c95d4aac4f47348ecfcbb61ac8037c51b4c2b9251ace3b51cf302a2d7fe2f9",
+    "references/cheatsheet.md": "17201fcbafaf24d6c25b67c82bd262f5453a3713bd5c1447903b05b11a6fd5b8",
+    "references/glossary.md": "e8d990bcd81efcefbc2476b48df323cf47eb61be14db8be575608ed089b983d4",
+    "references/overview.md": "6c065ae4bef34714fc95e2229a7d3360058a3ba29117bbeeca3e9bf5ae6b7078",
+    "resources/template.md": "2ee03e9de87bc8427ddffacacf1cf06035d148a4a569603750e18bf1cf90a7b9"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.liyong-evidence-map",
+  "bundle_sha256": "07b8569c2a5da8b240b1c8975a602ed78248fbd8a969f9bc31f43ef35d8db5fc",
+  "variant": "single",
+  "run_id": "run-20261206-140620-f6e0ed",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 1,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

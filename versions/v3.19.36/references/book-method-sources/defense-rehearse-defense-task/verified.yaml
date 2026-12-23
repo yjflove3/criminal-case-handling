@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.defense.tian-xingbian-shixun.rehearse-defense-task",
+  "book": {
+    "title": "刑事辩护教程（实训篇）",
+    "author": "田文昌主编、刘仁琦副主编",
+    "source_pack": "第二、五、七至八章及附录，PDF第28—43、74—92、109—202页",
+    "baseline_tag": "sha256-e05104565421dd80"
+  },
+  "entry": {
+    "name": "rehearse-defense-task",
+    "description": "为律所或学习组组织一项可观察的刑辩模拟训练，用实际作品和观察记录复盘并复测。",
+    "core_principles": [
+      "选择一个可观察动作",
+      "对照原标准复测并留实际产物"
+    ],
+    "out_of_scope": [
+      "真实案件的发问准备、同案卷宗交接或自动提供真实案卷给第三人"
+    ],
+    "stop_conditions": [
+      "没有观察记录或实际产物时登记待补和可做的训练设计。",
+      "材料权限不清时采用虚构样本；未经允许的真实资料退出训练。"
+    ]
+  },
+  "router_entry": {
+    "name": "tian-shixun-rehearsal-router",
+    "description": "《刑事辩护教程（实训篇）》模拟训练与复测方法。"
+  },
+  "promotion_budget": 8,
+  "capabilities": [
+    {
+      "capability_id": "cap.defense.rehearse-defense-task",
+      "revision": 1,
+      "status": "active",
+      "slug": "rehearse-defense-task",
+      "title": "组织一次刑辩模拟训练并复测",
+      "importance": "high",
+      "importance_rationale": "用真实训练产物和相同指标复测试作，可以比较和追踪改进。",
+      "one_liner": "为律所或学习组组织一项可观察的刑辩模拟训练，用实际作品和观察记录复盘并复测。",
+      "intents": [
+        "设计模拟会见、质证或发问的任务并复测改进"
+      ],
+      "keywords": [
+        "刑辩实训",
+        "模拟庭审",
+        "复盘",
+        "复测"
+      ],
+      "card": "cards/rehearse-defense-task.md",
+      "also_read": [],
+      "frontmatter": {
+        "description": "为律所或学习组组织一项可观察的刑辩模拟训练，用实际作品和观察记录复盘并复测。"
+      },
+      "source_evidence": [
+        {
+          "source_id": "src-tian-xingbian-shixun",
+          "location": "第二、五、七至八章及附录，PDF第28—43、74—92、109—202页",
+          "version_id": "sha256-e05104565421dd80"
+        }
+      ],
+      "promotion": {
+        "destination": "promoted",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "组织模拟训练和复测有独立意图、契约、运行、复用和评测，真实发问任务有其他入口。"
+      },
+      "resources": [
+        "resources/WS-PR12-01.md"
+      ]
+    }
+  ]
+}

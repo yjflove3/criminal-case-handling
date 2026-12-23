@@ -1,0 +1,12 @@
+.DS_Store
+*.pyc
+__pycache__/
+.env
+*.key
+*.pem
+*.p12
+*.sqlite
+*.db
+07-办理案件/
+案件_*/
+办案成果/

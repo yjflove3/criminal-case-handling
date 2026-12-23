@@ -1,0 +1,38 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "dbb1d77db49e60492c075a07f4b3ebaa1f9700c71c605a9bc94744edc168cbab",
+    "references/capabilities/compare-judgment-hearing-record.md": "feb4f8618a8b8cf734e2a5e715f2d6a36f522959bcba8ddce063665aafaa3981",
+    "references/capability-index.md": "c5483586ec322702f6e282f76d6a9eeea20b1134cb0e6c629f3898ba31693ee6",
+    "references/cheatsheet.md": "d9d7026eafcf00a185f6819726011c2a65d25d12f4202657e4159c03f83dda00",
+    "references/glossary.md": "bb9a22b777d5a38de8cdaab31505577fce961695c4196219ba5ef6f9cbfd2a01",
+    "references/overview.md": "732e83caab4725deffd222cfb8d1045bf6f2521140299c045a6177d87c401c15"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.defense.compare-judgment-hearing-record",
+  "bundle_sha256": "b7360fbbbce3a0e5fc31cd39bb71370b5c12ef91971a82d9a5d31b3caeaad9b6",
+  "variant": "single",
+  "run_id": "run-20261124-134314-f52662",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 1,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  },
+  "delivery_review_2131": {
+    "previous_run": "run-20261124-134314-f52662",
+    "native_or_prior_entry_sha256": "1f664affc50a57ff4a273f59b347dabc8a34dd6edd22d20275224487a93a4879",
+    "delivered_entry_sha256": "dbb1d77db49e60492c075a07f4b3ebaa1f9700c71c605a9bc94744edc168cbab",
+    "scope": "单任务入口、必要分流及资源版本核对",
+    "recompiled": false
+  }
+}

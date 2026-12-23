@@ -1,0 +1,158 @@
+{
+  "release": "3.18.0",
+  "decisions": [
+    {
+      "method": "M-PR04-01",
+      "action": "adopt_original",
+      "capability_id": "cap.defense.request-unsubmitted-exculpatory-material",
+      "material": "references/book-methods/defense-request-unsubmitted-exculpatory-material/references/capabilities/request-unsubmitted-exculpatory-material.md",
+      "source_bundle": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/review-2.12/request-unsubmitted-exculpatory-material/bundle/verified.yaml",
+      "source_card": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/review-2.12/request-unsubmitted-exculpatory-material/bundle/cards/request-unsubmitted-exculpatory-material.md",
+      "revision": 2,
+      "title": "未提交无罪或罪轻材料的调取申请",
+      "template_id": "WS-PR04-01"
+    },
+    {
+      "method": "M-PR04-02",
+      "action": "adopt_original",
+      "capability_id": "cap.defense.prepare-witness-interview",
+      "material": "references/book-methods/defense-prepare-witness-interview/references/capabilities/prepare-witness-interview.md",
+      "source_bundle": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/review-2.12/prepare-witness-interview/bundle/verified.yaml",
+      "source_card": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/review-2.12/prepare-witness-interview/bundle/cards/prepare-witness-interview.md",
+      "revision": 2,
+      "title": "辩护律师证人调查底稿",
+      "template_id": "WS-PR04-03"
+    },
+    {
+      "method": "M-PR05-01",
+      "action": "adopt_original",
+      "capability_id": "cap.defense.prepare-post-arrest-custody-review",
+      "material": "references/book-methods/defense-prepare-post-arrest-custody-review/references/capabilities/prepare-post-arrest-custody-review.md",
+      "source_bundle": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/cangjie-work/prepare-post-arrest-custody-review/verified.yaml",
+      "source_card": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/cangjie-work/prepare-post-arrest-custody-review/cards/prepare-post-arrest-custody-review.md",
+      "revision": 1,
+      "title": "捕后羁押必要性审查申请",
+      "template_id": "WS-PR05-02"
+    },
+    {
+      "method": "M-PR06-01",
+      "action": "adopt_original",
+      "capability_id": "cap.defense.map-legal-issue-to-source",
+      "material": "references/book-methods/defense-map-legal-issue-to-source/references/capabilities/map-legal-issue-to-source.md",
+      "source_bundle": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/cangjie-work/map-legal-issue-to-source/verified.yaml",
+      "source_card": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/cangjie-work/map-legal-issue-to-source/cards/map-legal-issue-to-source.md",
+      "revision": 1,
+      "title": "把阅卷疑点转为规范核对表",
+      "template_id": "WS-PR06-01"
+    },
+    {
+      "method": "M-PR07-03",
+      "action": "adopt_original",
+      "capability_id": "cap.defense.sequence-defense-review",
+      "material": "references/book-methods/defense-sequence-defense-review/references/capabilities/sequence-defense-review.md",
+      "source_bundle": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/outputs/books/youxiao-xingbian-three/cangjie-work/.cangjie/capabilities/verified.yaml",
+      "source_card": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/outputs/books/youxiao-xingbian-three/cangjie-work/.cangjie/capabilities/cards/sequence-defense-review.md",
+      "revision": 1,
+      "title": "按指控整理三步辩护方案",
+      "template_id": null,
+      "worksheet_route": "[主备位审查底表](book-methods/defense-sequence-defense-review/resources/defense-review-worksheet.md)"
+    },
+    {
+      "method": "M-PR08-01",
+      "action": "adopt_original",
+      "capability_id": "cap.defense.track-agency-response",
+      "material": "references/book-methods/defense-track-agency-response/references/capabilities/track-agency-response.md",
+      "source_bundle": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/cangjie-work/track-agency-response/verified.yaml",
+      "source_card": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/cangjie-work/track-agency-response/cards/track-agency-response.md",
+      "revision": 1,
+      "title": "机关请求与答复跟踪",
+      "template_id": null,
+      "worksheet_route": "按能力字段填写申请、收件、答复、执行跟踪表"
+    },
+    {
+      "method": "M-PR09-01",
+      "action": "reuse_existing",
+      "capability_id": "cap.sangtao-full.prepare-trial",
+      "material": "references/book-methods/sangtao-full-trial/references/capabilities/prepare-trial.md",
+      "source_bundle": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/cangjie-work/prepare-pretrial-issues/verified.yaml",
+      "source_capability": "cap.defense.prepare-pretrial-issues",
+      "reason": "同一庭前议题／发问／答辩契约沿现有运行正文；旧书细化与模板作为按需补充，不重复安装或累计采用数。",
+      "title": "庭前会议议题及结果清单",
+      "template_id": "WS-PR09-01"
+    },
+    {
+      "method": "M-PR09-02",
+      "action": "reuse_existing",
+      "capability_id": "cap.sangtao-full.question-plan",
+      "material": "references/book-methods/sangtao-full-trial/references/capabilities/question-plan.md",
+      "source_bundle": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/book-series/release-2.13/compile-trial/bundle/verified.yaml",
+      "source_capability": "cap.defense.prepare-trial-questioning",
+      "reason": "同一庭前议题／发问／答辩契约沿现有运行正文；旧书细化与模板作为按需补充，不重复安装或累计采用数。",
+      "title": "刑事庭审发问与临场追问提纲",
+      "template_id": "WS-PR09-04"
+    },
+    {
+      "method": "M-PR09-03",
+      "action": "reuse_existing",
+      "capability_id": "cap.sangtao-full.reply-issues",
+      "material": "references/book-methods/sangtao-full-trial/references/capabilities/reply-issues.md",
+      "source_bundle": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/outputs/books/yang-xingbian-shizhan/cangjie-work/.cangjie/capabilities/verified.yaml",
+      "source_capability": "cap.defense.respond-second-round-debate",
+      "reason": "同一庭前议题／发问／答辩契约沿现有运行正文；旧书细化与模板作为按需补充，不重复安装或累计采用数。",
+      "title": "把控方当庭新增意见整理为第二轮回应",
+      "template_id": "WS-PR09-03"
+    },
+    {
+      "method": "M-PR10-01",
+      "action": "adopt_original",
+      "capability_id": "cap.defense.compare-judgment-hearing-record",
+      "material": "references/book-methods/defense-compare-judgment-hearing-record/references/capabilities/compare-judgment-hearing-record.md",
+      "source_bundle": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/cangjie-work/compare-judgment-hearing-record/verified.yaml",
+      "source_card": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/cangjie-work/compare-judgment-hearing-record/cards/compare-judgment-hearing-record.md",
+      "revision": 1,
+      "title": "原判与庭审记录对照",
+      "template_id": null,
+      "worksheet_route": "按能力字段填写原判与庭审对照；上诉状另走二审流程"
+    },
+    {
+      "method": "M-PR11-01",
+      "action": "adopt_original",
+      "capability_id": "cap.defense.check-expedited-trial-routing",
+      "material": "references/book-methods/defense-check-expedited-trial-routing/references/capabilities/check-expedited-trial-routing.md",
+      "source_bundle": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/cangjie-work/check-expedited-trial-routing/verified.yaml",
+      "source_card": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/cangjie-work/check-expedited-trial-routing/cards/check-expedited-trial-routing.md",
+      "revision": 1,
+      "title": "速裁适用与转换核查",
+      "template_id": null,
+      "worksheet_route": "按能力字段填写速裁适用／转换底稿"
+    },
+    {
+      "method": "M-PR12-01",
+      "action": "adopt_original",
+      "capability_id": "cap.defense.handover-pending-defense-work",
+      "material": "references/book-methods/defense-handover-pending-defense-work/references/capabilities/handover-pending-defense-work.md",
+      "source_bundle": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/cangjie-work/handover-pending-defense-work/verified.yaml",
+      "source_card": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/work/cangjie-work/handover-pending-defense-work/cards/handover-pending-defense-work.md",
+      "revision": 1,
+      "title": "阶段交接未决事项",
+      "template_id": null,
+      "worksheet_route": "按能力字段填写阶段交接表"
+    },
+    {
+      "method": "M-PR12-02",
+      "action": "adopt_original",
+      "capability_id": "cap.defense.rehearse-defense-task",
+      "material": "references/book-methods/defense-rehearse-defense-task/references/capabilities/rehearse-defense-task.md",
+      "source_bundle": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/outputs/books/tian-xingbian-shixun/cangjie-work/.cangjie/capabilities/verified.yaml",
+      "source_card": "/Users/yujianfeng/Documents/Codex/2026-11-24/criminal-law-reading-1-3-200-2/outputs/books/tian-xingbian-shixun/cangjie-work/.cangjie/capabilities/cards/rehearse-defense-task.md",
+      "revision": 1,
+      "title": "组织一次刑辩模拟训练并复测",
+      "template_id": "WS-PR12-01"
+    }
+  ],
+  "new_adoptions": 10,
+  "reuse_existing": 3,
+  "knowledge_cards": 122,
+  "templates_reference": 53,
+  "database_added": false
+}

@@ -1,0 +1,9 @@
+{
+  "project": "criminal-case-handling",
+  "snapshots": [
+    {"version": "3.17.0", "path": "versions/v3.17.0", "tag": "v3.17.0"},
+    {"version": "3.19.36", "path": "versions/v3.19.36", "tag": "v3.19.36"},
+    {"version": "3.19.37", "path": "versions/v3.19.37", "tag": "v3.19.37"},
+    {"version": "3.19.38", "path": "versions/v3.19.38", "tag": "v3.19.38", "current": true}
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.src000503",
+  "book": {
+    "title": "问话预设—回答边界—笔录增量审查（心理突破来源方法）",
+    "author": "毕惜茜；编辑者有限转换",
+    "source_pack": "SRC-000503",
+    "baseline_tag": "2026-12-04-r1"
+  },
+  "entry": {
+    "name": "src000503-question-record-audit",
+    "description": "当需要核对具体问答、转写或笔录中的事实预设、回答范围、改述和遗漏时使用，交付四角色内部审查表；拟制问话只预检。纯概念查参考；信息四时点/独立补强转SRC501，心理转介转SRC502；不作测谎、取供或自动排除。",
+    "core_principles": [
+      "问、答、笔录、外证分别保留。",
+      "限定语与相反材料不删，外证不改原话。",
+      "有材料做局部核对，无材料只列缺件；拟问不当历史事实。",
+      "合法性、可靠性、证明标准分开；四角色职权不互换。"
+    ],
+    "out_of_scope": [
+      "鉴谎概率、心理诊断、压力或假证据取供、自动排除与定罪。",
+      "只有术语查词典；单纯补强与心理转介转既有方法。"
+    ],
+    "stop_conditions": [
+      "无可定位材料只列缺件。",
+      "原声不可访问不声称已听；拟制无回答不补造。"
+    ]
+  },
+  "router_entry": {
+    "name": "src000503-source-router",
+    "description": "心理突破来源参考与单项问答笔录核对入口。"
+  },
+  "promotion_budget": 2,
+  "capabilities": [
+    {
+      "capability_id": "cap.src000503.question-record-audit",
+      "revision": 1,
+      "status": "active",
+      "slug": "question-record-audit",
+      "title": "问话预设—回答边界—笔录增量审查",
+      "importance": "critical",
+      "importance_rationale": "第三篇完整对话及作者自述风险支持，解决同题主卡下的独立语义核对任务。",
+      "one_liner": "逐句对齐问答与笔录，保留限定、版本及独立相反材料，形成内部底稿。",
+      "intents": [
+        "核对问答与笔录语义差异",
+        "审查问题预设与回答边界",
+        "预检拟问与拟记文本"
+      ],
+      "keywords": [
+        "问话预设",
+        "笔录增量",
+        "记不清",
+        "语义转换",
+        "改述",
+        "打断",
+        "笔录核对"
+      ],
+      "also_read": [],
+      "card": "cards/question-record-audit.md",
+      "frontmatter": {
+        "description": "具体问答与笔录需要核对预设、回答边界或语义增量时使用；非真伪评定、纯术语或单纯独立补强。",
+        "tags": [
+          "confession",
+          "record-audit",
+          "internal-worksheet"
+        ]
+      },
+      "source_evidence": [
+        {
+          "source_id": "SRC-000503",
+          "location": "text00000 P0475—0509；text00004 P0416—0615、P0645—0681；text00005两轮邓宁问答及分析"
+        }
+      ],
+      "resources": [
+        "resources/audit-template.md",
+        "resources/legal-check.md"
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "M-SRC000503-01；single-first本地包，不扩大全局安装。"
+      }
+    }
+  ]
+}

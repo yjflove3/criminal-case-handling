@@ -1,0 +1,42 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "f2dd05ad1d66776bf2723993abde42fdd835c980c75b2a6143cb67fb29e73ae0",
+    "references/capabilities/review.md": "abfa372b408ac9bd3e87a909e4e3288f9befcdec9869798149dbe4c622ff3f91",
+    "references/capability-index.md": "5a3b2b25d7b0804434931d7c2566324e5a33e423a3d6b61cf3d1b518843d9bcc",
+    "references/cheatsheet.md": "04f23761f0e759d7171c8ff1abe4eae1fe84750ebf1c8ce1261ad07b14f561f6",
+    "references/glossary.md": "f4aaf659a65e0bfa156fa8c7db42de4cbfff3e2bfc42d77a1978c6418dca1980",
+    "references/overview.md": "b5bfdd5a225cb420c90edb04437194c8884a3e551fbfa0f1e423c993a7ada230",
+    "resources/defense-opinion.md": "756d6a358529512a5f4b49783f3fae992ebe2b2459886f8f1f612030378ac387",
+    "resources/legal.md": "d58f79714d7727f05d7e564d552c4e04733fd41ebef77148265e8b07ad763283",
+    "resources/worksheet.md": "1e92a2ec844544e97e5b4d42f07a96610bb1e17bf6f27780e183aefac5117b19"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.arrest-review-worksheet",
+  "bundle_sha256": "defec27c0c966908258051e9d16e537e2d48a938cec5e549f06186700858d7a4",
+  "variant": "single",
+  "run_id": "run-20261206-160035-92474f",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 1,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  },
+  "delivery_adaptation": {
+    "reason": "限定通用方法；消除全书能力入口标题歧义",
+    "changed_files": [
+      "SKILL.md"
+    ],
+    "date": "2026-12-06",
+    "authority": "criminal-law-reading既有局部适配；single为执行选择非新用户确认"
+  }
+}

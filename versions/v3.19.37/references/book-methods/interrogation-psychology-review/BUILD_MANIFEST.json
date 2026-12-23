@@ -1,0 +1,41 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "76dcc00cdffa4acbc48208ec09e62e7d006aebb432e3e3efc48c6169a079746b",
+    "references/capabilities/detail-origin.md": "30178ab716ee5e4aaa42e43891c9356851e6bb05c541932b0ce1cabb95612476",
+    "references/capabilities/interview-record.md": "7b9193f22a2abca8e0d9b1a4ebf753bcf32561cad2f065b029ae74116fdc0ea4",
+    "references/capabilities/interview-voluntariness.md": "a6a88e13af4ff7b5c7080f737fb78b611f331b0939ad2257f32df95bfd1d9954",
+    "references/capabilities/materials-review.md": "6f68cf6ac51556abb6abbdeb49c2ad56d45cabc82cb3c81b68cb34fe8504ed5a",
+    "references/capabilities/question-provenance.md": "d355e09f6d6758efa14bf13f90807e5a398ba7dad3cf3d3d0b9e5ee964001b7a",
+    "references/capabilities/silence-review.md": "66c8f01ada5d0f5187834e72e842ad97992dd6c2a944b0e8153fef529672f395",
+    "references/capabilities/statement-versions.md": "0ab3f27ad993db39330f34c528bf75ef6a768f6247f9687e0ba40d2ae3314819",
+    "references/capabilities/victim-statement.md": "80273365624f98aba2e66e41794d98cfbc34563a61c8b7a1c66dec727b98fb31",
+    "references/capabilities/witness-statement.md": "040ef7724edcd0c0a6cf86caec79326c9de50c7163b0cc3cbe37f83b8f554d27",
+    "references/capability-index.md": "2469b38de56d9e34fdf2af4fc0e7d41cd2a41e87a86eb46ec043cb06c03306fd",
+    "references/cheatsheet.md": "93f711e0fb50b64d31c6020ac5e3e8b7448207c9af56e296c187c04761e3a4e9",
+    "references/glossary.md": "a390df4c145ae5c6728a3f4474ce7a47571a82f3979c26b9b69c529cf6c5d9b0",
+    "references/overview.md": "afd73c261e2aced39e6683aae6bc5064b8f56d1c4cc784070723403a24dae2cd",
+    "resources/record-timeline-template.md": "00e987104ce832b2f514ec7164bbf145c9a3c454e9f13c8b3557fc35da0ef945",
+    "resources/role-use.md": "48fcf423bdcab1964b5a9860dbabc387625e67d3f607ed9ebec0bed302b35fb2"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.interrogation-psychology",
+  "bundle_sha256": "e1f054542a2f0d03b82fa2a8c9a2f9d7b136323c8fe24f7a6667d354b2ff64cf",
+  "variant": "single",
+  "run_id": "run-20261204-235125-ebedb6",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 7,
+    "capability_count": 9,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 7 个晋级 Skill，共 8 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

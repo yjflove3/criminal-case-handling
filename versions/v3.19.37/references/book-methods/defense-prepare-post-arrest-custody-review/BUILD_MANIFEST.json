@@ -1,0 +1,38 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "705211af63e8f84f051db99bf230e984877406169dd871f278ebd0dae3939fe6",
+    "references/capabilities/prepare-post-arrest-custody-review.md": "4ae4cd214a3006b5e142ea8d87e9cac84e1bfdaedd7e4a1721dedd31e367506a",
+    "references/capability-index.md": "7da2669c6e51617a4b5d54776c7688bc879ce114226826b17d138d095221064a",
+    "references/cheatsheet.md": "9e73a7856aa766d2882d30b93ac68e0cae6066c5839608c4ab53d55bf4c987ea",
+    "references/glossary.md": "bb9a22b777d5a38de8cdaab31505577fce961695c4196219ba5ef6f9cbfd2a01",
+    "references/overview.md": "b258b3c72c9fe2931d9b0726e2c124faa73db3b19d0b4f23c3b35a8c1b81a5f0"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.defense.prepare-post-arrest-custody-review",
+  "bundle_sha256": "10213a541beece9c5b4a81714a0e1a4a2a1a40af54f302e08207c63883539c19",
+  "variant": "single",
+  "run_id": "run-20261124-142331-fa740c",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 1,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  },
+  "delivery_review_2131": {
+    "previous_run": "run-20261124-142331-fa740c",
+    "native_or_prior_entry_sha256": "6fe05dd8fa9f734e165b50a75e61a72c35f4273014ef598c9a81527e3a28893f",
+    "delivered_entry_sha256": "705211af63e8f84f051db99bf230e984877406169dd871f278ebd0dae3939fe6",
+    "scope": "单任务入口、必要分流及资源版本核对",
+    "recompiled": false
+  }
+}

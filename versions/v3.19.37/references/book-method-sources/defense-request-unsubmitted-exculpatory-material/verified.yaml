@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.defense.request-unsubmitted-exculpatory-material",
+  "book": {
+    "title": "未提交无罪或罪轻材料的调取申请",
+    "author": "刑事辩护办案规范",
+    "source_pack": "zz0502:第4条,sq0401:第98—99条",
+    "baseline_tag": "local-2022"
+  },
+  "entry": {
+    "name": "request-unsubmitted-exculpatory-material",
+    "description": "发现已收集但未提交的无罪或罪轻材料时，按程序阶段制作调取申请和跟进底稿。",
+    "core_principles": [
+      "保留来源",
+      "标明缺项"
+    ],
+    "out_of_scope": [
+      "其他取证任务、案件结论或对外提交"
+    ],
+    "stop_conditions": [
+      "收集状态、未提交情况或关联性不明时，列具体补核事项，保留来源和待核状态。",
+      "确认材料尚未收集时，转核刑诉法第43条规定的收集、调取路径。"
+    ]
+  },
+  "router_entry": {
+    "name": "request-unsubmitted-exculpatory-material-router",
+    "description": "根据已收集但未提交的无罪或罪轻材料线索，形成分阶段调取申请底稿和跟进记录。"
+  },
+  "promotion_budget": 8,
+  "capabilities": [
+    {
+      "capability_id": "cap.defense.request-unsubmitted-exculpatory-material",
+      "revision": 2,
+      "status": "active",
+      "slug": "request-unsubmitted-exculpatory-material",
+      "title": "未提交无罪或罪轻材料的调取申请",
+      "importance": "high",
+      "importance_rationale": "根据已收集但未提交的无罪或罪轻材料线索，形成分阶段调取申请底稿和跟进记录。",
+      "one_liner": "发现已收集但未提交的无罪或罪轻材料时，按程序阶段制作调取申请和跟进底稿。",
+      "intents": [
+        "已收集未提交的无罪或罪轻材料，准备调取证据申请及跟进记录"
+      ],
+      "keywords": [
+        "未提交无罪或罪轻材料的调取申请"
+      ],
+      "card": "cards/request-unsubmitted-exculpatory-material.md",
+      "also_read": [],
+      "frontmatter": {
+        "description": "发现已收集但未提交的无罪或罪轻材料时，按程序阶段制作调取申请和跟进底稿。"
+      },
+      "source_evidence": [
+        {
+          "source_id": "src-zz0502",
+          "location": "第4条",
+          "version_id": "sha256-81d17d4fdbf9fe57"
+        },
+        {
+          "source_id": "src-sq0401",
+          "location": "第98—99条",
+          "version_id": "sha256-c5a9b55fdecaafd9"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": true
+        },
+        "notes": "One standalone workflow; three manually evaluated fictional inputs."
+      },
+      "resources": [
+        "resources/WS-PR04-01.md"
+      ]
+    }
+  ]
+}

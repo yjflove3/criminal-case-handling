@@ -1,0 +1,6 @@
+  skill: .staging-run-20261124-142331-6b0121-check-expedited-trial-routing   46 行    1712 字节
+
+共扫描 6 个 .md，其中 1 个 SKILL.md
+WARN  [name-dir] outputs/method-skills/.staging-run-20261124-142331-6b0121-check-expedited-trial-routing/SKILL.md: name `check-expedited-trial-routing` 与目录名 `.staging-run-20261124-142331-6b0121-check-expedited-trial-routing` 不一致
+
+结果: 0 errors, 1 warnings

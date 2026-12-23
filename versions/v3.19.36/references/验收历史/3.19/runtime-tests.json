@@ -1,0 +1,126 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "test": "重复初始化保留状态",
+      "passed": true
+    },
+    {
+      "test": "缺绑定或错误源指纹拒绝",
+      "passed": true
+    },
+    {
+      "test": "部分提取不标为已读",
+      "passed": true
+    },
+    {
+      "test": "OCR未回原页拒绝确认",
+      "passed": true
+    },
+    {
+      "test": "失败无状态推进",
+      "passed": true
+    },
+    {
+      "test": "已核读与总页独立",
+      "passed": true
+    },
+    {
+      "test": "过期revision拒绝",
+      "passed": true
+    },
+    {
+      "test": "结构化比较给差异及来源不宣称认定",
+      "passed": true
+    },
+    {
+      "test": "按页定位返回源版本",
+      "passed": true
+    },
+    {
+      "test": "无命中限定缓存范围",
+      "passed": true
+    },
+    {
+      "test": "未知证据不进入争点",
+      "passed": true
+    },
+    {
+      "test": "同源OCR改字使旧核读失效",
+      "passed": true
+    },
+    {
+      "test": "原文件变化可见",
+      "passed": true
+    },
+    {
+      "test": "原文件变化阻止旧版本确认",
+      "passed": true
+    },
+    {
+      "test": "替换源创建新版本并不沿用已读",
+      "passed": true
+    },
+    {
+      "test": "交付物变化提示",
+      "passed": true
+    },
+    {
+      "test": "缓存损坏不输出伪覆盖",
+      "passed": true
+    },
+    {
+      "test": "CLI失败非零且结构化错误",
+      "passed": true
+    },
+    {
+      "test": "本地状态仅当前用户读写",
+      "passed": true
+    },
+    {
+      "test": "归档本地修改阻止刷新覆盖",
+      "passed": true
+    },
+    {
+      "test": "归档冲突时没有部分写入",
+      "passed": true
+    },
+    {
+      "test": "捕后口语",
+      "passed": true
+    },
+    {
+      "test": "新增视频口语",
+      "passed": true
+    },
+    {
+      "test": "旧编号",
+      "passed": true
+    },
+    {
+      "test": "二轮回应",
+      "passed": true
+    },
+    {
+      "test": "自行调查口语",
+      "passed": true
+    },
+    {
+      "test": "羁押阶段未明保留条件提示",
+      "passed": true
+    },
+    {
+      "test": "律师方法不越过角色过滤",
+      "passed": true
+    },
+    {
+      "test": "无关问法不触发任务扩展",
+      "passed": true
+    },
+    {
+      "test": "已采用记录状态不改变",
+      "passed": true
+    }
+  ],
+  "scope": "合成输入的状态、指纹、检索与冲突测试；不证明OCR准确率和个案判断正确"
+}

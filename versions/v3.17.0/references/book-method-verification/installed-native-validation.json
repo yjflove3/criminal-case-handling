@@ -1,0 +1,62 @@
+[
+  {
+    "package": "src000501-confession-review",
+    "exit_code": 0,
+    "output": "  skill: src000501-confession-review    50 行    2374 字节\n\n共扫描 8 个 .md，其中 1 个 SKILL.md\n\n结果: 0 errors, 0 warnings\n"
+  },
+  {
+    "package": "src000502-referral-preparation",
+    "exit_code": 0,
+    "output": "  skill: src000502-referral-preparation   50 行    2509 字节\n\n共扫描 8 个 .md，其中 1 个 SKILL.md\n\n结果: 0 errors, 0 warnings\n"
+  },
+  {
+    "package": "src000503-question-record-audit",
+    "exit_code": 0,
+    "output": "  skill: src000503-question-record-audit   50 行    2338 字节\n\n共扫描 8 个 .md，其中 1 个 SKILL.md\n\n结果: 0 errors, 0 warnings\n"
+  },
+  {
+    "package": "interrogation-psychology-review",
+    "exit_code": 0,
+    "output": "  skill: interrogation-psychology-review   60 行    4791 字节\n\n共扫描 16 个 .md，其中 1 个 SKILL.md\n\n结果: 0 errors, 0 warnings\n"
+  },
+  {
+    "package": "arrest-review-worksheet",
+    "exit_code": 0,
+    "output": "  skill: arrest-review-worksheet        50 行    1991 字节\n\n共扫描 9 个 .md，其中 1 个 SKILL.md\n\n结果: 0 errors, 0 warnings\n"
+  },
+  {
+    "package": "sangtao-full-trial",
+    "exit_code": 0,
+    "output": "  skill: sangtao-full-trial             61 行    3581 字节\n\n共扫描 23 个 .md，其中 1 个 SKILL.md\n\n结果: 0 errors, 0 warnings\n"
+  },
+  {
+    "package": "legal-premise-review",
+    "exit_code": 0,
+    "output": "  skill: legal-premise-review           50 行    1916 字节\n\n共扫描 8 个 .md，其中 1 个 SKILL.md\n\n结果: 0 errors, 0 warnings\n"
+  },
+  {
+    "package": "weston-argument-audit",
+    "exit_code": 0,
+    "output": "  skill: weston-argument-audit          49 行    2065 字节\n\n共扫描 10 个 .md，其中 1 个 SKILL.md\n\n结果: 0 errors, 0 warnings\n"
+  },
+  {
+    "package": "kennedy-witness-practice",
+    "exit_code": 0,
+    "output": "  skill: kennedy-witness-practice       53 行    2680 字节\n\n共扫描 18 个 .md，其中 1 个 SKILL.md\n\n结果: 0 errors, 0 warnings\n"
+  },
+  {
+    "package": "liyong-evidence-map",
+    "exit_code": 0,
+    "output": "  skill: liyong-evidence-map            51 行    2020 字节\n\n共扫描 7 个 .md，其中 1 个 SKILL.md\n\n结果: 0 errors, 0 warnings\n"
+  },
+  {
+    "package": "prosecutor-court-procedures",
+    "exit_code": 0,
+    "output": "  skill: prosecutor-court-procedures    50 行    1941 字节\n\n共扫描 11 个 .md，其中 1 个 SKILL.md\n\n结果: 0 errors, 0 warnings\n"
+  },
+  {
+    "package": "prosecutor-assets-minor-safeguards",
+    "exit_code": 0,
+    "output": "  skill: prosecutor-assets-minor-safeguards   51 行    2176 字节\n\n共扫描 10 个 .md，其中 1 个 SKILL.md\n\n结果: 0 errors, 0 warnings\n"
+  }
+]

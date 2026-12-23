@@ -1,0 +1,38 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "37c25841cddd904322f09c50c020d9e977556d5cc3540ccf8a8e83046cc75a73",
+    "references/capabilities/referral-preparation.md": "9a4e520104cd39b0da2c6e3de9ba6064a98d7d3eb8ab576846bbcdd1081fb8c4",
+    "references/capability-index.md": "0d7ac59c0c44a7ff7c0472024277141c6736b95bbc61e31ab5473ff722a9662d",
+    "references/cheatsheet.md": "f678758e18e76f7f33fe7d0f3716ffdb9656ab8400b40789a6fe422ab9cb9689",
+    "references/glossary.md": "8b84ef165bdda2ce9be50d7a26e6b8c2749d34afb94208df1f14582ea51f6f30",
+    "references/overview.md": "3110bae46c68bd66131bc4554d2f66c2cc7d60a7c2cd05b4ebcb5674d8701435",
+    "resources/legal-check.md": "f5cb9427ef4fb06956dd6a105310d8e566afd128589ee8ec151710a36482647c",
+    "resources/referral-template.md": "831a2133547fdafb0864d36cacb22669e5d585194b208982ac70c19cfc10f1ff"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.src000502",
+  "bundle_sha256": "508367cc8cc4ce31d474cfc46363f82b86d07e9b150ff91f452d9bfc0f519e24",
+  "variant": "single",
+  "run_id": "run-20261204-211448-3bfe3f",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 2,
+    "promoted_count": 0,
+    "capability_count": 1,
+    "reasons": [
+      "主办依用户既有连续阅读、多产品授权选择single-first；非用户另行确认single参数"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": false,
+    "preserve_strategy_on_update": true
+  },
+  "adapter": {
+    "change": "标题全书能力入口改为单项方法入口；仅编译产物表述适配",
+    "original_manifest": "同书cangjie-work/compiler-original-manifest.json",
+    "runtime_logic_changed": false
+  }
+}

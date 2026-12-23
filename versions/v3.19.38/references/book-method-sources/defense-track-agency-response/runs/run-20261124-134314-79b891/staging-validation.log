@@ -1,0 +1,6 @@
+  skill: .staging-run-20261124-134314-79b891-track-agency-response   46 行    1670 字节
+
+共扫描 6 个 .md，其中 1 个 SKILL.md
+WARN  [name-dir] outputs/method-skills/.staging-run-20261124-134314-79b891-track-agency-response/SKILL.md: name `track-agency-response` 与目录名 `.staging-run-20261124-134314-79b891-track-agency-response` 不一致
+
+结果: 0 errors, 1 warnings

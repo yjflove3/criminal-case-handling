@@ -1,0 +1,39 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "66f3007a1bf18f4c49ff9c8260d910e00fc1390a148e98c5b73126234e45efd5",
+    "references/capabilities/rehearse-defense-task.md": "b69d19b949811c3e3d67cb08a873f0006a235bb8cfd0d1004137681f98cfde14",
+    "references/capability-index.md": "0853afbfe6650f4bef65f64e327e0d2ca27827548979bbe5b462cf4cef6cc021",
+    "references/cheatsheet.md": "2c724236f4f30f8a0fb9b79bae884b2e94318e0462b49a81b16e1cf7a3cf30e9",
+    "references/glossary.md": "91a4f047557eacb315ddddf785e3d3874300ac6f143b8a2575fde566f2356b3a",
+    "references/overview.md": "85c538fdc306cc74a716d07448d5c9148871924d7d31c1d1fdbc6551bed89bd0",
+    "resources/WS-PR12-01.md": "7ed168011532cb77b237616aceca2da48ea0eb3555188b76310e336eeeed2525"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.defense.tian-xingbian-shixun.rehearse-defense-task",
+  "bundle_sha256": "099d8c2e7302e49c2a0eae3f17f3ec06a906027c9891528c1927469cbbbd9c0a",
+  "variant": "single",
+  "run_id": "run-20261125-102714-c91d35",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 1,
+    "capability_count": 1,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 1 个晋级 Skill，共 2 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  },
+  "delivery_review_2131": {
+    "previous_run": "run-20261125-102714-c91d35",
+    "native_or_prior_entry_sha256": "1685f04b76c2e0821e1f25afc43fc460ed5cc4296ee90282d0d0eb56df82deff",
+    "delivered_entry_sha256": "66f3007a1bf18f4c49ff9c8260d910e00fc1390a148e98c5b73126234e45efd5",
+    "scope": "单任务入口、必要分流及资源版本核对",
+    "recompiled": false
+  }
+}

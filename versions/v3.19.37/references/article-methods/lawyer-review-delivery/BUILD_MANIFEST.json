@@ -1,0 +1,41 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "00a10a1b101d58ee81c4a4a9a8204215658ed073a1f1c90c1d25b6e397464867",
+    "references/capabilities/lawyer-review-report.md": "b14a0586528c81a3a4f24f131c165b7c261b11431120d84a75492358b27eb4aa",
+    "references/capabilities/post-review-brief.md": "1b329d26039b6c1280dc12942e244ddb1f5a26f53067e36a1868ffe8f4e20f50",
+    "references/capability-index.md": "840f88c1fd2d03989ed3f5c1ff570156bad0a2ae03827ce434c6f769de950a23",
+    "references/cheatsheet.md": "6428289672d594f20ab3c6b53e78138ac2aec4b0b317ae32e6e32bb4094e7421",
+    "references/glossary.md": "681fae40a64d1fa35d8b10772f7e32098162b1e233874b08aff18704d6e801ea",
+    "references/overview.md": "c76a6ac192b07e557036fbd51ae5256481109a25884c000d5657ba1fdae1ecde",
+    "resources/TPL-SRC000534-01.md": "4d559b938ede1893616caef7dc5d665cd4838fae87969e2d1de0de95fd1cd76f",
+    "resources/TPL-SRC000534-02.md": "6acc5472e67cea58e84a86cd8ab722eea8713a3df5dda8fa2666e6d6c8c44787"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.src000534.review-delivery",
+  "bundle_sha256": "3b2fff3be3832862d3fde300700c8335004301f64bb4071a6b1aaf884c772fef",
+  "variant": "single",
+  "run_id": "run-20261208-101229-659ea3",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 2,
+    "promoted_count": 0,
+    "capability_count": 2,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  },
+  "delivery_adaptation": {
+    "reason": "编译器通用全书标题改为已读文章的两项任务；契约未变",
+    "file": "SKILL.md",
+    "before_sha256": "6f4af8bb73b0ce183e7ed81b35c40779ac5dd9b390aeabc267f6338602e98644",
+    "after_sha256": "00a10a1b101d58ee81c4a4a9a8204215658ed073a1f1c90c1d25b6e397464867",
+    "mode_choice": "主办依据用户直接接入刑事办案授权选内部single；非用户逐项选择"
+  }
+}

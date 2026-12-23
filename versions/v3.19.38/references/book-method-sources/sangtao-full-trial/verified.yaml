@@ -1,0 +1,669 @@
+{
+  "schema_version": 1,
+  "bundle_id": "bundle.sangtao-full",
+  "book": {
+    "title": "决战法庭：检察官、律师庭审制胜36计",
+    "author": "桑涛",
+    "source_pack": "SRC-000505",
+    "baseline_tag": "2017-ed1-full-reading"
+  },
+  "entry": {
+    "name": "sangtao-full-trial",
+    "description": "在使用桑涛《决战法庭》方法整理刑事庭审材料时，按庭前、程序、沟通、发问、举证、质证、交叉询问、文书、答辩、信息和协作任务路由，保留控辩职责、来源及缺材料分支。",
+    "core_principles": [
+      "先忠实核材料再推论",
+      "检察官和律师的责任权限分开",
+      "实际庭审变化驱动修订",
+      "依法核验，不照搬旧例结论"
+    ],
+    "out_of_scope": [
+      "不代替具体案件法律结论，不自动发布提交或联系他人"
+    ],
+    "stop_conditions": [
+      "核心材料或权限缺失时返回待核清单，不编造事实"
+    ]
+  },
+  "router_entry": {
+    "name": "sangtao-full-trial",
+    "description": "在使用桑涛《决战法庭》方法整理刑事庭审材料时，按庭前、程序、沟通、发问、举证、质证、交叉询问、文书、答辩、信息和协作任务路由，保留控辩职责、来源及缺材料分支。"
+  },
+  "promotion_budget": 8,
+  "capabilities": [
+    {
+      "capability_id": "cap.sangtao-full.prepare-trial",
+      "revision": 1,
+      "status": "active",
+      "slug": "prepare-trial",
+      "title": "庭前预测与五稿联动",
+      "importance": "high",
+      "importance_rationale": "用户逐章明确要求的独立庭审任务，来源计号[2, 3, 4, 5, 12]",
+      "one_liner": "争点总表及发问、举证、质证、文书、答辩五稿目录，附变化日志",
+      "intents": [
+        "庭前预测与五稿联动",
+        "庭前筹划",
+        "庭前策略",
+        "庭前预测"
+      ],
+      "keywords": [
+        "庭前预测与五稿联动",
+        "决战法庭",
+        "庭审",
+        "庭前筹划",
+        "庭前策略",
+        "庭前预测"
+      ],
+      "card": "cards/prepare-trial.md",
+      "resources": [
+        "resources/source-map.md",
+        "resources/legal-check.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000505",
+          "version_id": "2017-11-ed1",
+          "location": "计号[2, 3, 4, 5, 12]"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": false
+        },
+        "notes": "合并为一个来源入口，避免14个安装入口；执行验证完成后登记评测状态，不声明正式采纳"
+      }
+    },
+    {
+      "capability_id": "cap.sangtao-full.procedure-issues",
+      "revision": 1,
+      "status": "active",
+      "slug": "procedure-issues",
+      "title": "程序争议与排非线索整理",
+      "importance": "high",
+      "importance_rationale": "用户逐章明确要求的独立庭审任务，来源计号[6, 7]",
+      "one_liner": "程序问题矩阵、证据对应时间线、调查或纠正请求草稿、回应追踪",
+      "intents": [
+        "程序争议与排非线索整理",
+        "程序性辩护",
+        "非法证据排除线索"
+      ],
+      "keywords": [
+        "程序争议与排非线索整理",
+        "决战法庭",
+        "庭审",
+        "程序性辩护",
+        "非法证据排除线索"
+      ],
+      "card": "cards/procedure-issues.md",
+      "resources": [
+        "resources/source-map.md",
+        "resources/legal-check.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000505",
+          "version_id": "2017-11-ed1",
+          "location": "计号[6, 7]"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": false
+        },
+        "notes": "合并为一个来源入口，避免14个安装入口；执行验证完成后登记评测状态，不声明正式采纳"
+      }
+    },
+    {
+      "capability_id": "cap.sangtao-full.meeting-communication",
+      "revision": 1,
+      "status": "active",
+      "slug": "meeting-communication",
+      "title": "庭前会议与分对象沟通",
+      "importance": "high",
+      "importance_rationale": "用户逐章明确要求的独立庭审任务，来源计号[8, 9, 10, 11]",
+      "one_liner": "逐项议程、权限与渠道表、会后未决事项和责任人",
+      "intents": [
+        "庭前会议与分对象沟通",
+        "庭前会议",
+        "庭前沟通"
+      ],
+      "keywords": [
+        "庭前会议与分对象沟通",
+        "决战法庭",
+        "庭审",
+        "庭前会议",
+        "庭前沟通"
+      ],
+      "card": "cards/meeting-communication.md",
+      "resources": [
+        "resources/source-map.md",
+        "resources/legal-check.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000505",
+          "version_id": "2017-11-ed1",
+          "location": "计号[8, 9, 10, 11]"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": false
+        },
+        "notes": "合并为一个来源入口，避免14个安装入口；执行验证完成后登记评测状态，不声明正式采纳"
+      }
+    },
+    {
+      "capability_id": "cap.sangtao-full.question-plan",
+      "revision": 1,
+      "status": "active",
+      "slug": "question-plan",
+      "title": "按人员要件争点制作发问提纲",
+      "importance": "high",
+      "importance_rationale": "用户逐章明确要求的独立庭审任务，来源计号[13, 14, 15, 16]",
+      "one_liner": "对象—命题—原证—中性问题—三分支—实际回答—后续动作表",
+      "intents": [
+        "按人员要件争点制作发问提纲",
+        "庭审发问",
+        "讯问提纲"
+      ],
+      "keywords": [
+        "按人员要件争点制作发问提纲",
+        "决战法庭",
+        "庭审",
+        "庭审发问",
+        "讯问提纲"
+      ],
+      "card": "cards/question-plan.md",
+      "resources": [
+        "resources/source-map.md",
+        "resources/legal-check.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000505",
+          "version_id": "2017-11-ed1",
+          "location": "计号[13, 14, 15, 16]"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": false
+        },
+        "notes": "合并为一个来源入口，避免14个安装入口；执行验证完成后登记评测状态，不声明正式采纳"
+      }
+    },
+    {
+      "capability_id": "cap.sangtao-full.exhibit-evidence",
+      "revision": 1,
+      "status": "active",
+      "slug": "exhibit-evidence",
+      "title": "证据分组展示与进度管理",
+      "importance": "high",
+      "importance_rationale": "用户逐章明确要求的独立庭审任务，来源计号[17, 18, 19, 20]",
+      "one_liner": "分组依据、每证证明限度、展示顺序、辅助图索引、已示已质待回状态及切换预案",
+      "intents": [
+        "证据分组展示与进度管理",
+        "庭审举证",
+        "证据分组"
+      ],
+      "keywords": [
+        "证据分组展示与进度管理",
+        "决战法庭",
+        "庭审",
+        "庭审举证",
+        "证据分组"
+      ],
+      "card": "cards/exhibit-evidence.md",
+      "resources": [
+        "resources/source-map.md",
+        "resources/legal-check.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000505",
+          "version_id": "2017-11-ed1",
+          "location": "计号[17, 18, 19, 20]"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": false
+        },
+        "notes": "合并为一个来源入口，避免14个安装入口；执行验证完成后登记评测状态，不声明正式采纳"
+      }
+    },
+    {
+      "capability_id": "cap.sangtao-full.challenge-evidence",
+      "revision": 1,
+      "status": "active",
+      "slug": "challenge-evidence",
+      "title": "分型质证与新证更新",
+      "importance": "high",
+      "importance_rationale": "用户逐章明确要求的独立庭审任务，来源计号[21, 22, 23, 24]",
+      "one_liner": "类型审查表、命题与缺口表、质证意见、补核请求、本方修订记录",
+      "intents": [
+        "分型质证与新证更新",
+        "庭审质证",
+        "新证审查"
+      ],
+      "keywords": [
+        "分型质证与新证更新",
+        "决战法庭",
+        "庭审",
+        "庭审质证",
+        "新证审查"
+      ],
+      "card": "cards/challenge-evidence.md",
+      "resources": [
+        "resources/source-map.md",
+        "resources/legal-check.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000505",
+          "version_id": "2017-11-ed1",
+          "location": "计号[21, 22, 23, 24]"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": false
+        },
+        "notes": "合并为一个来源入口，避免14个安装入口；执行验证完成后登记评测状态，不声明正式采纳"
+      }
+    },
+    {
+      "capability_id": "cap.sangtao-full.cross-examine",
+      "revision": 1,
+      "status": "active",
+      "slug": "cross-examine",
+      "title": "出庭人员分类询问与异议",
+      "importance": "high",
+      "importance_rationale": "用户逐章明确要求的独立庭审任务，来源计号[25, 26, 27, 28]",
+      "one_liner": "分角色询问提纲、原答与澄清记录、异议及法庭处理、待核清单",
+      "intents": [
+        "出庭人员分类询问与异议",
+        "交叉询问",
+        "询问侦查人员",
+        "询问鉴定人"
+      ],
+      "keywords": [
+        "出庭人员分类询问与异议",
+        "决战法庭",
+        "庭审",
+        "交叉询问",
+        "询问侦查人员",
+        "询问鉴定人"
+      ],
+      "card": "cards/cross-examine.md",
+      "resources": [
+        "resources/source-map.md",
+        "resources/legal-check.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000505",
+          "version_id": "2017-11-ed1",
+          "location": "计号[25, 26, 27, 28]"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": false
+        },
+        "notes": "合并为一个来源入口，避免14个安装入口；执行验证完成后登记评测状态，不声明正式采纳"
+      }
+    },
+    {
+      "capability_id": "cap.sangtao-full.prosecutor-opinion",
+      "revision": 1,
+      "status": "active",
+      "slug": "prosecutor-opinion",
+      "title": "制作修订并发表公诉意见书",
+      "importance": "high",
+      "importance_rationale": "用户逐章明确要求的独立庭审任务，来源计号[29, 30, 31]",
+      "one_liner": "独立公诉意见书、庭前庭上变化表、口头发表提要与未决事项",
+      "intents": [
+        "制作修订并发表公诉意见书",
+        "公诉意见书"
+      ],
+      "keywords": [
+        "制作修订并发表公诉意见书",
+        "决战法庭",
+        "庭审",
+        "公诉意见书"
+      ],
+      "card": "cards/prosecutor-opinion.md",
+      "resources": [
+        "resources/source-map.md",
+        "resources/legal-check.md",
+        "resources/prosecutor-opinion.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000505",
+          "version_id": "2017-11-ed1",
+          "location": "计号[29, 30, 31]"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": false
+        },
+        "notes": "合并为一个来源入口，避免14个安装入口；执行验证完成后登记评测状态，不声明正式采纳"
+      }
+    },
+    {
+      "capability_id": "cap.sangtao-full.defense-speech",
+      "revision": 1,
+      "status": "active",
+      "slug": "defense-speech",
+      "title": "制作修订并发表辩护词",
+      "importance": "high",
+      "importance_rationale": "用户逐章明确要求的独立庭审任务，来源计号[29, 30, 31]",
+      "one_liner": "独立辩护词、备位主张条件、庭审变化表、口头提要",
+      "intents": [
+        "制作修订并发表辩护词",
+        "辩护词"
+      ],
+      "keywords": [
+        "制作修订并发表辩护词",
+        "决战法庭",
+        "庭审",
+        "辩护词"
+      ],
+      "card": "cards/defense-speech.md",
+      "resources": [
+        "resources/source-map.md",
+        "resources/legal-check.md",
+        "resources/defense-speech.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000505",
+          "version_id": "2017-11-ed1",
+          "location": "计号[29, 30, 31]"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": false
+        },
+        "notes": "合并为一个来源入口，避免14个安装入口；执行验证完成后登记评测状态，不声明正式采纳"
+      }
+    },
+    {
+      "capability_id": "cap.sangtao-full.reply-issues",
+      "revision": 1,
+      "status": "active",
+      "slug": "reply-issues",
+      "title": "寻找辩点并回应实际意见",
+      "importance": "high",
+      "importance_rationale": "用户逐章明确要求的独立庭审任务，来源计号[32, 33, 34, 35]",
+      "one_liner": "十六方向筛查、左右听记、命题论据推理分析、短回复及变化日志",
+      "intents": [
+        "寻找辩点并回应实际意见",
+        "法庭答辩",
+        "庭审答辩",
+        "辩点寻找"
+      ],
+      "keywords": [
+        "寻找辩点并回应实际意见",
+        "决战法庭",
+        "庭审",
+        "法庭答辩",
+        "庭审答辩",
+        "辩点寻找"
+      ],
+      "card": "cards/reply-issues.md",
+      "resources": [
+        "resources/source-map.md",
+        "resources/legal-check.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000505",
+          "version_id": "2017-11-ed1",
+          "location": "计号[32, 33, 34, 35]"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": false
+        },
+        "notes": "合并为一个来源入口，避免14个安装入口；执行验证完成后登记评测状态，不声明正式采纳"
+      }
+    },
+    {
+      "capability_id": "cap.sangtao-full.information-check",
+      "revision": 1,
+      "status": "active",
+      "slug": "information-check",
+      "title": "建立庭外信息核验表",
+      "importance": "high",
+      "importance_rationale": "用户逐章明确要求的独立庭审任务，来源计号[36]",
+      "one_liner": "来源分层、已核与待核分栏、冲突及补核任务、修正日志",
+      "intents": [
+        "建立庭外信息核验表",
+        "信息核验",
+        "舆情信息"
+      ],
+      "keywords": [
+        "建立庭外信息核验表",
+        "决战法庭",
+        "庭审",
+        "信息核验",
+        "舆情信息"
+      ],
+      "card": "cards/information-check.md",
+      "resources": [
+        "resources/source-map.md",
+        "resources/legal-check.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000505",
+          "version_id": "2017-11-ed1",
+          "location": "计号[36]"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": false
+        },
+        "notes": "合并为一个来源入口，避免14个安装入口；执行验证完成后登记评测状态，不声明正式采纳"
+      }
+    },
+    {
+      "capability_id": "cap.sangtao-full.public-response",
+      "revision": 1,
+      "status": "active",
+      "slug": "public-response",
+      "title": "准备授权范围内的公开回应稿",
+      "importance": "high",
+      "importance_rationale": "用户逐章明确要求的独立庭审任务，来源计号[36]",
+      "one_liner": "内部待审核回应稿、可说不可说表、审批版本与更正计划",
+      "intents": [
+        "准备授权范围内的公开回应稿",
+        "引导舆论",
+        "公开回应"
+      ],
+      "keywords": [
+        "准备授权范围内的公开回应稿",
+        "决战法庭",
+        "庭审",
+        "引导舆论",
+        "公开回应"
+      ],
+      "card": "cards/public-response.md",
+      "resources": [
+        "resources/source-map.md",
+        "resources/legal-check.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000505",
+          "version_id": "2017-11-ed1",
+          "location": "计号[36]"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": false
+        },
+        "notes": "合并为一个来源入口，避免14个安装入口；执行验证完成后登记评测状态，不声明正式采纳"
+      }
+    },
+    {
+      "capability_id": "cap.sangtao-full.lawful-coordination",
+      "revision": 1,
+      "status": "active",
+      "slug": "lawful-coordination",
+      "title": "组织专业咨询救助与监督协作",
+      "importance": "high",
+      "importance_rationale": "用户逐章明确要求的独立庭审任务，来源计号[36]",
+      "one_liner": "需求—对象—依据—材料—请求—负责人—回执表",
+      "intents": [
+        "组织专业咨询救助与监督协作",
+        "借力",
+        "专业协作",
+        "救助"
+      ],
+      "keywords": [
+        "组织专业咨询救助与监督协作",
+        "决战法庭",
+        "庭审",
+        "借力",
+        "专业协作",
+        "救助"
+      ],
+      "card": "cards/lawful-coordination.md",
+      "resources": [
+        "resources/source-map.md",
+        "resources/legal-check.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000505",
+          "version_id": "2017-11-ed1",
+          "location": "计号[36]"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": false
+        },
+        "notes": "合并为一个来源入口，避免14个安装入口；执行验证完成后登记评测状态，不声明正式采纳"
+      }
+    },
+    {
+      "capability_id": "cap.sangtao-full.review-practice",
+      "revision": 1,
+      "status": "active",
+      "slug": "review-practice",
+      "title": "用实际庭审记录改进具体技能",
+      "importance": "high",
+      "importance_rationale": "用户逐章明确要求的独立庭审任务，来源计号[1, 13, 15, 34]",
+      "one_liner": "问题—材料—动作—效果—替代解释—改进—再检验表",
+      "intents": [
+        "用实际庭审记录改进具体技能",
+        "庭后复盘",
+        "技能训练"
+      ],
+      "keywords": [
+        "用实际庭审记录改进具体技能",
+        "决战法庭",
+        "庭审",
+        "庭后复盘",
+        "技能训练"
+      ],
+      "card": "cards/review-practice.md",
+      "resources": [
+        "resources/source-map.md",
+        "resources/legal-check.md"
+      ],
+      "source_evidence": [
+        {
+          "source_id": "SRC-000505",
+          "version_id": "2017-11-ed1",
+          "location": "计号[1, 13, 15, 34]"
+        }
+      ],
+      "promotion": {
+        "destination": "router",
+        "gate": {
+          "independent_intent": true,
+          "independent_contract": true,
+          "independent_run": true,
+          "independent_reuse": true,
+          "independent_eval": false
+        },
+        "notes": "合并为一个来源入口，避免14个安装入口；执行验证完成后登记评测状态，不声明正式采纳"
+      }
+    }
+  ]
+}

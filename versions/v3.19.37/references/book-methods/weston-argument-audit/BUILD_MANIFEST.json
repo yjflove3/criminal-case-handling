@@ -1,0 +1,46 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "6d44da20aa0f757756b1fba7ba27c1e0d7193dc5e0a4ee4c7ebb4b2b2b2b4215",
+    "references/capabilities/argument-audit.md": "014d34ded510a1dba547b8e3343b6892fa9eedafb8cc67a3dcb0e2f3a8ccb1d3",
+    "references/capability-index.md": "312432db9a3d8def83c12451b894909049386364addb80f85f4f7ffb802691ea",
+    "references/cheatsheet.md": "3594d55c78111fa5246c7e82f3c4cab797c7ff43297f36aff5d485eb158da6fb",
+    "references/glossary.md": "14f14a275e789660737b0d307ea20780041248ee436cbad90abd3db1edd1d85a",
+    "references/overview.md": "35a2c22c3e88dcd2b63105e7cdda3febaeaa529e1d2480892d69b4591d253d0b",
+    "resources/source-map.md": "d36be01eaa5da5abf36e8cd59bd00fe588e954615d888a8b52eaeefc37be3743",
+    "resources/template01.md": "e0e49da1bce27c68c00657f5db1b429995e70751132aa0c95046f27df2ed47ed",
+    "resources/template02.md": "dbeca5c8c1aa45e6ddae0338fca5cb76f76568453c330b67d24c86e8280ae0e7",
+    "resources/template03.md": "e3ae29ebeda35d559a4dca47ba82f354b81e8e789f992127cac2b9a4a31a6f9e"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.weston-argument-audit",
+  "bundle_sha256": "c8111fa229c2a872c52c68334e32d24a3384d4c4f24f748c77ebca3bbacd21ce",
+  "variant": "single",
+  "run_id": "run-20261206-113751-1b1cab",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 1,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  },
+  "delivery_adaptations": [
+    {
+      "path": "SKILL.md",
+      "before_sha256": "87dbb088833b3957726b6b624b8131422da7f4dc7814b0d82b8e19d83ff83e27",
+      "reason": "缩限为实际单任务；未改执行契约"
+    }
+  ],
+  "installation_adaptation": {
+    "reason": "安装目录不同，仅将11个来源链接转为原知识库绝对路径；执行契约未变。",
+    "original_source_map_sha256": "63c410046edcd98a2015d09bba68e737b2428f6872ced8a9745fd95b0dcde833"
+  }
+}
